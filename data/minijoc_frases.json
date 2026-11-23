@@ -87,4 +87,4 @@
     { "id": "p1_34", "text": "{persona} camina {direccio2} cap a {lloc}", "dificultat": 1, "categories": ["persona", "lloc"], "nivell": 1, "minMapa": 2, "nivell_nou": 47, "bloc": "A2", "tema_id": 44, "tema": "lloc", "roles": { "persona": ["persona"], "lloc": ["lloc"] }, "coherencia": "NOU v37: caminar + direccio + lloc. Ex: camina a l'esquerra cap a casa.", "no_combina": {}, "permet": {} },
     { "id": "p1_35", "text": "{persona} salta {direccio2}", "dificultat": 1, "categories": ["persona"], "nivell": 1, "minMapa": 2, "nivell_nou": 82, "bloc": "B1", "tema_id": 76, "tema": "cos", "roles": { "persona": ["persona"] }, "coherencia": "NOU v37: saltar + direccio: salta a dalt, a baix, a l'esquerra, a la dreta, endavant.", "no_combina": {}, "permet": {} }
   ]
-}
+} 
