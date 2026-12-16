@@ -95,6 +95,8 @@
     {"emoji": "🦁", "nom": "lleó", "det": "El", "genere": "m"},
     {"emoji": "🐮", "nom": "vaca", "det": "La", "genere": "f"},
     {"emoji": "🐷", "nom": "porc", "det": "El", "genere": "m"},
+    {"emoji": "🐐", "nom": "cabra", "det": "La", "genere": "f"},
+    {"emoji": "🐑", "nom": "ovella", "det": "La", "genere": "f"},
     {"emoji": "🐸", "nom": "granota", "det": "La", "genere": "f"},
     {"emoji": "🐵", "nom": "mico", "det": "El", "genere": "m"},
     {"emoji": "🐔", "nom": "gallina", "det": "La", "genere": "f"},
@@ -188,7 +190,7 @@
     {"emoji": "🥟", "nom": "dumpling", "det": "El", "genere": "m"},
     {"emoji": "🦪", "nom": "ostra", "det": "La", "genere": "f"},
     {"emoji": "🦐", "nom": "gamba", "det": "La", "genere": "f"},
-    {"emoji": "🦞", "nom": "llagosta", "det": "La", "genere": "f"},
+    {"emoji": "🦞", "nom_cat": "llagosta", "det": "La", "genere": "f"},
     {"emoji": "🍤", "nom": "gamba", "det": "La", "genere": "f"},
     {"emoji": "🍦", "nom": "gelat", "det": "El", "genere": "m"},
     {"emoji": "🍰", "nom": "pastís", "det": "El", "genere": "m"}
