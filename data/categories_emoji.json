@@ -1,660 +1,4184 @@
 {
   "persona": [
-    {"emoji": "👨", "nom": "home", "det": "El", "genere": "m"},
-    {"emoji": "👩", "nom": "dona", "det": "La", "genere": "f"},
-    {"emoji": "👦", "nom": "noi", "det": "El", "genere": "m"},
-    {"emoji": "👧", "nom": "noia", "det": "La", "genere": "f"},
-    {"emoji": "👴", "nom": "avi", "det": "El", "genere": "m"},
-    {"emoji": "👵", "nom": "àvia", "det": "La", "genere": "f"},
-    {"emoji": "👶", "nom": "nadó", "det": "El", "genere": "m"},
-    {"emoji": "👨‍👩‍👧", "nom": "família", "det": "La", "genere": "f"},
-    {"emoji": "👨‍👩‍👦", "nom": "família", "det": "La", "genere": "f"},
-    {"emoji": "👩‍👩‍👧", "nom": "família", "det": "La", "genere": "f"},
-    {"emoji": "👨‍👨‍👦", "nom": "família", "det": "La", "genere": "f"},
-    {"emoji": "👵‍👴", "nom": "avis", "det": "Els", "genere": "m"},
-    {"emoji": "🤰", "nom": "embarassada", "det": "La", "genere": "f"},
-    {"emoji": "👨🏻", "nom": "home", "det": "El", "genere": "m"},
-    {"emoji": "👩🏻", "nom": "dona", "det": "La", "genere": "f"},
-    {"emoji": "👦🏻", "nom": "noi", "det": "El", "genere": "m"},
-    {"emoji": "👧🏻", "nom": "noia", "det": "La", "genere": "f"},
-    {"emoji": "👴🏻", "nom": "avi", "det": "El", "genere": "m"},
-    {"emoji": "👵🏻", "nom": "àvia", "det": "La", "genere": "f"},
-    {"emoji": "👶🏻", "nom": "nadó", "det": "El", "genere": "m"},
-    {"emoji": "👨🏼", "nom": "home", "det": "El", "genere": "m"},
-    {"emoji": "👩🏼", "nom": "dona", "det": "La", "genere": "f"},
-    {"emoji": "👦🏼", "nom": "noi", "det": "El", "genere": "m"},
-    {"emoji": "👧🏼", "nom": "noia", "det": "La", "genere": "f"},
-    {"emoji": "👴🏼", "nom": "avi", "det": "El", "genere": "m"},
-    {"emoji": "👵🏼", "nom": "àvia", "det": "La", "genere": "f"},
-    {"emoji": "👶🏼", "nom": "nadó", "det": "El", "genere": "m"},
-    {"emoji": "👨🏽", "nom": "home", "det": "El", "genere": "m"},
-    {"emoji": "👩🏽", "nom": "dona", "det": "La", "genere": "f"},
-    {"emoji": "👦🏽", "nom": "noi", "det": "El", "genere": "m"},
-    {"emoji": "👧🏽", "nom": "noia", "det": "La", "genere": "f"},
-    {"emoji": "👴🏽", "nom": "avi", "det": "El", "genere": "m"},
-    {"emoji": "👵🏽", "nom": "àvia", "det": "La", "genere": "f"},
-    {"emoji": "👶🏽", "nom": "nadó", "det": "El", "genere": "m"},
-    {"emoji": "👨🏾", "nom": "home", "det": "El", "genere": "m"},
-    {"emoji": "👩🏾", "nom": "dona", "det": "La", "genere": "f"},
-    {"emoji": "👦🏾", "nom": "noi", "det": "El", "genere": "m"},
-    {"emoji": "👧🏾", "nom": "noia", "det": "La", "genere": "f"},
-    {"emoji": "👴🏾", "nom": "avi", "det": "El", "genere": "m"},
-    {"emoji": "👵🏾", "nom": "àvia", "det": "La", "genere": "f"},
-    {"emoji": "👶🏾", "nom": "nadó", "det": "El", "genere": "m"},
-    {"emoji": "👨🏿", "nom": "home", "det": "El", "genere": "m"},
-    {"emoji": "👩🏿", "nom": "dona", "det": "La", "genere": "f"},
-    {"emoji": "👦🏿", "nom": "noi", "det": "El", "genere": "m"},
-    {"emoji": "👧🏿", "nom": "noia", "det": "La", "genere": "f"},
-    {"emoji": "👴🏿", "nom": "avi", "det": "El", "genere": "m"},
-    {"emoji": "👵🏿", "nom": "àvia", "det": "La", "genere": "f"},
-    {"emoji": "👶🏿", "nom": "nadó", "det": "El", "genere": "m"}
+    {
+      "emoji": "👨",
+      "nom": "home",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩",
+      "nom": "dona",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👦",
+      "nom": "noi",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👧",
+      "nom": "noia",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👴",
+      "nom": "avi",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👵",
+      "nom": "àvia",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👶",
+      "nom": "nadó",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👨‍👩‍👧",
+      "nom": "família",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍👩‍👦",
+      "nom": "família",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👩‍👩‍👧",
+      "nom": "família",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍👨‍👦",
+      "nom": "família",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👵‍👴",
+      "nom": "avis",
+      "det": "Els",
+      "genere": "m"
+    },
+    {
+      "emoji": "🤰",
+      "nom": "embarassada",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨🏻",
+      "nom": "home",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩🏻",
+      "nom": "dona",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👦🏻",
+      "nom": "noi",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👧🏻",
+      "nom": "noia",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👴🏻",
+      "nom": "avi",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👵🏻",
+      "nom": "àvia",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👶🏻",
+      "nom": "nadó",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👨🏼",
+      "nom": "home",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩🏼",
+      "nom": "dona",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👦🏼",
+      "nom": "noi",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👧🏼",
+      "nom": "noia",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👴🏼",
+      "nom": "avi",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👵🏼",
+      "nom": "àvia",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👶🏼",
+      "nom": "nadó",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👨🏽",
+      "nom": "home",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩🏽",
+      "nom": "dona",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👦🏽",
+      "nom": "noi",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👧🏽",
+      "nom": "noia",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👴🏽",
+      "nom": "avi",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👵🏽",
+      "nom": "àvia",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👶🏽",
+      "nom": "nadó",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👨🏾",
+      "nom": "home",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩🏾",
+      "nom": "dona",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👦🏾",
+      "nom": "noi",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👧🏾",
+      "nom": "noia",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👴🏾",
+      "nom": "avi",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👵🏾",
+      "nom": "àvia",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👶🏾",
+      "nom": "nadó",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👨🏿",
+      "nom": "home",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩🏿",
+      "nom": "dona",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👦🏿",
+      "nom": "noi",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👧🏿",
+      "nom": "noia",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👴🏿",
+      "nom": "avi",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👵🏿",
+      "nom": "àvia",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👶🏿",
+      "nom": "nadó",
+      "det": "El",
+      "genere": "m"
+    }
   ],
   "professio": [
-    {"emoji": "👨‍⚕️", "nom": "metge", "det": "El", "genere": "m"},
-    {"emoji": "👩‍⚕️", "nom": "metgessa", "det": "La", "genere": "f"},
-    {"emoji": "👨‍🚒", "nom": "bomber", "det": "El", "genere": "m"},
-    {"emoji": "👩‍🚒", "nom": "bombera", "det": "La", "genere": "f"},
-    {"emoji": "👨‍⚖️", "nom": "jutge", "det": "El", "genere": "m"},
-    {"emoji": "👩‍⚖️", "nom": "jutgessa", "det": "La", "genere": "f"},
-    {"emoji": "👨‍🏫", "nom": "professor", "det": "El", "genere": "m"},
-    {"emoji": "👩‍🏫", "nom": "professora", "det": "La", "genere": "f"},
-    {"emoji": "👨‍🔬", "nom": "científic", "det": "El", "genere": "m"},
-    {"emoji": "👩‍🔬", "nom": "científica", "det": "La", "genere": "f"},
-    {"emoji": "👨‍💻", "nom": "informàtic", "det": "El", "genere": "m"},
-    {"emoji": "👩‍💻", "nom": "informàtica", "det": "La", "genere": "f"},
-    {"emoji": "👨‍🔧", "nom": "mecànic", "det": "El", "genere": "m"},
-    {"emoji": "👩‍🔧", "nom": "mecànica", "det": "La", "genere": "f"},
-    {"emoji": "👨‍🍳", "nom": "cuiner", "det": "El", "genere": "m"},
-    {"emoji": "👩‍🍳", "nom": "cuinera", "det": "La", "genere": "f"},
-    {"emoji": "👨‍🌾", "nom": "pagès", "det": "El", "genere": "m"},
-    {"emoji": "👩‍🌾", "nom": "pagesa", "det": "La", "genere": "f"},
-    {"emoji": "👨‍🏭", "nom": "obrer", "det": "El", "genere": "m"},
-    {"emoji": "👩‍🏭", "nom": "obrera", "det": "La", "genere": "f"},
-    {"emoji": "👨‍🎨", "nom": "artista", "det": "El", "genere": "m"},
-    {"emoji": "👩‍🎨", "nom": "artista", "det": "La", "genere": "f"},
-    {"emoji": "👨‍🎤", "nom": "cantant", "det": "El", "genere": "m"},
-    {"emoji": "👩‍🎤", "nom": "cantant", "det": "La", "genere": "f"},
-    {"emoji": "👨‍💼", "nom": "empresari", "det": "El", "genere": "m"},
-    {"emoji": "👩‍💼", "nom": "empresària", "det": "La", "genere": "f"},
-    {"emoji": "👨‍✈️", "nom": "pilot", "det": "El", "genere": "m"},
-    {"emoji": "👩‍✈️", "nom": "pilota", "det": "La", "genere": "f"},
-    {"emoji": "👨‍🚀", "nom": "astronauta", "det": "El", "genere": "m"},
-    {"emoji": "👩‍🚀", "nom": "astronauta", "det": "La", "genere": "f"}
+    {
+      "emoji": "👨‍⚕️",
+      "nom": "metge",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩‍⚕️",
+      "nom": "metgessa",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍🚒",
+      "nom": "bomber",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩‍🚒",
+      "nom": "bombera",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍⚖️",
+      "nom": "jutge",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩‍⚖️",
+      "nom": "jutgessa",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍🏫",
+      "nom": "professor",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩‍🏫",
+      "nom": "professora",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍🔬",
+      "nom": "científic",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩‍🔬",
+      "nom": "científica",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍💻",
+      "nom": "informàtic",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩‍💻",
+      "nom": "informàtica",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍🔧",
+      "nom": "mecànic",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩‍🔧",
+      "nom": "mecànica",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍🍳",
+      "nom": "cuiner",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩‍🍳",
+      "nom": "cuinera",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍🌾",
+      "nom": "pagès",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩‍🌾",
+      "nom": "pagesa",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍🏭",
+      "nom": "obrer",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩‍🏭",
+      "nom": "obrera",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍🎨",
+      "nom": "artista",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩‍🎨",
+      "nom": "artista",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍🎤",
+      "nom": "cantant",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩‍🎤",
+      "nom": "cantant",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍💼",
+      "nom": "empresari",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩‍💼",
+      "nom": "empresària",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍✈️",
+      "nom": "pilot",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩‍✈️",
+      "nom": "pilota",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍🚀",
+      "nom": "astronauta",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩‍🚀",
+      "nom": "astronauta",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👩‍💼",
+      "nom": "directora",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍💼",
+      "nom": "director",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩‍🔬",
+      "nom": "investigadora",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍🔬",
+      "nom": "investigador",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👩‍💻",
+      "nom": "enginyera",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍💻",
+      "nom": "enginyer",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏗️",
+      "nom": "arquitecta",
+      "det": "L'",
+      "genere": "f"
+    },
+    {
+      "emoji": "📊",
+      "nom": "economista",
+      "det": "L'",
+      "genere": "f"
+    },
+    {
+      "emoji": "✍️",
+      "nom": "escriptora",
+      "det": "L'",
+      "genere": "f"
+    },
+    {
+      "emoji": "🎬",
+      "nom": "directora de cinema",
+      "det": "La",
+      "genere": "f"
+    }
   ],
   "animal": [
-    {"emoji": "🐶", "nom": "gos", "det": "El", "genere": "m"},
-    {"emoji": "🐱", "nom": "gat", "det": "El", "genere": "m"},
-    {"emoji": "🐭", "nom": "ratolí", "det": "El", "genere": "m"},
-    {"emoji": "🐹", "nom": "hàmster", "det": "El", "genere": "m"},
-    {"emoji": "🐰", "nom": "conill", "det": "El", "genere": "m"},
-    {"emoji": "🦊", "nom": "guineu", "det": "La", "genere": "f"},
-    {"emoji": "🐻", "nom": "os", "det": "El", "genere": "m"},
-    {"emoji": "🐼", "nom": "panda", "det": "El", "genere": "m"},
-    {"emoji": "🐨", "nom": "coala", "det": "El", "genere": "m"},
-    {"emoji": "🐯", "nom": "tigre", "det": "El", "genere": "m"},
-    {"emoji": "🦁", "nom": "lleó", "det": "El", "genere": "m"},
-    {"emoji": "🐮", "nom": "vaca", "det": "La", "genere": "f"},
-    {"emoji": "🐷", "nom": "porc", "det": "El", "genere": "m"},
-    {"emoji": "🐐", "nom": "cabra", "det": "La", "genere": "f"},
-    {"emoji": "🐑", "nom": "ovella", "det": "La", "genere": "f"},
-    {"emoji": "🐸", "nom": "granota", "det": "La", "genere": "f"},
-    {"emoji": "🐵", "nom": "mico", "det": "El", "genere": "m"},
-    {"emoji": "🐔", "nom": "gallina", "det": "La", "genere": "f"},
-    {"emoji": "🐧", "nom": "pingüí", "det": "El", "genere": "m"},
-    {"emoji": "🐦", "nom": "ocell", "det": "El", "genere": "m"},
-    {"emoji": "🐤", "nom": "pollet", "det": "El", "genere": "m"},
-    {"emoji": "🦆", "nom": "ànec", "det": "El", "genere": "m"},
-    {"emoji": "🦅", "nom": "àguila", "det": "La", "genere": "f"},
-    {"emoji": "🦉", "nom": "òliba", "det": "La", "genere": "f"},
-    {"emoji": "🦇", "nom": "ratpenat", "det": "El", "genere": "m"},
-    {"emoji": "🐺", "nom": "llop", "det": "El", "genere": "m"},
-    {"emoji": "🐗", "nom": "senglar", "det": "El", "genere": "m"},
-    {"emoji": "🐴", "nom": "cavall", "det": "El", "genere": "m"},
-    {"emoji": "🦄", "nom": "unicorn", "det": "El", "genere": "m"},
-    {"emoji": "🐝", "nom": "abella", "det": "La", "genere": "f"},
-    {"emoji": "🐛", "nom": "cuc", "det": "El", "genere": "m"},
-    {"emoji": "🦋", "nom": "papallona", "det": "La", "genere": "f"},
-    {"emoji": "🐌", "nom": "cargol", "det": "El", "genere": "m"},
-    {"emoji": "🐬", "nom": "dofí", "det": "El", "genere": "m"},
-    {"emoji": "🐳", "nom": "balena", "det": "La", "genere": "f"},
-    {"emoji": "🦈", "nom": "tauró", "det": "El", "genere": "m"},
-    {"emoji": "🐙", "nom": "pop", "det": "El", "genere": "m"},
-    {"emoji": "🐟", "nom": "peix", "det": "El", "genere": "m"},
-    {"emoji": "🐠", "nom": "peix", "det": "El", "genere": "m"},
-    {"emoji": "🦀", "nom": "cranc", "det": "El", "genere": "m"},
-    {"emoji": "🐢", "nom": "tortuga", "det": "La", "genere": "f"},
-    {"emoji": "🐍", "nom": "serp", "det": "La", "genere": "f"},
-    {"emoji": "🦎", "nom": "llangardaix", "det": "El", "genere": "m"},
-    {"emoji": "🐊", "nom": "cocodril", "det": "El", "genere": "m"}
+    {
+      "emoji": "🐶",
+      "nom": "gos",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐱",
+      "nom": "gat",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐭",
+      "nom": "ratolí",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐹",
+      "nom": "hàmster",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐰",
+      "nom": "conill",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🦊",
+      "nom": "guineu",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🐻",
+      "nom": "os",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐼",
+      "nom": "panda",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐨",
+      "nom": "coala",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐯",
+      "nom": "tigre",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🦁",
+      "nom": "lleó",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐮",
+      "nom": "vaca",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🐷",
+      "nom": "porc",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐐",
+      "nom": "cabra",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🐑",
+      "nom": "ovella",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🐸",
+      "nom": "granota",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🐵",
+      "nom": "mico",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐔",
+      "nom": "gallina",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🐧",
+      "nom": "pingüí",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐦",
+      "nom": "ocell",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐤",
+      "nom": "pollet",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🦆",
+      "nom": "ànec",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🦅",
+      "nom": "àguila",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🦉",
+      "nom": "òliba",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🦇",
+      "nom": "ratpenat",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐺",
+      "nom": "llop",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐗",
+      "nom": "senglar",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐴",
+      "nom": "cavall",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🦄",
+      "nom": "unicorn",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐝",
+      "nom": "abella",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🐛",
+      "nom": "cuc",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🦋",
+      "nom": "papallona",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🐌",
+      "nom": "cargol",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐬",
+      "nom": "dofí",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐳",
+      "nom": "balena",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🦈",
+      "nom": "tauró",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐙",
+      "nom": "pop",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐟",
+      "nom": "peix",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐠",
+      "nom": "peix",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🦀",
+      "nom": "cranc",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐢",
+      "nom": "tortuga",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🐍",
+      "nom": "serp",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🦎",
+      "nom": "llangardaix",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐊",
+      "nom": "cocodril",
+      "det": "El",
+      "genere": "m"
+    }
   ],
   "menjar": [
-    {"emoji": "🍎", "nom": "poma", "det": "La", "genere": "f"},
-    {"emoji": "🍐", "nom": "pera", "det": "La", "genere": "f"},
-    {"emoji": "🍊", "nom": "taronja", "det": "La", "genere": "f"},
-    {"emoji": "🍋", "nom": "llimona", "det": "La", "genere": "f"},
-    {"emoji": "🍌", "nom": "plàtan", "det": "El", "genere": "m"},
-    {"emoji": "🍉", "nom": "síndria", "det": "La", "genere": "f"},
-    {"emoji": "🍇", "nom": "raïm", "det": "El", "genere": "m"},
-    {"emoji": "🍓", "nom": "maduixa", "det": "La", "genere": "f"},
-    {"emoji": "🍒", "nom": "cirera", "det": "La", "genere": "f"},
-    {"emoji": "🍑", "nom": "préssec", "det": "El", "genere": "m"},
-    {"emoji": "🥭", "nom": "mango", "det": "El", "genere": "m"},
-    {"emoji": "🍍", "nom": "pinya", "det": "La", "genere": "f"},
-    {"emoji": "🥥", "nom": "coco", "det": "El", "genere": "m"},
-    {"emoji": "🥝", "nom": "kiwi", "det": "El", "genere": "m"},
-    {"emoji": "🍅", "nom": "tomàquet", "det": "El", "genere": "m"},
-    {"emoji": "🍆", "nom": "albergínia", "det": "La", "genere": "f"},
-    {"emoji": "🥑", "nom": "alvocat", "det": "El", "genere": "m"},
-    {"emoji": "🥦", "nom": "bròquil", "det": "El", "genere": "m"},
-    {"emoji": "🥬", "nom": "enciam", "det": "El", "genere": "m"},
-    {"emoji": "🥒", "nom": "cogombre", "det": "El", "genere": "m"},
-    {"emoji": "🌶️", "nom": "bitxo", "det": "El", "genere": "m"},
-    {"emoji": "🌽", "nom": "blat de moro", "det": "El", "genere": "m"},
-    {"emoji": "🥕", "nom": "pastanaga", "det": "La", "genere": "f"},
-    {"emoji": "🧄", "nom": "all", "det": "El", "genere": "m"},
-    {"emoji": "🧅", "nom": "ceba", "det": "La", "genere": "f"},
-    {"emoji": "🥔", "nom": "patata", "det": "La", "genere": "f"},
-    {"emoji": "🍠", "nom": "moniato", "det": "El", "genere": "m"},
-    {"emoji": "🥐", "nom": "croissant", "det": "El", "genere": "m"},
-    {"emoji": "🥯", "nom": "bagel", "det": "El", "genere": "m"},
-    {"emoji": "🍞", "nom": "pa", "det": "El", "genere": "m"},
-    {"emoji": "🥖", "nom": "pa", "det": "El", "genere": "m"},
-    {"emoji": "🥨", "nom": "pretzel", "det": "El", "genere": "m"},
-    {"emoji": "🧀", "nom": "formatge", "det": "El", "genere": "m"},
-    {"emoji": "🥚", "nom": "ou", "det": "El", "genere": "m"},
-    {"emoji": "🍳", "nom": "ou", "det": "El", "genere": "m"},
-    {"emoji": "🧈", "nom": "mantega", "det": "La", "genere": "f"},
-    {"emoji": "🥞", "nom": "tortetes", "det": "Les", "genere": "f"},
-    {"emoji": "🧇", "nom": "gofre", "det": "El", "genere": "m"},
-    {"emoji": "🥓", "nom": "bacó", "det": "El", "genere": "m"},
-    {"emoji": "🥩", "nom": "bistec", "det": "El", "genere": "m"},
-    {"emoji": "🍗", "nom": "pollastre", "det": "El", "genere": "m"},
-    {"emoji": "🍖", "nom": "costella", "det": "La", "genere": "f"},
-    {"emoji": "🌭", "nom": "gos calent", "det": "El", "genere": "m"},
-    {"emoji": "🍔", "nom": "hamburguesa", "det": "La", "genere": "f"},
-    {"emoji": "🍟", "nom": "patates", "det": "Les", "genere": "f"},
-    {"emoji": "🍕", "nom": "pizza", "det": "La", "genere": "f"},
-    {"emoji": "🥪", "nom": "entrepà", "det": "El", "genere": "m"},
-    {"emoji": "🥙", "nom": "kebab", "det": "El", "genere": "m"},
-    {"emoji": "🧆", "nom": "falafel", "det": "El", "genere": "m"},
-    {"emoji": "🌮", "nom": "taco", "det": "El", "genere": "m"},
-    {"emoji": "🌯", "nom": "burrito", "det": "El", "genere": "m"},
-    {"emoji": "🥗", "nom": "amanida", "det": "La", "genere": "f"},
-    {"emoji": "🥘", "nom": "paella", "det": "La", "genere": "f"},
-    {"emoji": "🥫", "nom": "conserva", "det": "La", "genere": "f"},
-    {"emoji": "🍝", "nom": "espaguetis", "det": "Els", "genere": "m"},
-    {"emoji": "🍜", "nom": "ramen", "det": "El", "genere": "m"},
-    {"emoji": "🍛", "nom": "curri", "det": "El", "genere": "m"},
-    {"emoji": "🍣", "nom": "sushi", "det": "El", "genere": "m"},
-    {"emoji": "🍱", "nom": "bento", "det": "El", "genere": "m"},
-    {"emoji": "🥟", "nom": "dumpling", "det": "El", "genere": "m"},
-    {"emoji": "🦪", "nom": "ostra", "det": "La", "genere": "f"},
-    {"emoji": "🦐", "nom": "gamba", "det": "La", "genere": "f"},
-    {"emoji": "🦞", "nom_cat": "llagosta", "det": "La", "genere": "f"},
-    {"emoji": "🍤", "nom": "gamba", "det": "La", "genere": "f"},
-    {"emoji": "🍦", "nom": "gelat", "det": "El", "genere": "m"},
-    {"emoji": "🍰", "nom": "pastís", "det": "El", "genere": "m"}
+    {
+      "emoji": "🍎",
+      "nom": "poma",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🍐",
+      "nom": "pera",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🍊",
+      "nom": "taronja",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🍋",
+      "nom": "llimona",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🍌",
+      "nom": "plàtan",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🍉",
+      "nom": "síndria",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🍇",
+      "nom": "raïm",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🍓",
+      "nom": "maduixa",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🍒",
+      "nom": "cirera",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🍑",
+      "nom": "préssec",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥭",
+      "nom": "mango",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🍍",
+      "nom": "pinya",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🥥",
+      "nom": "coco",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥝",
+      "nom": "kiwi",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🍅",
+      "nom": "tomàquet",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🍆",
+      "nom": "albergínia",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🥑",
+      "nom": "alvocat",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥦",
+      "nom": "bròquil",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥬",
+      "nom": "enciam",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥒",
+      "nom": "cogombre",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🌶️",
+      "nom": "bitxo",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🌽",
+      "nom": "blat de moro",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥕",
+      "nom": "pastanaga",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🧄",
+      "nom": "all",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🧅",
+      "nom": "ceba",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🥔",
+      "nom": "patata",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🍠",
+      "nom": "moniato",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥐",
+      "nom": "croissant",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥯",
+      "nom": "bagel",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🍞",
+      "nom": "pa",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥖",
+      "nom": "pa",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥨",
+      "nom": "pretzel",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🧀",
+      "nom": "formatge",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥚",
+      "nom": "ou",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🍳",
+      "nom": "ou",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🧈",
+      "nom": "mantega",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🥞",
+      "nom": "tortetes",
+      "det": "Les",
+      "genere": "f"
+    },
+    {
+      "emoji": "🧇",
+      "nom": "gofre",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥓",
+      "nom": "bacó",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥩",
+      "nom": "bistec",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🍗",
+      "nom": "pollastre",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🍖",
+      "nom": "costella",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌭",
+      "nom": "gos calent",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🍔",
+      "nom": "hamburguesa",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🍟",
+      "nom": "patates",
+      "det": "Les",
+      "genere": "f"
+    },
+    {
+      "emoji": "🍕",
+      "nom": "pizza",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🥪",
+      "nom": "entrepà",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥙",
+      "nom": "kebab",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🧆",
+      "nom": "falafel",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🌮",
+      "nom": "taco",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🌯",
+      "nom": "burrito",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥗",
+      "nom": "amanida",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🥘",
+      "nom": "paella",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🥫",
+      "nom": "conserva",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🍝",
+      "nom": "espaguetis",
+      "det": "Els",
+      "genere": "m"
+    },
+    {
+      "emoji": "🍜",
+      "nom": "ramen",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🍛",
+      "nom": "curri",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🍣",
+      "nom": "sushi",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🍱",
+      "nom": "bento",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥟",
+      "nom": "dumpling",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🦪",
+      "nom": "ostra",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🦐",
+      "nom": "gamba",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🦞",
+      "nom_cat": "llagosta",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🍤",
+      "nom": "gamba",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🍦",
+      "nom": "gelat",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🍰",
+      "nom": "pastís",
+      "det": "El",
+      "genere": "m"
+    }
   ],
   "esport": [
-    {"emoji": "⚽", "nom": "futbol", "det": "El", "genere": "m"},
-    {"emoji": "🏀", "nom": "bàsquet", "det": "El", "genere": "m"},
-    {"emoji": "🏈", "nom": "futbol americà", "det": "El", "genere": "m"},
-    {"emoji": "⚾", "nom": "bèisbol", "det": "El", "genere": "m"},
-    {"emoji": "🎾", "nom": "tennis", "det": "El", "genere": "m"},
-    {"emoji": "🏐", "nom": "voleibol", "det": "El", "genere": "m"},
-    {"emoji": "🏉", "nom": "rugbi", "det": "El", "genere": "m"},
-    {"emoji": "🎱", "nom": "billar", "det": "El", "genere": "m"},
-    {"emoji": "🏓", "nom": "ping-pong", "det": "El", "genere": "m"},
-    {"emoji": "🏸", "nom": "bàdminton", "det": "El", "genere": "m"},
-    {"emoji": "🥅", "nom": "porteria", "det": "La", "genere": "f"},
-    {"emoji": "🏒", "nom": "hoquei", "det": "El", "genere": "m"},
-    {"emoji": "🏑", "nom": "hoquei", "det": "El", "genere": "m"},
-    {"emoji": "🥍", "nom": "lacrosse", "det": "El", "genere": "m"},
-    {"emoji": "🏏", "nom": "criquet", "det": "El", "genere": "m"},
-    {"emoji": "⛳", "nom": "golf", "det": "El", "genere": "m"},
-    {"emoji": "🏹", "nom": "tir amb arc", "det": "El", "genere": "m"},
-    {"emoji": "🎣", "nom": "pesca", "det": "La", "genere": "f"},
-    {"emoji": "🥊", "nom": "boxa", "det": "La", "genere": "f"},
-    {"emoji": "🥋", "nom": "karate", "det": "El", "genere": "m"},
-    {"emoji": "⛷️", "nom": "esquí", "det": "El", "genere": "m"},
-    {"emoji": "🏂", "nom": "snowboard", "det": "El", "genere": "m"},
-    {"emoji": "🤺", "nom": "esgrima", "det": "La", "genere": "f"}
+    {
+      "emoji": "⚽",
+      "nom": "futbol",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏀",
+      "nom": "bàsquet",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏈",
+      "nom": "futbol americà",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "⚾",
+      "nom": "bèisbol",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎾",
+      "nom": "tennis",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏐",
+      "nom": "voleibol",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏉",
+      "nom": "rugbi",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎱",
+      "nom": "billar",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏓",
+      "nom": "ping-pong",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏸",
+      "nom": "bàdminton",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥅",
+      "nom": "porteria",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🏒",
+      "nom": "hoquei",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏑",
+      "nom": "hoquei",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥍",
+      "nom": "lacrosse",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏏",
+      "nom": "criquet",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "⛳",
+      "nom": "golf",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏹",
+      "nom": "tir amb arc",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎣",
+      "nom": "pesca",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🥊",
+      "nom": "boxa",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🥋",
+      "nom": "karate",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "⛷️",
+      "nom": "esquí",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏂",
+      "nom": "snowboard",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🤺",
+      "nom": "esgrima",
+      "det": "La",
+      "genere": "f"
+    }
   ],
   "roba": [
-    {"emoji": "👕", "nom": "samarreta", "det": "La", "genere": "f"},
-    {"emoji": "👚", "nom": "brusa", "det": "La", "genere": "f"},
-    {"emoji": "👖", "nom": "pantalons", "det": "Els", "genere": "m"},
-    {"emoji": "🩳", "nom": "pantalons curts", "det": "Els", "genere": "m"},
-    {"emoji": "👗", "nom": "vestit", "det": "El", "genere": "m"},
-    {"emoji": "👠", "nom": "sabates de taló", "det": "La", "genere": "f"},
-    {"emoji": "👟", "nom": "esportives", "det": "Les", "genere": "f"},
-    {"emoji": "🩴", "nom": "xancletes", "det": "Les", "genere": "f"},
-    {"emoji": "🧥", "nom": "abric", "det": "El", "genere": "m"},
-    {"emoji": "🧣", "nom": "bufanda", "det": "La", "genere": "f"},
-    {"emoji": "🧤", "nom": "guants", "det": "Els", "genere": "m"},
-    {"emoji": "🎩", "nom": "barret", "det": "El", "genere": "m"},
-    {"emoji": "🧢", "nom": "gorra", "det": "La", "genere": "f"},
-    {"emoji": "👒", "nom": "capell", "det": "El", "genere": "m"},
-    {"emoji": "👔", "nom": "corbata", "det": "La", "genere": "f"},
-    {"emoji": "🎽", "nom": "samarreta", "det": "La", "genere": "f"}
+    {
+      "emoji": "👕",
+      "nom": "samarreta",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👚",
+      "nom": "brusa",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👖",
+      "nom": "pantalons",
+      "det": "Els",
+      "genere": "m"
+    },
+    {
+      "emoji": "🩳",
+      "nom": "pantalons curts",
+      "det": "Els",
+      "genere": "m"
+    },
+    {
+      "emoji": "👗",
+      "nom": "vestit",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👠",
+      "nom": "sabates de taló",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👟",
+      "nom": "esportives",
+      "det": "Les",
+      "genere": "f"
+    },
+    {
+      "emoji": "🩴",
+      "nom": "xancletes",
+      "det": "Les",
+      "genere": "f"
+    },
+    {
+      "emoji": "🧥",
+      "nom": "abric",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🧣",
+      "nom": "bufanda",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🧤",
+      "nom": "guants",
+      "det": "Els",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎩",
+      "nom": "barret",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🧢",
+      "nom": "gorra",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👒",
+      "nom": "capell",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👔",
+      "nom": "corbata",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🎽",
+      "nom": "samarreta",
+      "det": "La",
+      "genere": "f"
+    }
   ],
   "transport": [
-    {"emoji": "🚗", "nom": "cotxe", "det": "El", "genere": "m"},
-    {"emoji": "🚕", "nom": "taxi", "det": "El", "genere": "m"},
-    {"emoji": "🚙", "nom": "SUV", "det": "El", "genere": "m"},
-    {"emoji": "🚌", "nom": "autobús", "det": "El", "genere": "m"},
-    {"emoji": "🚎", "nom": "trolleybus", "det": "El", "genere": "m"},
-    {"emoji": "🏎️", "nom": "cotxe", "det": "El", "genere": "m"},
-    {"emoji": "🚓", "nom": "cotxe policia", "det": "El", "genere": "m"},
-    {"emoji": "🚑", "nom": "ambulància", "det": "La", "genere": "f"},
-    {"emoji": "🚒", "nom": "camió", "det": "El", "genere": "m"},
-    {"emoji": "🚐", "nom": "furgoneta", "det": "La", "genere": "f"},
-    {"emoji": "🛻", "nom": "pickup", "det": "El", "genere": "m"},
-    {"emoji": "🚚", "nom": "camió", "det": "El", "genere": "m"},
-    {"emoji": "🚛", "nom": "camió", "det": "El", "genere": "m"},
-    {"emoji": "🚜", "nom": "tractor", "det": "El", "genere": "m"},
-    {"emoji": "🏍️", "nom": "moto", "det": "La", "genere": "f"},
-    {"emoji": "🛵", "nom": "scooter", "det": "El", "genere": "m"},
-    {"emoji": "🚲", "nom": "bicicleta", "det": "La", "genere": "f"},
-    {"emoji": "🛴", "nom": "patinet", "det": "El", "genere": "m"},
-    {"emoji": "🛹", "nom": "skate", "det": "El", "genere": "m"},
-    {"emoji": "🛼", "nom": "patins", "det": "Els", "genere": "m"},
-    {"emoji": "🚁", "nom": "helicòpter", "det": "El", "genere": "m"},
-    {"emoji": "✈️", "nom": "avió", "det": "El", "genere": "m"},
-    {"emoji": "🛩️", "nom": "avioneta", "det": "La", "genere": "f"},
-    {"emoji": "🚀", "nom": "coet", "det": "El", "genere": "m"},
-    {"emoji": "⛵", "nom": "veler", "det": "El", "genere": "m"},
-    {"emoji": "🚤", "nom": "llanxa", "det": "La", "genere": "f"},
-    {"emoji": "🛥️", "nom": "iot", "det": "El", "genere": "m"},
-    {"emoji": "🛳️", "nom": "creuer", "det": "El", "genere": "m"},
-    {"emoji": "⛴️", "nom": "ferri", "det": "El", "genere": "m"},
-    {"emoji": "🚢", "nom": "vaixell", "det": "El", "genere": "m"},
-    {"emoji": "🚂", "nom": "tren", "det": "El", "genere": "m"},
-    {"emoji": "🚃", "nom": "vagó", "det": "El", "genere": "m"}
+    {
+      "emoji": "🚗",
+      "nom": "cotxe",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚕",
+      "nom": "taxi",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚙",
+      "nom": "SUV",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚌",
+      "nom": "autobús",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚎",
+      "nom": "trolleybus",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏎️",
+      "nom": "cotxe",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚓",
+      "nom": "cotxe policia",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚑",
+      "nom": "ambulància",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🚒",
+      "nom": "camió",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚐",
+      "nom": "furgoneta",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🛻",
+      "nom": "pickup",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚚",
+      "nom": "camió",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚛",
+      "nom": "camió",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚜",
+      "nom": "tractor",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏍️",
+      "nom": "moto",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🛵",
+      "nom": "scooter",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚲",
+      "nom": "bicicleta",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🛴",
+      "nom": "patinet",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🛹",
+      "nom": "skate",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🛼",
+      "nom": "patins",
+      "det": "Els",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚁",
+      "nom": "helicòpter",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "✈️",
+      "nom": "avió",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🛩️",
+      "nom": "avioneta",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🚀",
+      "nom": "coet",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "⛵",
+      "nom": "veler",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚤",
+      "nom": "llanxa",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🛥️",
+      "nom": "iot",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🛳️",
+      "nom": "creuer",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "⛴️",
+      "nom": "ferri",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚢",
+      "nom": "vaixell",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚂",
+      "nom": "tren",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚃",
+      "nom": "vagó",
+      "det": "El",
+      "genere": "m"
+    }
   ],
   "lloc": [
-    {"emoji": "🏠", "nom": "casa", "det": "La", "genere": "f"},
-    {"emoji": "🏡", "nom": "casa", "det": "La", "genere": "f"},
-    {"emoji": "🏢", "nom": "edifici", "det": "El", "genere": "m"},
-    {"emoji": "🏣", "nom": "oficina correus", "det": "La", "genere": "f"},
-    {"emoji": "🏤", "nom": "correus", "det": "El", "genere": "m"},
-    {"emoji": "🏥", "nom": "hospital", "det": "El", "genere": "m"},
-    {"emoji": "🏦", "nom": "banc", "det": "El", "genere": "m"},
-    {"emoji": "🏨", "nom": "hotel", "det": "El", "genere": "m"},
-    {"emoji": "🏪", "nom": "botiga", "det": "La", "genere": "f"},
-    {"emoji": "🏫", "nom": "escola", "det": "La", "genere": "f"},
-    {"emoji": "🏬", "nom": "centre comercial", "det": "El", "genere": "m"},
-    {"emoji": "🏭", "nom": "fàbrica", "det": "La", "genere": "f"},
-    {"emoji": "🏯", "nom": "castell", "det": "El", "genere": "m"},
-    {"emoji": "🏰", "nom": "castell", "det": "El", "genere": "m"},
-    {"emoji": "💒", "nom": "església", "det": "La", "genere": "f"},
-    {"emoji": "🗼", "nom": "torre", "det": "La", "genere": "f"},
-    {"emoji": "🗽", "nom": "estàtua", "det": "La", "genere": "f"},
-    {"emoji": "⛪", "nom": "església", "det": "La", "genere": "f"},
-    {"emoji": "🕌", "nom": "mesquita", "det": "La", "genere": "f"},
-    {"emoji": "🛕", "nom": "temple", "det": "El", "genere": "m"},
-    {"emoji": "🕍", "nom": "sinagoga", "det": "La", "genere": "f"},
-    {"emoji": "⛩️", "nom": "santuari", "det": "El", "genere": "m"},
-    {"emoji": "🕋", "nom": "kaaba", "det": "La", "genere": "f"},
-    {"emoji": "🏟️", "nom": "colosseu", "det": "El", "genere": "m"},
-    {"emoji": "🗿", "nom": "moai", "det": "El", "genere": "m"},
-    {"emoji": "🏛️", "nom": "temple", "det": "El", "genere": "m"},
-    {"emoji": "🧱", "nom": "muralla", "det": "La", "genere": "f"},
-    {"emoji": "🌉", "nom": "pont", "det": "El", "genere": "m"},
-    {"emoji": "🎡", "nom": "nòria", "det": "La", "genere": "f"},
-    {"emoji": "🎢", "nom": "muntanya russa", "det": "La", "genere": "f"},
-    {"emoji": "🗺️", "nom": "mapa", "det": "El", "genere": "m"},
-    {"emoji": "🌃", "nom": "nit", "det": "La", "genere": "f"},
-    {"emoji": "🏙️", "nom": "ciutat", "det": "La", "genere": "f"},
-    {"emoji": "🌆", "nom": "capvespre", "det": "El", "genere": "m"},
-    {"emoji": "🏖️", "nom": "platja", "det": "La", "genere": "f"},
-    {"emoji": "🏜️", "nom": "desert", "det": "El", "genere": "m"}
+    {
+      "emoji": "🏠",
+      "nom": "casa",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🏡",
+      "nom": "casa",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🏢",
+      "nom": "edifici",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏣",
+      "nom": "oficina correus",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🏤",
+      "nom": "correus",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏥",
+      "nom": "hospital",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏦",
+      "nom": "banc",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏨",
+      "nom": "hotel",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏪",
+      "nom": "botiga",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🏫",
+      "nom": "escola",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🏬",
+      "nom": "centre comercial",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏭",
+      "nom": "fàbrica",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🏯",
+      "nom": "castell",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏰",
+      "nom": "castell",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "💒",
+      "nom": "església",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🗼",
+      "nom": "torre",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🗽",
+      "nom": "estàtua",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "⛪",
+      "nom": "església",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🕌",
+      "nom": "mesquita",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🛕",
+      "nom": "temple",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🕍",
+      "nom": "sinagoga",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "⛩️",
+      "nom": "santuari",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🕋",
+      "nom": "kaaba",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🏟️",
+      "nom": "colosseu",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🗿",
+      "nom": "moai",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏛️",
+      "nom": "temple",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🧱",
+      "nom": "muralla",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌉",
+      "nom": "pont",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎡",
+      "nom": "nòria",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🎢",
+      "nom": "muntanya russa",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🗺️",
+      "nom": "mapa",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🌃",
+      "nom": "nit",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🏙️",
+      "nom": "ciutat",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌆",
+      "nom": "capvespre",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏖️",
+      "nom": "platja",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🏜️",
+      "nom": "desert",
+      "det": "El",
+      "genere": "m"
+    }
   ],
   "natura": [
-    {"emoji": "🌲", "nom": "avet", "det": "El", "genere": "m"},
-    {"emoji": "🌳", "nom": "arbre", "det": "El", "genere": "m"},
-    {"emoji": "🌴", "nom": "palmera", "det": "La", "genere": "f"},
-    {"emoji": "🌵", "nom": "cactus", "det": "El", "genere": "m"},
-    {"emoji": "🍄", "nom": "bolet", "det": "El", "genere": "m"},
-    {"emoji": "🌾", "nom": "espiga", "det": "La", "genere": "f"},
-    {"emoji": "🌿", "nom": "herba", "det": "La", "genere": "f"},
-    {"emoji": "☘️", "nom": "trèvol", "det": "El", "genere": "m"},
-    {"emoji": "🍀", "nom": "trèvol", "det": "El", "genere": "m"},
-    {"emoji": "🍁", "nom": "fulla", "det": "La", "genere": "f"},
-    {"emoji": "🍂", "nom": "fulles", "det": "Les", "genere": "f"},
-    {"emoji": "🍃", "nom": "fulla", "det": "La", "genere": "f"},
-    {"emoji": "🌱", "nom": "planta", "det": "La", "genere": "f"},
-    {"emoji": "🌼", "nom": "flor", "det": "La", "genere": "f"},
-    {"emoji": "🌸", "nom": "flor", "det": "La", "genere": "f"},
-    {"emoji": "🌺", "nom": "hibisc", "det": "El", "genere": "m"},
-    {"emoji": "🌻", "nom": "gira-sol", "det": "El", "genere": "m"},
-    {"emoji": "🌹", "nom": "rosa", "det": "La", "genere": "f"},
-    {"emoji": "🥀", "nom": "rosa", "det": "La", "genere": "f"},
-    {"emoji": "🌷", "nom": "tulipa", "det": "La", "genere": "f"},
-    {"emoji": "🌎", "nom": "terra", "det": "La", "genere": "f"},
-    {"emoji": "🌍", "nom": "terra", "det": "La", "genere": "f"},
-    {"emoji": "🌏", "nom": "terra", "det": "La", "genere": "f"},
-    {"emoji": "🌋", "nom": "volcà", "det": "El", "genere": "m"},
-    {"emoji": "🗻", "nom": "Fuji", "det": "El", "genere": "m"},
-    {"emoji": "🏔️", "nom": "muntanya", "det": "La", "genere": "f"},
-    {"emoji": "⛰️", "nom": "muntanya", "det": "La", "genere": "f"},
-    {"emoji": "🌄", "nom": "sortida de sol", "det": "La", "genere": "f"},
-    {"emoji": "🌅", "nom": "sortida de sol", "det": "La", "genere": "f"},
-    {"emoji": "🌠", "nom": "estrella", "det": "La", "genere": "f"},
-    {"emoji": "🌌", "nom": "via làctia", "det": "La", "genere": "f"},
-    {"emoji": "🌙", "nom": "lluna", "det": "La", "genere": "f"},
-    {"emoji": "💧", "nom": "gota", "det": "La", "genere": "f"}
+    {
+      "emoji": "🌲",
+      "nom": "avet",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🌳",
+      "nom": "arbre",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🌴",
+      "nom": "palmera",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌵",
+      "nom": "cactus",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🍄",
+      "nom": "bolet",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🌾",
+      "nom": "espiga",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌿",
+      "nom": "herba",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "☘️",
+      "nom": "trèvol",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🍀",
+      "nom": "trèvol",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🍁",
+      "nom": "fulla",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🍂",
+      "nom": "fulles",
+      "det": "Les",
+      "genere": "f"
+    },
+    {
+      "emoji": "🍃",
+      "nom": "fulla",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌱",
+      "nom": "planta",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌼",
+      "nom": "flor",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌸",
+      "nom": "flor",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌺",
+      "nom": "hibisc",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🌻",
+      "nom": "gira-sol",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🌹",
+      "nom": "rosa",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🥀",
+      "nom": "rosa",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌷",
+      "nom": "tulipa",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌎",
+      "nom": "terra",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌍",
+      "nom": "terra",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌏",
+      "nom": "terra",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌋",
+      "nom": "volcà",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🗻",
+      "nom": "Fuji",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏔️",
+      "nom": "muntanya",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "⛰️",
+      "nom": "muntanya",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌄",
+      "nom": "sortida de sol",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌅",
+      "nom": "sortida de sol",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌠",
+      "nom": "estrella",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌌",
+      "nom": "via làctia",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌙",
+      "nom": "lluna",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "💧",
+      "nom": "gota",
+      "det": "La",
+      "genere": "f"
+    }
   ],
   "clima": [
-    {"emoji": "☀️", "nom": "sol", "det": "El", "genere": "m"},
-    {"emoji": "🌤️", "nom": "sol", "det": "El", "genere": "m"},
-    {"emoji": "⛅", "nom": "núvols", "det": "Els", "genere": "m"},
-    {"emoji": "🌦️", "nom": "pluja", "det": "La", "genere": "f"},
-    {"emoji": "🌧️", "nom": "pluja", "det": "La", "genere": "f"},
-    {"emoji": "⛈️", "nom": "tempesta", "det": "La", "genere": "f"},
-    {"emoji": "🌩️", "nom": "llamp", "det": "El", "genere": "m"},
-    {"emoji": "🌨️", "nom": "neu", "det": "La", "genere": "f"},
-    {"emoji": "❄️", "nom": "floc de neu", "det": "El", "genere": "m"},
-    {"emoji": "☃️", "nom": "ninot neu", "det": "El", "genere": "m"},
-    {"emoji": "⛄", "nom": "ninot neu", "det": "El", "genere": "m"},
-    {"emoji": "🌬️", "nom": "vent", "det": "El", "genere": "m"},
-    {"emoji": "💨", "nom": "vent", "det": "El", "genere": "m"},
-    {"emoji": "🌪️", "nom": "tornado", "det": "El", "genere": "m"},
-    {"emoji": "🌈", "nom": "arc de Sant Martí", "det": "El", "genere": "m"},
-    {"emoji": "☁️", "nom": "núvol", "det": "El", "genere": "m"},
-    {"emoji": "⚡", "nom": "llamp", "det": "El", "genere": "m"},
-    {"emoji": "🔥", "nom": "foc", "det": "El", "genere": "m"},
-    {"emoji": "🌊", "nom": "onada", "det": "La", "genere": "f"},
-    {"emoji": "🌁", "nom": "boira", "det": "La", "genere": "f"}
+    {
+      "emoji": "☀️",
+      "nom": "sol",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🌤️",
+      "nom": "sol",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "⛅",
+      "nom": "núvols",
+      "det": "Els",
+      "genere": "m"
+    },
+    {
+      "emoji": "🌦️",
+      "nom": "pluja",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌧️",
+      "nom": "pluja",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "⛈️",
+      "nom": "tempesta",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌩️",
+      "nom": "llamp",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🌨️",
+      "nom": "neu",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "❄️",
+      "nom": "floc de neu",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "☃️",
+      "nom": "ninot neu",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "⛄",
+      "nom": "ninot neu",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🌬️",
+      "nom": "vent",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "💨",
+      "nom": "vent",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🌪️",
+      "nom": "tornado",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🌈",
+      "nom": "arc de Sant Martí",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "☁️",
+      "nom": "núvol",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "⚡",
+      "nom": "llamp",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🔥",
+      "nom": "foc",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🌊",
+      "nom": "onada",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌁",
+      "nom": "boira",
+      "det": "La",
+      "genere": "f"
+    }
   ],
   "accio": [
-    {"emoji": "🏃", "nom": "córrer", "det": "El", "genere": "m"},
-    {"emoji": "🚶", "nom": "caminar", "det": "El", "genere": "m"},
-    {"emoji": "🧍", "nom": "dret", "det": "El", "genere": "m"},
-    {"emoji": "🧎", "nom": "agenollat", "det": "El", "genere": "m"},
-    {"emoji": "💃", "nom": "ballar", "det": "El", "genere": "m"},
-    {"emoji": "🕺", "nom": "ballar", "det": "El", "genere": "m"},
-    {"emoji": "🧘", "nom": "meditar", "det": "El", "genere": "m"},
-    {"emoji": "🏋️", "nom": "aixecar peses", "det": "El", "genere": "m"},
-    {"emoji": "🤸", "nom": "fer el pi", "det": "El", "genere": "m"},
-    {"emoji": "🤼", "nom": "lluita", "det": "La", "genere": "f"},
-    {"emoji": "🤽", "nom": "waterpolo", "det": "El", "genere": "m"},
-    {"emoji": "🤾", "nom": "handbol", "det": "El", "genere": "m"},
-    {"emoji": "🤹", "nom": "malabarisme", "det": "El", "genere": "m"},
-    {"emoji": "🧗", "nom": "escalar", "det": "El", "genere": "m"},
-    {"emoji": "🏊", "nom": "nedar", "det": "El", "genere": "m"},
-    {"emoji": "🏄", "nom": "surf", "det": "El", "genere": "m"},
-    {"emoji": "🚣", "nom": "remar", "det": "El", "genere": "m"},
-    {"emoji": "🚴", "nom": "anar en bici", "det": "El", "genere": "m"},
-    {"emoji": "🚵", "nom": "BTT", "det": "El", "genere": "m"},
-    {"emoji": "🏇", "nom": "curses", "det": "La", "genere": "f"},
-    {"emoji": "🏌️", "nom": "golf", "det": "El", "genere": "m"}
+    {
+      "emoji": "🏃",
+      "nom": "córrer",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚶",
+      "nom": "caminar",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🧍",
+      "nom": "dret",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🧎",
+      "nom": "agenollat",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "💃",
+      "nom": "ballar",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🕺",
+      "nom": "ballar",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🧘",
+      "nom": "meditar",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏋️",
+      "nom": "aixecar peses",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🤸",
+      "nom": "fer el pi",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🤼",
+      "nom": "lluita",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🤽",
+      "nom": "waterpolo",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🤾",
+      "nom": "handbol",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🤹",
+      "nom": "malabarisme",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🧗",
+      "nom": "escalar",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏊",
+      "nom": "nedar",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏄",
+      "nom": "surf",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚣",
+      "nom": "remar",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚴",
+      "nom": "anar en bici",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚵",
+      "nom": "BTT",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏇",
+      "nom": "curses",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🏌️",
+      "nom": "golf",
+      "det": "El",
+      "genere": "m"
+    }
   ],
   "emocio": [
-    {"emoji": "😀", "nom": "content", "det": "El", "genere": "m"},
-    {"emoji": "😃", "nom": "feliç", "det": "El", "genere": "m"},
-    {"emoji": "😄", "nom": "riure", "det": "El", "genere": "m"},
-    {"emoji": "😁", "nom": "riure", "det": "El", "genere": "m"},
-    {"emoji": "😆", "nom": "riure", "det": "El", "genere": "m"},
-    {"emoji": "😅", "nom": "riure", "det": "El", "genere": "m"},
-    {"emoji": "😂", "nom": "riure", "det": "El", "genere": "m"},
-    {"emoji": "🤣", "nom": "riure", "det": "El", "genere": "m"},
-    {"emoji": "😊", "nom": "somriure", "det": "El", "genere": "m"},
-    {"emoji": "😇", "nom": "àngel", "det": "El", "genere": "m"},
-    {"emoji": "🙂", "nom": "cara feliç", "det": "La", "genere": "f"},
-    {"emoji": "🙃", "nom": "cara", "det": "La", "genere": "f"},
-    {"emoji": "😉", "nom": "ullada", "det": "La", "genere": "f"},
-    {"emoji": "😌", "nom": "alleujat", "det": "El", "genere": "m"},
-    {"emoji": "😍", "nom": "enamorat", "det": "El", "genere": "m"},
-    {"emoji": "🥰", "nom": "amor", "det": "El", "genere": "m"},
-    {"emoji": "😘", "nom": "petó", "det": "El", "genere": "m"},
-    {"emoji": "😗", "nom": "petó", "det": "El", "genere": "m"},
-    {"emoji": "😙", "nom": "petó", "det": "El", "genere": "m"},
-    {"emoji": "😚", "nom": "petó", "det": "El", "genere": "m"},
-    {"emoji": "😋", "nom": "deliciós", "det": "El", "genere": "m"},
-    {"emoji": "😛", "nom": "llengua", "det": "La", "genere": "f"},
-    {"emoji": "😝", "nom": "llengua", "det": "La", "genere": "f"},
-    {"emoji": "😜", "nom": "ullada", "det": "La", "genere": "f"},
-    {"emoji": "🤪", "nom": "boig", "det": "El", "genere": "m"},
-    {"emoji": "🤨", "nom": "cella", "det": "La", "genere": "f"},
-    {"emoji": "🧐", "nom": "monocle", "det": "El", "genere": "m"},
-    {"emoji": "🤓", "nom": "friki", "det": "El", "genere": "m"},
-    {"emoji": "😎", "nom": "guai", "det": "El", "genere": "m"},
-    {"emoji": "🤩", "nom": "estrelles", "det": "La", "genere": "f"},
-    {"emoji": "🥳", "nom": "festa", "det": "La", "genere": "f"},
-    {"emoji": "😏", "nom": "somriure", "det": "El", "genere": "m"},
-    {"emoji": "😢", "nom": "trist", "det": "El", "genere": "m"},
-    {"emoji": "😡", "nom": "enfadat", "det": "El", "genere": "m"},
-    {"emoji": "😭", "nom": "plorar", "det": "El", "genere": "m"},
-    {"emoji": "😨", "nom": "por", "det": "La", "genere": "f"},
-    {"emoji": "😱", "nom": "sorpresa", "det": "La", "genere": "f"},
-    {"emoji": "😤", "nom": "enfadat", "det": "El", "genere": "m"},
-    {"emoji": "😞", "nom": "decebut", "det": "El", "genere": "m"},
-    {"emoji": "😔", "nom": "pensatiu", "det": "El", "genere": "m"}
+    {
+      "emoji": "😀",
+      "nom": "content",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😃",
+      "nom": "feliç",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😄",
+      "nom": "riure",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😁",
+      "nom": "riure",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😆",
+      "nom": "riure",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😅",
+      "nom": "riure",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😂",
+      "nom": "riure",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🤣",
+      "nom": "riure",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😊",
+      "nom": "somriure",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😇",
+      "nom": "àngel",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🙂",
+      "nom": "cara feliç",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🙃",
+      "nom": "cara",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "😉",
+      "nom": "ullada",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "😌",
+      "nom": "alleujat",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😍",
+      "nom": "enamorat",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥰",
+      "nom": "amor",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😘",
+      "nom": "petó",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😗",
+      "nom": "petó",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😙",
+      "nom": "petó",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😚",
+      "nom": "petó",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😋",
+      "nom": "deliciós",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😛",
+      "nom": "llengua",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "😝",
+      "nom": "llengua",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "😜",
+      "nom": "ullada",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🤪",
+      "nom": "boig",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🤨",
+      "nom": "cella",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🧐",
+      "nom": "monocle",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🤓",
+      "nom": "friki",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😎",
+      "nom": "guai",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🤩",
+      "nom": "estrelles",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🥳",
+      "nom": "festa",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "😏",
+      "nom": "somriure",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😢",
+      "nom": "trist",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😡",
+      "nom": "enfadat",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😭",
+      "nom": "plorar",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😨",
+      "nom": "por",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "😱",
+      "nom": "sorpresa",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "😤",
+      "nom": "enfadat",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😞",
+      "nom": "decebut",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "😔",
+      "nom": "pensatiu",
+      "det": "El",
+      "genere": "m"
+    }
   ],
   "objecte": [
-    {"emoji": "📱", "nom": "mòbil", "det": "El", "genere": "m"},
-    {"emoji": "💻", "nom": "ordinador", "det": "El", "genere": "m"},
-    {"emoji": "⌚", "nom": "rellotge", "det": "El", "genere": "m"},
-    {"emoji": "🖥️", "nom": "ordinador", "det": "El", "genere": "m"},
-    {"emoji": "🖨️", "nom": "impressora", "det": "La", "genere": "f"},
-    {"emoji": "🖱️", "nom": "ratolí", "det": "El", "genere": "m"},
-    {"emoji": "💽", "nom": "disc", "det": "El", "genere": "m"},
-    {"emoji": "💾", "nom": "diskette", "det": "El", "genere": "m"},
-    {"emoji": "💿", "nom": "CD", "det": "El", "genere": "m"},
-    {"emoji": "📀", "nom": "DVD", "det": "El", "genere": "m"},
-    {"emoji": "📷", "nom": "càmera", "det": "La", "genere": "f"},
-    {"emoji": "📹", "nom": "càmera", "det": "La", "genere": "f"},
-    {"emoji": "📺", "nom": "tele", "det": "La", "genere": "f"},
-    {"emoji": "📻", "nom": "ràdio", "det": "La", "genere": "f"},
-    {"emoji": "🎙️", "nom": "micròfon", "det": "El", "genere": "m"},
-    {"emoji": "🧭", "nom": "brúixola", "det": "La", "genere": "f"},
-    {"emoji": "⏱️", "nom": "cronòmetre", "det": "El", "genere": "m"},
-    {"emoji": "⏲️", "nom": "temporitzador", "det": "El", "genere": "m"},
-    {"emoji": "🕰️", "nom": "rellotge", "det": "El", "genere": "m"},
-    {"emoji": "📡", "nom": "antena", "det": "La", "genere": "f"},
-    {"emoji": "🔋", "nom": "bateria", "det": "La", "genere": "f"},
-    {"emoji": "🔌", "nom": "endoll", "det": "El", "genere": "m"},
-    {"emoji": "💡", "nom": "bombeta", "det": "La", "genere": "f"},
-    {"emoji": "🔦", "nom": "llanterna", "det": "La", "genere": "f"},
-    {"emoji": "🕯️", "nom": "espelma", "det": "La", "genere": "f"},
-    {"emoji": "📚", "nom": "llibre", "det": "El", "genere": "m"},
-    {"emoji": "🪑", "nom": "cadira", "det": "La", "genere": "f"},
-    {"emoji": "🛏️", "nom": "llit", "det": "El", "genere": "m"},
-    {"emoji": "🔑", "nom": "clau", "det": "La", "genere": "f"},
-    {"emoji": "🧹", "nom": "escombra", "det": "La", "genere": "f"},
-    {"emoji": "🪞", "nom": "mirall", "det": "El", "genere": "m"},
-    {"emoji": "🚪", "nom": "porta", "det": "La", "genere": "f"},
-    {"emoji": "🪟", "nom": "finestra", "det": "La", "genere": "f"},
-    {"emoji": "🛋️", "nom": "sofà", "det": "El", "genere": "m"},
-    {"emoji": "🚽", "nom": "vàter", "det": "El", "genere": "m"},
-    {"emoji": "🛁", "nom": "banyera", "det": "La", "genere": "f"},
-    {"emoji": "👀", "nom": "ulls", "det": "Els", "genere": "m"},
-    {"emoji": "👂", "nom": "orella", "det": "La", "genere": "f"},
-    {"emoji": "👃", "nom": "nas", "det": "El", "genere": "m"},
-    {"emoji": "👄", "nom": "boca", "det": "La", "genere": "f"},
-    {"emoji": "✋", "nom": "mà", "det": "La", "genere": "f"},
-    {"emoji": "🦶", "nom": "peu", "det": "El", "genere": "m"},
-    {"emoji": "✏️", "nom": "llapis", "det": "El", "genere": "m"},
-    {"emoji": "📏", "nom": "regle", "det": "El", "genere": "m"},
-    {"emoji": "✂️", "nom": "tisores", "det": "Les", "genere": "f"},
-    {"emoji": "🎒", "nom": "motxilla", "det": "La", "genere": "f"},
-    {"emoji": "📐", "nom": "escaire", "det": "El", "genere": "m"},
-    {"emoji": "🖍️", "nom": "retolador", "det": "El", "genere": "m"},
-    {"emoji": "🎟️", "nom": "entrada", "det": "La", "genere": "f"},
-    {"emoji": "🎫", "nom": "bitllet", "det": "El", "genere": "m"},
-    {"emoji": "☔", "nom": "paragües", "det": "El", "genere": "m"},
-    {"emoji": "🐚", "nom": "closca", "det": "La", "genere": "f"}
+    {
+      "emoji": "📱",
+      "nom": "mòbil",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "💻",
+      "nom": "ordinador",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "⌚",
+      "nom": "rellotge",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🖥️",
+      "nom": "ordinador",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🖨️",
+      "nom": "impressora",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🖱️",
+      "nom": "ratolí",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "💽",
+      "nom": "disc",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "💾",
+      "nom": "diskette",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "💿",
+      "nom": "CD",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "📀",
+      "nom": "DVD",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "📷",
+      "nom": "càmera",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "📹",
+      "nom": "càmera",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "📺",
+      "nom": "tele",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "📻",
+      "nom": "ràdio",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🎙️",
+      "nom": "micròfon",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🧭",
+      "nom": "brúixola",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "⏱️",
+      "nom": "cronòmetre",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "⏲️",
+      "nom": "temporitzador",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🕰️",
+      "nom": "rellotge",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "📡",
+      "nom": "antena",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🔋",
+      "nom": "bateria",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🔌",
+      "nom": "endoll",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "💡",
+      "nom": "bombeta",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🔦",
+      "nom": "llanterna",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🕯️",
+      "nom": "espelma",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "📚",
+      "nom": "llibre",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🪑",
+      "nom": "cadira",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🛏️",
+      "nom": "llit",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🔑",
+      "nom": "clau",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🧹",
+      "nom": "escombra",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🪞",
+      "nom": "mirall",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚪",
+      "nom": "porta",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🪟",
+      "nom": "finestra",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🛋️",
+      "nom": "sofà",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚽",
+      "nom": "vàter",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🛁",
+      "nom": "banyera",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👀",
+      "nom": "ulls",
+      "det": "Els",
+      "genere": "m"
+    },
+    {
+      "emoji": "👂",
+      "nom": "orella",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👃",
+      "nom": "nas",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👄",
+      "nom": "boca",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "✋",
+      "nom": "mà",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🦶",
+      "nom": "peu",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "✏️",
+      "nom": "llapis",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "📏",
+      "nom": "regle",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "✂️",
+      "nom": "tisores",
+      "det": "Les",
+      "genere": "f"
+    },
+    {
+      "emoji": "🎒",
+      "nom": "motxilla",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "📐",
+      "nom": "escaire",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🖍️",
+      "nom": "retolador",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎟️",
+      "nom": "entrada",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🎫",
+      "nom": "bitllet",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "☔",
+      "nom": "paragües",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🐚",
+      "nom": "closca",
+      "det": "La",
+      "genere": "f"
+    }
   ],
   "musica": [
-    {"emoji": "🎸", "nom": "guitarra", "det": "La", "genere": "f"},
-    {"emoji": "🎻", "nom": "violí", "det": "El", "genere": "m"},
-    {"emoji": "🥁", "nom": "bateria", "det": "La", "genere": "f"},
-    {"emoji": "🎺", "nom": "trompeta", "det": "La", "genere": "f"},
-    {"emoji": "🎷", "nom": "saxòfon", "det": "El", "genere": "m"},
-    {"emoji": "🪕", "nom": "banjo", "det": "El", "genere": "m"},
-    {"emoji": "🎹", "nom": "piano", "det": "El", "genere": "m"},
-    {"emoji": "🎤", "nom": "micròfon", "det": "El", "genere": "m"},
-    {"emoji": "🎵", "nom": "música", "det": "La", "genere": "f"}
+    {
+      "emoji": "🎸",
+      "nom": "guitarra",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🎻",
+      "nom": "violí",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥁",
+      "nom": "bateria",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🎺",
+      "nom": "trompeta",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🎷",
+      "nom": "saxòfon",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🪕",
+      "nom": "banjo",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎹",
+      "nom": "piano",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎤",
+      "nom": "micròfon",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎵",
+      "nom": "música",
+      "det": "La",
+      "genere": "f"
+    }
   ],
   "festa": [
-    {"emoji": "🎉", "nom": "festa", "det": "La", "genere": "f"},
-    {"emoji": "🎊", "nom": "confeti", "det": "El", "genere": "m"},
-    {"emoji": "🎈", "nom": "globus", "det": "El", "genere": "m"},
-    {"emoji": "🎁", "nom": "regal", "det": "El", "genere": "m"},
-    {"emoji": "🎀", "nom": "llaç", "det": "El", "genere": "m"},
-    {"emoji": "🏆", "nom": "trofeu", "det": "El", "genere": "m"},
-    {"emoji": "🏅", "nom": "medalla", "det": "La", "genere": "f"},
-    {"emoji": "🥇", "nom": "medalla", "det": "La", "genere": "f"},
-    {"emoji": "🥈", "nom": "medalla", "det": "La", "genere": "f"},
-    {"emoji": "🥉", "nom": "medalla", "det": "La", "genere": "f"}
+    {
+      "emoji": "🎉",
+      "nom": "festa",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🎊",
+      "nom": "confeti",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎈",
+      "nom": "globus",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎁",
+      "nom": "regal",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎀",
+      "nom": "llaç",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏆",
+      "nom": "trofeu",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏅",
+      "nom": "medalla",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🥇",
+      "nom": "medalla",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🥈",
+      "nom": "medalla",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🥉",
+      "nom": "medalla",
+      "det": "La",
+      "genere": "f"
+    }
   ],
   "direccio": [
-    {"emoji": "⬆️", "nom": "amunt", "det": "", "genere": "m"},
-    {"emoji": "⬇️", "nom": "avall", "det": "", "genere": "m"},
-    {"emoji": "⬅️", "nom": "esquerra", "det": "", "genere": "f"},
-    {"emoji": "➡️", "nom": "dreta", "det": "", "genere": "f"},
-    {"emoji": "↗️", "nom": "amunt a la dreta", "det": "", "genere": "m"},
-    {"emoji": "↘️", "nom": "avall a la dreta", "det": "", "genere": "m"},
-    {"emoji": "↙️", "nom": "avall a l'esquerra", "det": "", "genere": "m"},
-    {"emoji": "↖️", "nom": "amunt a l'esquerra", "det": "", "genere": "m"}
+    {
+      "emoji": "⬆️",
+      "nom": "amunt",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "⬇️",
+      "nom": "avall",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "⬅️",
+      "nom": "esquerra",
+      "det": "",
+      "genere": "f"
+    },
+    {
+      "emoji": "➡️",
+      "nom": "dreta",
+      "det": "",
+      "genere": "f"
+    },
+    {
+      "emoji": "↗️",
+      "nom": "amunt a la dreta",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "↘️",
+      "nom": "avall a la dreta",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "↙️",
+      "nom": "avall a l'esquerra",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "↖️",
+      "nom": "amunt a l'esquerra",
+      "det": "",
+      "genere": "m"
+    }
   ],
   "posicio": [
-    {"emoji": "🔼", "nom": "a sobre", "det": "", "genere": "m"},
-    {"emoji": "🔽", "nom": "a sota", "det": "", "genere": "m"},
-    {"emoji": "◀️", "nom": "a l'esquerra", "det": "", "genere": "f"},
-    {"emoji": "▶️", "nom": "a la dreta", "det": "", "genere": "f"},
-    {"emoji": "⏭️", "nom": "davant", "det": "", "genere": "m"},
-    {"emoji": "⏮️", "nom": "darrere", "det": "", "genere": "m"},
-    {"emoji": "📥", "nom": "dins", "det": "", "genere": "m"},
-    {"emoji": "📤", "nom": "fora", "det": "", "genere": "m"},
-    {"emoji": "↔️", "nom": "al costat", "det": "", "genere": "m"},
-    {"emoji": "⏫", "nom": "a dalt", "det": "", "genere": "m"},
-    {"emoji": "⏬", "nom": "a baix", "det": "", "genere": "m"}
+    {
+      "emoji": "🔼",
+      "nom": "a sobre",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "🔽",
+      "nom": "a sota",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "◀️",
+      "nom": "a l'esquerra",
+      "det": "",
+      "genere": "f"
+    },
+    {
+      "emoji": "▶️",
+      "nom": "a la dreta",
+      "det": "",
+      "genere": "f"
+    },
+    {
+      "emoji": "⏭️",
+      "nom": "davant",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "⏮️",
+      "nom": "darrere",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "📥",
+      "nom": "dins",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "📤",
+      "nom": "fora",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "↔️",
+      "nom": "al costat",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "⏫",
+      "nom": "a dalt",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "⏬",
+      "nom": "a baix",
+      "det": "",
+      "genere": "m"
+    }
   ],
   "temps": [
-    {"emoji": "🕐", "nom": "la una", "det": "", "genere": "f"},
-    {"emoji": "🕑", "nom": "les dues", "det": "", "genere": "f"},
-    {"emoji": "🕒", "nom": "les tres", "det": "", "genere": "f"},
-    {"emoji": "🕓", "nom": "les quatre", "det": "", "genere": "f"},
-    {"emoji": "🕔", "nom": "les cinc", "det": "", "genere": "f"},
-    {"emoji": "🕕", "nom": "les sis", "det": "", "genere": "f"},
-    {"emoji": "🕖", "nom": "les set", "det": "", "genere": "f"},
-    {"emoji": "🕗", "nom": "les vuit", "det": "", "genere": "f"},
-    {"emoji": "🕘", "nom": "les nou", "det": "", "genere": "f"},
-    {"emoji": "🕙", "nom": "les deu", "det": "", "genere": "f"},
-    {"emoji": "🕚", "nom": "les onze", "det": "", "genere": "f"},
-    {"emoji": "🕛", "nom": "les dotze", "det": "", "genere": "f"},
-    {"emoji": "⏰", "nom": "despertador", "det": "El", "genere": "m"},
-    {"emoji": "⏳", "nom": "temps d'espera", "det": "El", "genere": "m"},
-    {"emoji": "⌛", "nom": "rellotge de sorra", "det": "El", "genere": "m"}
+    {
+      "emoji": "🕐",
+      "nom": "la una",
+      "det": "",
+      "genere": "f"
+    },
+    {
+      "emoji": "🕑",
+      "nom": "les dues",
+      "det": "",
+      "genere": "f"
+    },
+    {
+      "emoji": "🕒",
+      "nom": "les tres",
+      "det": "",
+      "genere": "f"
+    },
+    {
+      "emoji": "🕓",
+      "nom": "les quatre",
+      "det": "",
+      "genere": "f"
+    },
+    {
+      "emoji": "🕔",
+      "nom": "les cinc",
+      "det": "",
+      "genere": "f"
+    },
+    {
+      "emoji": "🕕",
+      "nom": "les sis",
+      "det": "",
+      "genere": "f"
+    },
+    {
+      "emoji": "🕖",
+      "nom": "les set",
+      "det": "",
+      "genere": "f"
+    },
+    {
+      "emoji": "🕗",
+      "nom": "les vuit",
+      "det": "",
+      "genere": "f"
+    },
+    {
+      "emoji": "🕘",
+      "nom": "les nou",
+      "det": "",
+      "genere": "f"
+    },
+    {
+      "emoji": "🕙",
+      "nom": "les deu",
+      "det": "",
+      "genere": "f"
+    },
+    {
+      "emoji": "🕚",
+      "nom": "les onze",
+      "det": "",
+      "genere": "f"
+    },
+    {
+      "emoji": "🕛",
+      "nom": "les dotze",
+      "det": "",
+      "genere": "f"
+    },
+    {
+      "emoji": "⏰",
+      "nom": "despertador",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "⏳",
+      "nom": "temps d'espera",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "⌛",
+      "nom": "rellotge de sorra",
+      "det": "El",
+      "genere": "m"
+    }
   ],
   "numero": [
-    {"emoji": "0️⃣", "nom": "zero", "det": "", "genere": "m"},
-    {"emoji": "1️⃣", "nom": "u", "det": "", "genere": "m"},
-    {"emoji": "2️⃣", "nom": "dos", "det": "", "genere": "m"},
-    {"emoji": "3️⃣", "nom": "tres", "det": "", "genere": "m"},
-    {"emoji": "4️⃣", "nom": "quatre", "det": "", "genere": "m"},
-    {"emoji": "5️⃣", "nom": "cinc", "det": "", "genere": "m"},
-    {"emoji": "6️⃣", "nom": "sis", "det": "", "genere": "m"},
-    {"emoji": "7️⃣", "nom": "set", "det": "", "genere": "m"},
-    {"emoji": "8️⃣", "nom": "vuit", "det": "", "genere": "m"},
-    {"emoji": "9️⃣", "nom": "nou", "det": "", "genere": "m"},
-    {"emoji": "🔟", "nom": "deu", "det": "", "genere": "m"}
+    {
+      "emoji": "0️⃣",
+      "nom": "zero",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "1️⃣",
+      "nom": "u",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "2️⃣",
+      "nom": "dos",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "3️⃣",
+      "nom": "tres",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "4️⃣",
+      "nom": "quatre",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "5️⃣",
+      "nom": "cinc",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "6️⃣",
+      "nom": "sis",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "7️⃣",
+      "nom": "set",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "8️⃣",
+      "nom": "vuit",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "9️⃣",
+      "nom": "nou",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "🔟",
+      "nom": "deu",
+      "det": "",
+      "genere": "m"
+    }
   ],
   "forma_color": [
-    {"emoji": "🔴", "nom": "cercle vermell", "det": "El", "genere": "m"},
-    {"emoji": "🟠", "nom": "cercle taronja", "det": "El", "genere": "m"},
-    {"emoji": "🟡", "nom": "cercle groc", "det": "El", "genere": "m"},
-    {"emoji": "🟢", "nom": "cercle verd", "det": "El", "genere": "m"},
-    {"emoji": "🔵", "nom": "cercle blau", "det": "El", "genere": "m"},
-    {"emoji": "🟣", "nom": "cercle lila", "det": "El", "genere": "m"},
-    {"emoji": "⚫", "nom": "cercle negre", "det": "El", "genere": "m"},
-    {"emoji": "⚪", "nom": "cercle blanc", "det": "El", "genere": "m"},
-    {"emoji": "🔺", "nom": "triangle vermell", "det": "El", "genere": "m"},
-    {"emoji": "🔶", "nom": "rombe taronja", "det": "El", "genere": "m"},
-    {"emoji": "🔷", "nom": "rombe blau", "det": "El", "genere": "m"},
-    {"emoji": "▪️", "nom": "quadrat negre", "det": "El", "genere": "m"},
-    {"emoji": "▫️", "nom": "quadrat blanc", "det": "El", "genere": "m"}
+    {
+      "emoji": "🔴",
+      "nom": "cercle vermell",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🟠",
+      "nom": "cercle taronja",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🟡",
+      "nom": "cercle groc",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🟢",
+      "nom": "cercle verd",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🔵",
+      "nom": "cercle blau",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🟣",
+      "nom": "cercle lila",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "⚫",
+      "nom": "cercle negre",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "⚪",
+      "nom": "cercle blanc",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🔺",
+      "nom": "triangle vermell",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🔶",
+      "nom": "rombe taronja",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🔷",
+      "nom": "rombe blau",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "▪️",
+      "nom": "quadrat negre",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "▫️",
+      "nom": "quadrat blanc",
+      "det": "El",
+      "genere": "m"
+    }
   ],
   "so": [
-    {"emoji": "🔔", "nom": "campana", "det": "La", "genere": "f"},
-    {"emoji": "🔊", "nom": "so alt", "det": "El", "genere": "m"},
-    {"emoji": "🔉", "nom": "so mitjà", "det": "El", "genere": "m"},
-    {"emoji": "🔈", "nom": "so baix", "det": "El", "genere": "m"},
-    {"emoji": "📢", "nom": "altaveu", "det": "El", "genere": "m"}
+    {
+      "emoji": "🔔",
+      "nom": "campana",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🔊",
+      "nom": "so alt",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🔉",
+      "nom": "so mitjà",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🔈",
+      "nom": "so baix",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "📢",
+      "nom": "altaveu",
+      "det": "El",
+      "genere": "m"
+    }
   ],
   "simbol": [
-    {"emoji": "✅", "nom": "correcte", "det": "", "genere": "m"},
-    {"emoji": "❌", "nom": "incorrecte", "det": "", "genere": "m"},
-    {"emoji": "✔️", "nom": "vist", "det": "", "genere": "m"},
-    {"emoji": "⭐", "nom": "estrella", "det": "La", "genere": "f"},
-    {"emoji": "🌟", "nom": "estrella", "det": "La", "genere": "f"},
-    {"emoji": "💯", "nom": "cent", "det": "", "genere": "m"},
-    {"emoji": "❗", "nom": "exclamació", "det": "La", "genere": "f"},
-    {"emoji": "❓", "nom": "interrogació", "det": "La", "genere": "f"}
+    {
+      "emoji": "✅",
+      "nom": "correcte",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "❌",
+      "nom": "incorrecte",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "✔️",
+      "nom": "vist",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "⭐",
+      "nom": "estrella",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌟",
+      "nom": "estrella",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "💯",
+      "nom": "cent",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "❗",
+      "nom": "exclamació",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "❓",
+      "nom": "interrogació",
+      "det": "La",
+      "genere": "f"
+    }
   ],
   "pregunta": [
-    {"emoji": "❓", "nom": "què", "det": "", "genere": "m"},
-    {"emoji": "🧑‍🦰", "nom": "qui", "det": "", "genere": "m"},
-    {"emoji": "📍", "nom": "on", "det": "", "genere": "m"},
-    {"emoji": "🕰️", "nom": "quan", "det": "", "genere": "m"},
-    {"emoji": "❔", "nom": "per què", "det": "", "genere": "m"},
-    {"emoji": "🤷", "nom": "com", "det": "", "genere": "m"},
-    {"emoji": "🔢", "nom": "quant", "det": "", "genere": "m"}
+    {
+      "emoji": "❓",
+      "nom": "què",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "🧑‍🦰",
+      "nom": "qui",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "📍",
+      "nom": "on",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "🕰️",
+      "nom": "quan",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "❔",
+      "nom": "per què",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "🤷",
+      "nom": "com",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "🔢",
+      "nom": "quant",
+      "det": "",
+      "genere": "m"
+    }
   ],
   "cortesia": [
-    {"emoji": "👋", "nom": "bon dia", "det": "", "genere": "m"},
-    {"emoji": "🙏", "nom": "si us plau", "det": "", "genere": "m"},
-    {"emoji": "😊", "nom": "gràcies", "det": "", "genere": "m"},
-    {"emoji": "🙇", "nom": "perdona", "det": "", "genere": "m"},
-    {"emoji": "🎉", "nom": "felicitats", "det": "", "genere": "m"},
-    {"emoji": "🤝", "nom": "hola", "det": "", "genere": "m"},
-    {"emoji": "👋🏻", "nom": "adéu", "det": "", "genere": "m"}
+    {
+      "emoji": "👋",
+      "nom": "bon dia",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "🙏",
+      "nom": "si us plau",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "😊",
+      "nom": "gràcies",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "🙇",
+      "nom": "perdona",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎉",
+      "nom": "felicitats",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "🤝",
+      "nom": "hola",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "👋🏻",
+      "nom": "adéu",
+      "det": "",
+      "genere": "m"
+    }
   ],
   "possessiu": [
-    {"emoji": "🫳", "nom": "meu", "det": "El", "genere": "m"},
-    {"emoji": "🫴", "nom": "teu", "det": "El", "genere": "m"},
-    {"emoji": "👉", "nom": "aquest", "det": "", "genere": "m"},
-    {"emoji": "👈", "nom": "aquell", "det": "", "genere": "m"},
-    {"emoji": "👆", "nom": "aquesta", "det": "", "genere": "f"},
-    {"emoji": "👇", "nom": "aquella", "det": "", "genere": "f"},
-    {"emoji": "✋", "nom": "meva", "det": "La", "genere": "f"}
+    {
+      "emoji": "🫳",
+      "nom": "meu",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🫴",
+      "nom": "teu",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👉",
+      "nom": "aquest",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "👈",
+      "nom": "aquell",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "👆",
+      "nom": "aquesta",
+      "det": "",
+      "genere": "f"
+    },
+    {
+      "emoji": "👇",
+      "nom": "aquella",
+      "det": "",
+      "genere": "f"
+    },
+    {
+      "emoji": "✋",
+      "nom": "meva",
+      "det": "La",
+      "genere": "f"
+    }
   ],
   "opinio": [
-    {"emoji": "👍", "nom": "m'agrada", "det": "", "genere": "m"},
-    {"emoji": "👎", "nom": "no m'agrada", "det": "", "genere": "m"},
-    {"emoji": "💭", "nom": "crec que", "det": "", "genere": "m"},
-    {"emoji": "🧠", "nom": "penso que", "det": "", "genere": "m"},
-    {"emoji": "❤️", "nom": "estimo", "det": "", "genere": "m"},
-    {"emoji": "⭐", "nom": "per a mi", "det": "", "genere": "m"}
+    {
+      "emoji": "👍",
+      "nom": "m'agrada",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "👎",
+      "nom": "no m'agrada",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "💭",
+      "nom": "crec que",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "🧠",
+      "nom": "penso que",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "❤️",
+      "nom": "estimo",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "⭐",
+      "nom": "per a mi",
+      "det": "",
+      "genere": "m"
+    }
   ],
   "rutina": [
-    {"emoji": "🔁", "nom": "sempre", "det": "", "genere": "m"},
-    {"emoji": "🚫", "nom": "mai", "det": "", "genere": "m"},
-    {"emoji": "🔂", "nom": "sovint", "det": "", "genere": "m"},
-    {"emoji": "🥇", "nom": "primer", "det": "", "genere": "m"},
-    {"emoji": "🥈", "nom": "després", "det": "", "genere": "m"},
-    {"emoji": "🏁", "nom": "finalment", "det": "", "genere": "m"},
-    {"emoji": "📅", "nom": "avui", "det": "", "genere": "m"},
-    {"emoji": "📆", "nom": "demà", "det": "", "genere": "m"},
-    {"emoji": "🗓️", "nom": "ahir", "det": "", "genere": "m"},
-    {"emoji": "⏰", "nom": "ara", "det": "", "genere": "m"}
+    {
+      "emoji": "🔁",
+      "nom": "sempre",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "🚫",
+      "nom": "mai",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "🔂",
+      "nom": "sovint",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥇",
+      "nom": "primer",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥈",
+      "nom": "després",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏁",
+      "nom": "finalment",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "📅",
+      "nom": "avui",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "📆",
+      "nom": "demà",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "🗓️",
+      "nom": "ahir",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "⏰",
+      "nom": "ara",
+      "det": "",
+      "genere": "m"
+    }
   ],
   "cultura": [
-    {"emoji": "🌹", "nom": "rosa de Sant Jordi", "det": "La", "genere": "f"},
-    {"emoji": "🐉", "nom": "drac", "det": "El", "genere": "m"},
-    {"emoji": "🏰", "nom": "castell", "det": "El", "genere": "m"},
-    {"emoji": "🎊", "nom": "festa major", "det": "La", "genere": "f"},
-    {"emoji": "📖", "nom": "conte de Sant Jordi", "det": "El", "genere": "m"},
-    {"emoji": "🍞", "nom": "pa amb tomàquet", "det": "El", "genere": "m"},
-    {"emoji": "🎭", "nom": "diada", "det": "La", "genere": "f"}
+    {
+      "emoji": "🌹",
+      "nom": "rosa de Sant Jordi",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🐉",
+      "nom": "drac",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏰",
+      "nom": "castell",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎊",
+      "nom": "festa major",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "📖",
+      "nom": "conte de Sant Jordi",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🍞",
+      "nom": "pa amb tomàquet",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎭",
+      "nom": "diada",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "📚",
+      "nom": "llibre",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎬",
+      "nom": "cinema",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎵",
+      "nom": "música",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🏛️",
+      "nom": "museu",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎭",
+      "nom": "teatre",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🖼️",
+      "nom": "exposició",
+      "det": "L'",
+      "genere": "f"
+    },
+    {
+      "emoji": "✍️",
+      "nom": "autor",
+      "det": "L'",
+      "genere": "m"
+    }
   ],
   "mediacio": [
-    {"emoji": "🗣️", "nom": "explica", "det": "", "genere": "m"},
-    {"emoji": "👂", "nom": "escolta", "det": "", "genere": "m"},
-    {"emoji": "💬", "nom": "diu", "det": "", "genere": "m"},
-    {"emoji": "🤲", "nom": "ajuda", "det": "", "genere": "m"},
-    {"emoji": "🫂", "nom": "ajuda a entendre", "det": "", "genere": "m"}
+    {
+      "emoji": "🗣️",
+      "nom": "explica",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "👂",
+      "nom": "escolta",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "💬",
+      "nom": "diu",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "🤲",
+      "nom": "ajuda",
+      "det": "",
+      "genere": "m"
+    },
+    {
+      "emoji": "🫂",
+      "nom": "ajuda a entendre",
+      "det": "",
+      "genere": "m"
+    }
+  ],
+  "empresa": [
+    {
+      "emoji": "👩‍💼",
+      "nom": "directora",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "👨‍💼",
+      "nom": "director general",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👥",
+      "nom": "equip",
+      "det": "L'",
+      "genere": "m"
+    },
+    {
+      "emoji": "🤝",
+      "nom": "reunió",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "📋",
+      "nom": "projecte",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🧑‍🤝‍🧑",
+      "nom": "client",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎯",
+      "nom": "objectiu",
+      "det": "L'",
+      "genere": "m"
+    },
+    {
+      "emoji": "♟️",
+      "nom": "estratègia",
+      "det": "L'",
+      "genere": "f"
+    },
+    {
+      "emoji": "✅",
+      "nom": "decisió",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "📈",
+      "nom": "resultat",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏢",
+      "nom": "empresa",
+      "det": "L'",
+      "genere": "f"
+    },
+    {
+      "emoji": "💼",
+      "nom": "feina",
+      "det": "La",
+      "genere": "f"
+    }
+  ],
+  "diners": [
+    {
+      "emoji": "💰",
+      "nom": "pressupost",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "📈",
+      "nom": "inversió",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🐷",
+      "nom": "estalvi",
+      "det": "L'",
+      "genere": "m"
+    },
+    {
+      "emoji": "💶",
+      "nom": "sou",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏠",
+      "nom": "lloguer",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏷️",
+      "nom": "preu",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏦",
+      "nom": "banc",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "📊",
+      "nom": "mercat",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "💳",
+      "nom": "targeta",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🧾",
+      "nom": "factura",
+      "det": "La",
+      "genere": "f"
+    }
+  ],
+  "tecnologia_ia": [
+    {
+      "emoji": "🤖",
+      "nom": "agent d'IA",
+      "det": "L'",
+      "genere": "m"
+    },
+    {
+      "emoji": "🧠",
+      "nom": "intel·ligència artificial",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🗄️",
+      "nom": "dades",
+      "det": "Les",
+      "genere": "f"
+    },
+    {
+      "emoji": "🔐",
+      "nom": "privadesa",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🔑",
+      "nom": "contrasenya",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "📱",
+      "nom": "aplicació",
+      "det": "L'",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌐",
+      "nom": "xarxa",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "⚙️",
+      "nom": "automatització",
+      "det": "L'",
+      "genere": "f"
+    },
+    {
+      "emoji": "💻",
+      "nom": "ordinador",
+      "det": "L'",
+      "genere": "m"
+    },
+    {
+      "emoji": "📧",
+      "nom": "correu",
+      "det": "El",
+      "genere": "m"
+    }
+  ],
+  "ciencia": [
+    {
+      "emoji": "🔬",
+      "nom": "experiment",
+      "det": "L'",
+      "genere": "m"
+    },
+    {
+      "emoji": "💡",
+      "nom": "hipòtesi",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "⚡",
+      "nom": "energia",
+      "det": "L'",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌍",
+      "nom": "planeta",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🌡️",
+      "nom": "clima",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "💧",
+      "nom": "aigua",
+      "det": "L'",
+      "genere": "f"
+    },
+    {
+      "emoji": "🧠",
+      "nom": "cervell",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🩺",
+      "nom": "salut",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🚀",
+      "nom": "espai",
+      "det": "L'",
+      "genere": "m"
+    },
+    {
+      "emoji": "🌱",
+      "nom": "natura",
+      "det": "La",
+      "genere": "f"
+    }
+  ],
+  "societat": [
+    {
+      "emoji": "🏙️",
+      "nom": "ciutat",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🏘️",
+      "nom": "barri",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "👥",
+      "nom": "veïns",
+      "det": "Els",
+      "genere": "m"
+    },
+    {
+      "emoji": "🤲",
+      "nom": "convivència",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🗣️",
+      "nom": "llengua",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "📰",
+      "nom": "notícia",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🎭",
+      "nom": "cultura",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🧳",
+      "nom": "migració",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🏛️",
+      "nom": "institució",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🗳️",
+      "nom": "vot",
+      "det": "El",
+      "genere": "m"
+    }
+  ],
+  "benestar": [
+    {
+      "emoji": "😌",
+      "nom": "descans",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏃",
+      "nom": "exercici",
+      "det": "L'",
+      "genere": "m"
+    },
+    {
+      "emoji": "🧘",
+      "nom": "ment",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "😰",
+      "nom": "estrès",
+      "det": "L'",
+      "genere": "m"
+    },
+    {
+      "emoji": "🔁",
+      "nom": "hàbit",
+      "det": "L'",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎯",
+      "nom": "concentració",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "😴",
+      "nom": "son",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🥗",
+      "nom": "alimentació",
+      "det": "L'",
+      "genere": "f"
+    }
+  ],
+  "viatge_negocis": [
+    {
+      "emoji": "✈️",
+      "nom": "vol",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🏨",
+      "nom": "hotel",
+      "det": "L'",
+      "genere": "m"
+    },
+    {
+      "emoji": "🎤",
+      "nom": "conferència",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🗓️",
+      "nom": "agenda",
+      "det": "L'",
+      "genere": "f"
+    },
+    {
+      "emoji": "🧳",
+      "nom": "maleta",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🌍",
+      "nom": "ciutat",
+      "det": "La",
+      "genere": "f"
+    },
+    {
+      "emoji": "🚆",
+      "nom": "tren",
+      "det": "El",
+      "genere": "m"
+    },
+    {
+      "emoji": "🗺️",
+      "nom": "mapa",
+      "det": "El",
+      "genere": "m"
+    }
   ]
 }
