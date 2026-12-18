@@ -2075,7 +2075,6 @@
       "minMapa": 70,
       "nivell_nou": 70,
       "bloc": "B1",
-      "```json
       "tema_id": 70,
       "roles": {"persona": ["persona"], "menjar": ["menjar"], "menjar_2": ["menjar"], "persona_2": ["persona"], "lloc": ["lloc"]},
       "coherencia": "B1 passat ha comprat + per a.",
