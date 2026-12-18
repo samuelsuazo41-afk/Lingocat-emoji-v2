@@ -48,7 +48,109 @@
         "viatge",
         "cultura"
       ],
-      "evolucio": "present simple + perquè"
+      "evolucio": "present simple + perquè",
+      "frases_guia": [
+        {
+          "emojis": "👋🏙️",
+          "text": "Hola, sóc nou a la ciutat."
+        },
+        {
+          "emojis": "💰",
+          "text": "Avui compro menjar sense gastar molt."
+        },
+        {
+          "emojis": "👥",
+          "text": "Ella dirigeix un equip petit."
+        },
+        {
+          "emojis": "🔬",
+          "text": "Perquè m'agrada la ciència, estudio el planeta."
+        },
+        {
+          "emojis": "🏂",
+          "text": "Ell fa snowboard a la muntanya."
+        },
+        {
+          "emojis": "🤖",
+          "text": "Nosaltres fem servir un agent d'IA per aprendre."
+        },
+        {
+          "emojis": "✈️",
+          "text": "Demà viatjaré a una ciutat nova."
+        },
+        {
+          "emojis": "🎵",
+          "text": "Crec que la música ajuda a aprendre."
+        },
+        {
+          "emojis": "🏘️",
+          "text": "Al barri hi ha una plaça tranquil·la."
+        },
+        {
+          "emojis": "📈",
+          "text": "Ella inverteix en formació perquè vol créixer."
+        },
+        {
+          "emojis": "👩‍💼",
+          "text": "Qui dirigeix l'equip avui?"
+        },
+        {
+          "emojis": "🌍",
+          "text": "Vosaltres estudieu el planeta a l'escola."
+        },
+        {
+          "emojis": "🏄",
+          "text": "A la platja, ella fa surf amb amics."
+        },
+        {
+          "emojis": "📱",
+          "text": "Faig servir una aplicació per estudiar català."
+        },
+        {
+          "emojis": "🎬",
+          "text": "Ells creen cinema a la ciutat."
+        },
+        {
+          "emojis": "🐷",
+          "text": "Si estalvio una mica, podré viatjar."
+        },
+        {
+          "emojis": "🤝",
+          "text": "Avui tenim una reunió amb l'equip."
+        },
+        {
+          "emojis": "🧠",
+          "text": "M'agrada estudiar el cervell perquè és interessant."
+        },
+        {
+          "emojis": "🚆",
+          "text": "Vostè viatja en tren cada setmana?"
+        },
+        {
+          "emojis": "📚",
+          "text": "Llegim llibres de cultura catalana."
+        },
+        {
+          "emojis": "🏠",
+          "text": "El lloguer és car, però el barri és tranquil."
+        },
+        {
+          "emojis": "🎯",
+          "text": "El nostre objectiu és aprendre català."
+        },
+        {
+          "emojis": "⚡",
+          "text": "L'energia del sol ajuda la ciutat."
+        },
+        {
+          "emojis": "🗣️",
+          "text": "Parlem català amb els veïns."
+        },
+        {
+          "emojis": "🌟",
+          "text": "Ja sé dir qui sóc i on visc."
+        }
+      ]
     },
     {
       "nivell": 2,
@@ -95,7 +197,109 @@
         "tecnologia_ia",
         "viatge"
       ],
-      "evolucio": "present simple + perquè"
+      "evolucio": "present simple + perquè",
+      "frases_guia": [
+        {
+          "emojis": "👨‍👩‍👧",
+          "text": "La meva família viu a prop de casa."
+        },
+        {
+          "emojis": "🏠",
+          "text": "El meu pis és petit, però té molta llum."
+        },
+        {
+          "emojis": "💶",
+          "text": "Paguen el lloguer cada mes."
+        },
+        {
+          "emojis": "👩‍💼",
+          "text": "La directora treballa des de casa avui."
+        },
+        {
+          "emojis": "🌱",
+          "text": "Al jardí hi ha plantes i un arbre."
+        },
+        {
+          "emojis": "🤖",
+          "text": "A casa fem servir un agent d'IA per organitzar la setmana."
+        },
+        {
+          "emojis": "✈️",
+          "text": "La meva germana viatja per feina."
+        },
+        {
+          "emojis": "🎭",
+          "text": "Crec que el teatre és cultura viva."
+        },
+        {
+          "emojis": "🏘️",
+          "text": "Els veïns ajuden la gent gran del barri."
+        },
+        {
+          "emojis": "📊",
+          "text": "Ell estalvia per comprar un pis."
+        },
+        {
+          "emojis": "🤝",
+          "text": "Qui ve a la reunió de família?"
+        },
+        {
+          "emojis": "🔬",
+          "text": "La meva filla estudia ciència a casa."
+        },
+        {
+          "emojis": "🏃",
+          "text": "Fem exercici al parc cada matí."
+        },
+        {
+          "emojis": "💻",
+          "text": "Treballo amb l'ordinador a la cuina."
+        },
+        {
+          "emojis": "🎵",
+          "text": "Escoltem música mentre cuinem."
+        },
+        {
+          "emojis": "💰",
+          "text": "Si cuidem els diners, la casa estarà bé."
+        },
+        {
+          "emojis": "📋",
+          "text": "Avui preparem un projecte en família."
+        },
+        {
+          "emojis": "🌡️",
+          "text": "A casa fa calor perquè fa sol."
+        },
+        {
+          "emojis": "🚆",
+          "text": "El meu pare arriba en tren a les sis."
+        },
+        {
+          "emojis": "📚",
+          "text": "La meva mare llegeix un llibre al sofà."
+        },
+        {
+          "emojis": "🏙️",
+          "text": "Vivim a la ciutat, però estimem el poble."
+        },
+        {
+          "emojis": "🎯",
+          "text": "El nostre objectiu és viure tranquils."
+        },
+        {
+          "emojis": "💧",
+          "text": "Estalviem aigua perquè el planeta és casa nostra."
+        },
+        {
+          "emojis": "🗣️",
+          "text": "A taula parlem català amb els avis."
+        },
+        {
+          "emojis": "🌟",
+          "text": "Ja sé explicar qui és la meva gent i com és casa meva."
+        }
+      ]
     },
     {
       "nivell": 3,
