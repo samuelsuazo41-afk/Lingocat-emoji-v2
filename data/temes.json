@@ -1,108 +1,3838 @@
 {
-  "versio": "v37 - 90 temes + 10 repassos = 100 nivells, alineat amb minifrase v40 i categories v40",
+  "versio": "v38 - lote A1: 100 nivells, nivells 1-3 amb v42_* i nivells 2, 10, 11, 19, 28 i 29 amb plantilles a1_* de minijoc_frases v44",
   "estructura": "33 A1 + 33 A2 + 34 B1",
-  "regla": "1 nivell = 1 tema, 1 tema = 5 jocs x 5 frases = 25 frases",
-  "jocs": ["Completa", "Tria", "Ordena", "Relaciona", "VertaderFals"],
+  "regla": "1 nivell = 1 tema; 25 frases = 8 marco principal + 8 huecos controlados + 5 contraste + 4 repaso",
+  "jocs": [
+    "Completa",
+    "Tria",
+    "Ordena",
+    "Relaciona",
+    "VertaderFals"
+  ],
   "nivells": [
-    {"nivell": 1, "bloc": "A1", "basic": 1, "tipus": "tema", "tema_id": 1, "tema": "Hola, em dic l'Ona", "objectiu": "Presentar-se i saludar", "minifrase": ["v40_01", "v40_02", "m01"], "categories": ["persona", "cortesia", "objecte"]},
-    {"nivell": 2, "bloc": "A1", "basic": 1, "tipus": "tema", "tema_id": 2, "tema": "Aquesta és la meva gent", "objectiu": "Dir qui és la família", "minifrase": ["m07", "v40_07", "m02"], "categories": ["persona", "possessiu", "emocio"]},
-    {"nivell": 3, "bloc": "A1", "basic": 1, "tipus": "tema", "tema_id": 3, "tema": "Visc a Vilalba", "objectiu": "Dir on visc", "minifrase": ["m21", "m17", "m12"], "categories": ["persona", "lloc", "direccio", "posicio"]},
-    {"nivell": 4, "bloc": "A1", "basic": 1, "tipus": "tema", "tema_id": 4, "tema": "A l'hivern sopo d'hora", "objectiu": "Hora i rutina", "minifrase": ["m29", "m65", "m08"], "categories": ["temps", "rutina", "numero"]},
-    {"nivell": 5, "bloc": "A1", "basic": 1, "tipus": "tema", "tema_id": 5, "tema": "Aprenc català dos dies a la setmana", "objectiu": "Dir què aprenc", "minifrase": ["m31", "m09", "v40_03"], "categories": ["persona", "objecte", "musica", "pregunta"]},
-    {"nivell": 6, "bloc": "A1", "basic": 1, "tipus": "tema", "tema_id": 6, "tema": "Treballo a una cuina", "objectiu": "Feines i lloc de feina", "minifrase": ["m23", "m53", "m15"], "categories": ["professio", "lloc", "menjar"]},
-    {"nivell": 7, "bloc": "A1", "basic": 1, "tipus": "tema", "tema_id": 7, "tema": "Compro al mercat del barri", "objectiu": "Comprar menjar i objectes", "minifrase": ["m18", "m13", "m19"], "categories": ["persona", "menjar", "objecte", "roba", "lloc"]},
-    {"nivell": 8, "bloc": "A1", "basic": 1, "tipus": "tema", "tema_id": 8, "tema": "Sóc alegre i positiu", "objectiu": "Dir com estic", "minifrase": ["m07", "m05", "m04"], "categories": ["persona", "emocio", "so", "forma_color"]},
-    {"nivell": 9, "bloc": "A1", "basic": 1, "tipus": "tema", "tema_id": 9, "tema": "Porto les claus a la motxilla", "objectiu": "Portar roba i objectes", "minifrase": ["m03", "m20", "m16"], "categories": ["persona", "roba", "objecte", "lloc"]},
-    {"nivell": 10, "bloc": "A1", "basic": 1, "tipus": "tema", "tema_id": 10, "tema": "Vaig a la festa del poble", "objectiu": "Anar a la festa i preguntar", "minifrase": ["v40_03", "m11", "m21"], "categories": ["pregunta", "persona", "direccio", "lloc"]},
-    {"nivell": 11, "bloc": "A1", "basic": 2, "tipus": "tema", "tema_id": 11, "tema": "Amb qui vivies quan eres petit?", "objectiu": "Preguntar amb qui", "minifrase": ["v40_03", "v40_11", "m34"], "categories": ["pregunta", "persona", "lloc"]},
-    {"nivell": 12, "bloc": "A1", "basic": 2, "tipus": "tema", "tema_id": 12, "tema": "Tens feina nova?", "objectiu": "Preguntar per la feina", "minifrase": ["v40_11", "m23", "m30"], "categories": ["pregunta", "professio", "persona"]},
-    {"nivell": 13, "bloc": "A1", "basic": 2, "tipus": "tema", "tema_id": 13, "tema": "Què fas cada dia?", "objectiu": "Rutina diària", "minifrase": ["v40_04", "m28", "m63"], "categories": ["rutina", "persona", "accio", "menjar"]},
-    {"nivell": 14, "bloc": "A1", "basic": 2, "tipus": "tema", "tema_id": 14, "tema": "Tens el carnet de la biblio?", "objectiu": "Tenir / no tenir", "minifrase": ["v40_06", "m33", "m01"], "categories": ["persona", "objecte", "animal"]},
-    {"nivell": 15, "bloc": "A1", "basic": 2, "tipus": "tema", "tema_id": 15, "tema": "Què li regalaràs a en Biel?", "objectiu": "Regalar i futur proper", "minifrase": ["m56", "m55", "m47"], "categories": ["persona", "festa", "lloc", "menjar"]},
-    {"nivell": 16, "bloc": "A1", "basic": 2, "tipus": "tema", "tema_id": 16, "tema": "Com és la teva casa?", "objectiu": "Descriure casa", "minifrase": ["m12", "m16", "v40_07"], "categories": ["objecte", "posicio", "lloc", "possessiu"]},
-    {"nivell": 17, "bloc": "A1", "basic": 2, "tipus": "tema", "tema_id": 17, "tema": "Recordes quan vas arribar aquí?", "objectiu": "Recordar i temps", "minifrase": ["m29", "m65", "v40_13"], "categories": ["temps", "rutina", "lloc"]},
-    {"nivell": 18, "bloc": "A1", "basic": 2, "tipus": "tema", "tema_id": 18, "tema": "La Marta ha tingut un dia difícil", "objectiu": "Dir com ha anat el dia", "minifrase": ["m07", "m25", "v40_05"], "categories": ["persona", "emocio", "clima"]},
-    {"nivell": 19, "bloc": "A1", "basic": 2, "tipus": "tema", "tema_id": 19, "tema": "Has canviat molt aquests anys?", "objectiu": "Canvis i comparació simple", "minifrase": ["v40_17", "m32", "m20"], "categories": ["pregunta", "forma_color", "roba"]},
-    {"nivell": 20, "bloc": "A1", "basic": 2, "tipus": "tema", "tema_id": 20, "tema": "Anem a veure la profe", "objectiu": "Anar amb algú a un lloc", "minifrase": ["m34", "m60", "m21"], "categories": ["persona", "direccio", "temps", "lloc"]},
-    {"nivell": 21, "bloc": "A1", "basic": 3, "tipus": "tema", "tema_id": 21, "tema": "La Júlia parla català amb la veïna", "objectiu": "Parlar amb algú", "minifrase": ["m37", "v40_15", "m30"], "categories": ["persona", "musica", "mediacio", "professio"]},
-    {"nivell": 22, "bloc": "A1", "basic": 3, "tipus": "tema", "tema_id": 22, "tema": "En Pol li agrada cuinar bé", "objectiu": "Agradar i cuinar", "minifrase": ["v40_14", "m53", "m15"], "categories": ["opinio", "menjar", "professio"]},
-    {"nivell": 23, "bloc": "A1", "basic": 3, "tipus": "tema", "tema_id": 23, "tema": "Sortim a descobrir Catalunya", "objectiu": "Sortir i descobrir llocs", "minifrase": ["m88", "m59", "m57"], "categories": ["persona", "transport", "natura", "animal"]},
-    {"nivell": 24, "bloc": "A1", "basic": 3, "tipus": "tema", "tema_id": 24, "tema": "En Youssef vol anar un dia al Camp Nou", "objectiu": "Voler anar a un lloc", "minifrase": ["m42", "m46", "m26"], "categories": ["persona", "objecte", "transport", "esport"]},
-    {"nivell": 25, "bloc": "A1", "basic": 3, "tipus": "tema", "tema_id": 25, "tema": "Demà farà sol", "objectiu": "Temps demà i clima", "minifrase": ["m65", "m25", "v40_20"], "categories": ["temps", "clima", "rutina", "persona"]},
-    {"nivell": 26, "bloc": "A1", "basic": 3, "tipus": "tema", "tema_id": 26, "tema": "Ens comprem una bici", "objectiu": "Comprar transport", "minifrase": ["m17", "m61", "m19"], "categories": ["persona", "transport", "lloc", "roba"]},
-    {"nivell": 27, "bloc": "A1", "basic": 3, "tipus": "tema", "tema_id": 27, "tema": "La Nora vol seguir estudiant", "objectiu": "Voler continuar", "minifrase": ["m42", "m44", "m31"], "categories": ["persona", "objecte", "accio"]},
-    {"nivell": 28, "bloc": "A1", "basic": 3, "tipus": "tema", "tema_id": 28, "tema": "La Carme té mal de cap", "objectiu": "Dir que em fa mal / no estic bé", "minifrase": ["v40_06", "m07", "v40_05"], "categories": ["persona", "animal", "emocio", "objecte"]},
-    {"nivell": 29, "bloc": "A1", "basic": 3, "tipus": "tema", "tema_id": 29, "tema": "En Jan escriu correus", "objectiu": "Escriure i comunicar", "minifrase": ["m31", "v40_15", "m51"], "categories": ["objecte", "mediacio", "so", "simbol"]},
-    {"nivell": 30, "bloc": "A1", "basic": 3, "tipus": "tema", "tema_id": 30, "tema": "S'acaba el curs, fem festa!", "objectiu": "Celebrar i tancar A1", "minifrase": ["m55", "m38", "m56"], "categories": ["persona", "festa", "lloc", "musica"]},
-    {"nivell": 31, "bloc": "A1", "basic": 1, "tipus": "repas", "tema_id": null, "tema": "Repàs A1 - Bàsic 1", "objectiu": "Repàs nivells 1-10", "minifrase": ["m01", "m02", "m03", "m04", "m05"], "categories": ["persona", "objecte", "roba", "forma_color", "so"]},
-    {"nivell": 32, "bloc": "A1", "basic": 2, "tipus": "repas", "tema_id": null, "tema": "Repàs A1 - Bàsic 2", "objectiu": "Repàs nivells 11-20", "minifrase": ["v40_03", "v40_04", "v40_05", "m16", "m17"], "categories": ["pregunta", "rutina", "persona", "objecte", "lloc"]},
-    {"nivell": 33, "bloc": "A1", "basic": 3, "tipus": "repas", "tema_id": null, "tema": "Repàs A1 - Examen A1", "objectiu": "Examen A1", "minifrase": ["m33", "m32", "m30", "m31", "v40_07"], "categories": ["persona", "animal", "lloc", "objecte", "possessiu"]},
-    {"nivell": 34, "bloc": "A2", "basic": 1, "tipus": "tema", "tema_id": 31, "tema": "Com és casa meva?", "objectiu": "Descriure casa meva", "minifrase": ["m50", "m12", "v40_07"], "categories": ["persona", "professio", "lloc", "possessiu"]},
-    {"nivell": 35, "bloc": "A2", "basic": 1, "tipus": "tema", "tema_id": 32, "tema": "On és la botiga?", "objectiu": "Preguntar on és i demanar amb cortesia", "minifrase": ["v40_09", "v40_10", "m17"], "categories": ["cortesia", "lloc", "objecte", "transport"]},
-    {"nivell": 36, "bloc": "A2", "basic": 1, "tipus": "tema", "tema_id": 33, "tema": "Què vas fer ahir?", "objectiu": "Passat ahir", "minifrase": ["m41", "m39", "m40"], "categories": ["persona", "objecte", "menjar", "rutina"]},
-    {"nivell": 37, "bloc": "A2", "basic": 1, "tipus": "tema", "tema_id": 34, "tema": "Compro al súper", "objectiu": "Comprar al súper", "minifrase": ["m39", "m18", "m62"], "categories": ["menjar", "lloc", "objecte", "numero"]},
-    {"nivell": 38, "bloc": "A2", "basic": 1, "tipus": "tema", "tema_id": 35, "tema": "Demano al bar", "objectiu": "Demanar amb cortesia", "minifrase": ["v40_10", "v40_09", "m15"], "categories": ["cortesia", "objecte", "menjar", "lloc"]},
-    {"nivell": 39, "bloc": "A2", "basic": 1, "tipus": "tema", "tema_id": 36, "tema": "Com va la feina?", "objectiu": "Parlar de la feina", "minifrase": ["m50", "m54", "m23"], "categories": ["professio", "lloc", "animal", "objecte"]},
-    {"nivell": 40, "bloc": "A2", "basic": 1, "tipus": "tema", "tema_id": 37, "tema": "Els meus veïns són simpàtics", "objectiu": "Descriure veïns", "minifrase": ["v40_11", "m34", "m37"], "categories": ["pregunta", "persona", "musica", "emocio"]},
-    {"nivell": 41, "bloc": "A2", "basic": 1, "tipus": "tema", "tema_id": 38, "tema": "El meu barri és tranquil", "objectiu": "Descriure el barri", "minifrase": ["m17", "m21", "m50"], "categories": ["lloc", "transport", "professio"]},
-    {"nivell": 42, "bloc": "A2", "basic": 1, "tipus": "tema", "tema_id": 39, "tema": "Què t'agrada fer?", "objectiu": "Agradar i aficions", "minifrase": ["v40_14", "m10", "m09"], "categories": ["opinio", "esport", "musica", "menjar"]},
-    {"nivell": 43, "bloc": "A2", "basic": 1, "tipus": "tema", "tema_id": 40, "tema": "Avui tinc un bon dia", "objectiu": "Dir com va avui", "minifrase": ["m07", "m25", "v40_04"], "categories": ["emocio", "clima", "rutina"]},
-    {"nivell": 44, "bloc": "A2", "basic": 2, "tipus": "tema", "tema_id": 41, "tema": "He anat al metge", "objectiu": "Anar al metge i passat", "minifrase": ["m88", "m41", "m30"], "categories": ["persona", "transport", "objecte", "professio"]},
-    {"nivell": 45, "bloc": "A2", "basic": 2, "tipus": "tema", "tema_id": 42, "tema": "Em pots ajudar?", "objectiu": "Demanar ajuda i mediació", "minifrase": ["v40_10", "v40_15", "m64"], "categories": ["cortesia", "mediacio", "professio", "objecte"]},
-    {"nivell": 46, "bloc": "A2", "basic": 2, "tipus": "tema", "tema_id": 43, "tema": "Quin temps fa?", "objectiu": "Temps i clima", "minifrase": ["m65", "v40_20", "m25"], "categories": ["temps", "clima", "rutina", "emocio"]},
-    {"nivell": 47, "bloc": "A2", "basic": 2, "tipus": "tema", "tema_id": 44, "tema": "Viatjo en bus", "objectiu": "Viatjar en transport", "minifrase": ["m17", "m48", "m36"], "categories": ["transport", "lloc", "direccio", "so"]},
-    {"nivell": 48, "bloc": "A2", "basic": 2, "tipus": "tema", "tema_id": 45, "tema": "La meva rutina d'ahir", "objectiu": "Rutina ahir, primer / després", "minifrase": ["v40_13", "m49", "m62"], "categories": ["rutina", "lloc", "numero", "animal"]},
-    {"nivell": 49, "bloc": "A2", "basic": 2, "tipus": "tema", "tema_id": 46, "tema": "Recomano aquest conte", "objectiu": "Recomanar amb demostratiu", "minifrase": ["v40_07", "v40_15", "m57"], "categories": ["possessiu", "mediacio", "musica", "natura"]},
-    {"nivell": 50, "bloc": "A2", "basic": 2, "tipus": "tema", "tema_id": 47, "tema": "Fem un pastís junts", "objectiu": "Fer junts, plural", "minifrase": ["m38", "m55", "m66"], "categories": ["persona", "lloc", "musica", "festa"]},
-    {"nivell": 51, "bloc": "A2", "basic": 2, "tipus": "tema", "tema_id": 48, "tema": "La meva escola de petit", "objectiu": "Parlar de quan era petit", "minifrase": ["m50", "m31", "m59"], "categories": ["professio", "lloc", "objecte", "animal"]},
-    {"nivell": 52, "bloc": "A2", "basic": 2, "tipus": "tema", "tema_id": 49, "tema": "Els meus amics de sempre", "objectiu": "Amics i sempre", "minifrase": ["m34", "m37", "v40_04"], "categories": ["persona", "lloc", "rutina", "musica"]},
-    {"nivell": 53, "bloc": "A2", "basic": 2, "tipus": "tema", "tema_id": 50, "tema": "Què faràs demà?", "objectiu": "Futur demà", "minifrase": ["m46", "m47", "m84"], "categories": ["transport", "menjar", "lloc", "esport"]},
-    {"nivell": 54, "bloc": "A2", "basic": 3, "tipus": "tema", "tema_id": 51, "tema": "He perdut el mòbil", "objectiu": "Perdre i trobar", "minifrase": ["m41", "m16", "m62"], "categories": ["objecte", "lloc", "numero", "so"]},
-    {"nivell": 55, "bloc": "A2", "basic": 3, "tipus": "tema", "tema_id": 52, "tema": "Em sento cansat", "objectiu": "Dir com em sento", "minifrase": ["m07", "m51", "v40_17"], "categories": ["emocio", "so", "simbol", "pregunta"]},
-    {"nivell": 56, "bloc": "A2", "basic": 3, "tipus": "tema", "tema_id": 53, "tema": "Anem al cinema?", "objectiu": "Proposar anar a un lloc", "minifrase": ["m34", "v40_11", "m60"], "categories": ["persona", "transport", "pregunta", "direccio"]},
-    {"nivell": 57, "bloc": "A2", "basic": 3, "tipus": "tema", "tema_id": 54, "tema": "Com és el teu poble?", "objectiu": "Descriure poble", "minifrase": ["v40_07", "m17", "m21"], "categories": ["possessiu", "lloc", "transport", "direccio"]},
-    {"nivell": 58, "bloc": "A2", "basic": 3, "tipus": "tema", "tema_id": 55, "tema": "Treballo a l'oficina", "objectiu": "Feina a l'oficina", "minifrase": ["m64", "m50", "m23"], "categories": ["professio", "persona", "objecte", "lloc"]},
-    {"nivell": 59, "bloc": "A2", "basic": 3, "tipus": "tema", "tema_id": 56, "tema": "Truco per telèfon", "objectiu": "Trucar i comunicar", "minifrase": ["v40_15", "m51", "m36"], "categories": ["mediacio", "so", "simbol", "musica"]},
-    {"nivell": 60, "bloc": "A2", "basic": 3, "tipus": "tema", "tema_id": 57, "tema": "Escric un missatge", "objectiu": "Escriure missatge", "minifrase": ["m31", "v40_15", "m51"], "categories": ["objecte", "mediacio", "so", "simbol"]},
-    {"nivell": 61, "bloc": "A2", "basic": 3, "tipus": "tema", "tema_id": 58, "tema": "La meva família és gran", "objectiu": "Família gran i possessiu", "minifrase": ["m50", "m33", "v40_07"], "categories": ["professio", "lloc", "animal", "possessiu"]},
-    {"nivell": 62, "bloc": "A2", "basic": 3, "tipus": "tema", "tema_id": 59, "tema": "El cap de setmana passat", "objectiu": "Cap de setmana passat", "minifrase": ["m88", "m49", "m76"], "categories": ["persona", "transport", "animal", "numero"]},
-    {"nivell": 63, "bloc": "A2", "basic": 3, "tipus": "tema", "tema_id": 60, "tema": "Parlo del meu passat", "objectiu": "Parlar del passat", "minifrase": ["m41", "m40", "m39"], "categories": ["objecte", "menjar", "lloc"]},
-    {"nivell": 64, "bloc": "A2", "basic": 1, "tipus": "repas", "tema_id": null, "tema": "Repàs A2 - Bàsic 1", "objectiu": "Repàs nivells 34-43", "minifrase": ["m34", "m35", "v40_09", "v40_10", "m39"], "categories": ["persona", "lloc", "cortesia", "menjar"]},
-    {"nivell": 65, "bloc": "A2", "basic": 2, "tipus": "repas", "tema_id": null, "tema": "Repàs A2 - Bàsic 2", "objectiu": "Repàs nivells 44-53", "minifrase": ["v40_13", "v40_14", "v40_15", "m48", "m49"], "categories": ["rutina", "opinio", "mediacio", "transport"]},
-    {"nivell": 66, "bloc": "A2", "basic": 3, "tipus": "repas", "tema_id": null, "tema": "Repàs A2 - Examen A2", "objectiu": "Examen A2", "minifrase": ["m66", "m65", "m62", "m64", "v40_12"], "categories": ["menjar", "temps", "clima", "objecte"]},
-    {"nivell": 67, "bloc": "B1", "basic": 1, "tipus": "tema", "tema_id": 61, "tema": "Hi ha alguna habitació lliure?", "objectiu": "Preguntar si hi ha", "minifrase": ["v40_17", "m67", "m68"], "categories": ["pregunta", "persona", "emocio", "objecte"]},
-    {"nivell": 68, "bloc": "B1", "basic": 1, "tipus": "tema", "tema_id": 62, "tema": "Busquem un pis", "objectiu": "Buscar pis junts", "minifrase": ["m68", "m69", "m79"], "categories": ["persona", "objecte", "forma_color", "direccio"]},
-    {"nivell": 69, "bloc": "B1", "basic": 1, "tipus": "tema", "tema_id": 63, "tema": "Jo, de tu, canviaria de vida", "objectiu": "Donar consell amb condicional", "minifrase": ["m74", "m81", "v40_19"], "categories": ["persona", "emocio", "objecte", "opinio"]},
-    {"nivell": 70, "bloc": "B1", "basic": 1, "tipus": "tema", "tema_id": 64, "tema": "Què faràs aquest estiu?", "objectiu": "Futur estiu", "minifrase": ["m84", "m46", "v40_17"], "categories": ["esport", "transport", "pregunta", "emocio"]},
-    {"nivell": 71, "bloc": "B1", "basic": 1, "tipus": "tema", "tema_id": 65, "tema": "Te'n recordes d'això?", "objectiu": "Recordar amb pregunta", "minifrase": ["v40_17", "m83", "m96"], "categories": ["pregunta", "animal", "natura", "forma_color"]},
-    {"nivell": 72, "bloc": "B1", "basic": 1, "tipus": "tema", "tema_id": 66, "tema": "Buscar feina és difícil", "objectiu": "Parlar de feina difícil", "minifrase": ["m89", "m50", "m54"], "categories": ["professio", "lloc", "esport", "objecte"]},
-    {"nivell": 73, "bloc": "B1", "basic": 1, "tipus": "tema", "tema_id": 67, "tema": "Si no t'agrada, ho canviem", "objectiu": "Condicional Si + opinió", "minifrase": ["m74", "m86", "m95"], "categories": ["emocio", "objecte", "clima", "esport"]},
-    {"nivell": 74, "bloc": "B1", "basic": 1, "tipus": "tema", "tema_id": 68, "tema": "Parlo del meu futur", "objectiu": "Parlar del futur", "minifrase": ["m84", "m46", "m47"], "categories": ["esport", "transport", "menjar", "temps"]},
-    {"nivell": 75, "bloc": "B1", "basic": 1, "tipus": "tema", "tema_id": 69, "tema": "Explico una anècdota", "objectiu": "Explicar anècdota amb mentre", "minifrase": ["m71", "m87", "m78"], "categories": ["so", "accio", "musica", "menjar"]},
-    {"nivell": 76, "bloc": "B1", "basic": 1, "tipus": "tema", "tema_id": 70, "tema": "Dono la meva opinió", "objectiu": "Donar opinió amb perquè", "minifrase": ["v40_19", "m67", "m81"], "categories": ["opinio", "emocio", "objecte", "persona"]},
-    {"nivell": 77, "bloc": "B1", "basic": 2, "tipus": "tema", "tema_id": 71, "tema": "Què opines d'aquesta cançó?", "objectiu": "Opinar d'una cançó", "minifrase": ["v40_19", "m90", "m51"], "categories": ["opinio", "so", "simbol", "emocio"]},
-    {"nivell": 78, "bloc": "B1", "basic": 2, "tipus": "tema", "tema_id": 72, "tema": "Hem de cuidar el planeta", "objectiu": "Obligació cuidar planeta", "minifrase": ["m75", "m97", "m85"], "categories": ["accio", "lloc", "temps", "animal", "clima"]},
-    {"nivell": 79, "bloc": "B1", "basic": 2, "tipus": "tema", "tema_id": 73, "tema": "Vull aprendre a conduir", "objectiu": "Voler aprendre", "minifrase": ["m42", "m43", "m44"], "categories": ["objecte", "accio", "lloc"]},
-    {"nivell": 80, "bloc": "B1", "basic": 2, "tipus": "tema", "tema_id": 74, "tema": "La meva primera feina", "objectiu": "Parlar de la primera feina", "minifrase": ["m89", "m64", "m50"], "categories": ["professio", "lloc", "esport", "animal"]},
-    {"nivell": 81, "bloc": "B1", "basic": 2, "tipus": "tema", "tema_id": 75, "tema": "Si tingués diners, viatjaria", "objectiu": "Condicional irreal", "minifrase": ["m86", "m95", "m74"], "categories": ["clima", "esport", "objecte", "emocio"]},
-    {"nivell": 82, "bloc": "B1", "basic": 2, "tipus": "tema", "tema_id": 76, "tema": "Explico com arribar-hi", "objectiu": "Explicar com arribar, mediació", "minifrase": ["v40_15", "v40_21", "m79"], "categories": ["mediacio", "persona", "cultura", "direccio"]},
-    {"nivell": 83, "bloc": "B1", "basic": 2, "tipus": "tema", "tema_id": 77, "tema": "La tecnologia m'ajuda molt", "objectiu": "Tecnologia ajuda", "minifrase": ["m64", "m51", "m71"], "categories": ["professio", "objecte", "so", "simbol"]},
-    {"nivell": 84, "bloc": "B1", "basic": 2, "tipus": "tema", "tema_id": 78, "tema": "Fem esport junts", "objectiu": "Fer esport junts", "minifrase": ["m35", "m92", "m86"], "categories": ["persona", "esport", "lloc", "clima"]},
-    {"nivell": 85, "bloc": "B1", "basic": 2, "tipus": "tema", "tema_id": 79, "tema": "La meva ciutat ha canviat", "objectiu": "Ciutat ha canviat, passat", "minifrase": ["m88", "m82", "m85"], "categories": ["persona", "transport", "lloc", "clima"]},
-    {"nivell": 86, "bloc": "B1", "basic": 2, "tipus": "tema", "tema_id": 80, "tema": "Quan era petit, jugava al parc", "objectiu": "Quan era petit, imperfet", "minifrase": ["m76", "m83", "m96"], "categories": ["persona", "numero", "animal", "forma_color"]},
-    {"nivell": 87, "bloc": "B1", "basic": 3, "tipus": "tema", "tema_id": 81, "tema": "Vull seguir aprenent català", "objectiu": "Voler seguir aprenent", "minifrase": ["m42", "m44", "m31"], "categories": ["objecte", "accio", "lloc"]},
-    {"nivell": 88, "bloc": "B1", "basic": 3, "tipus": "tema", "tema_id": 82, "tema": "He de preparar l'examen", "objectiu": "Haver de preparar", "minifrase": ["m75", "m97", "m45"], "categories": ["accio", "lloc", "temps", "animal"]},
-    {"nivell": 89, "bloc": "B1", "basic": 3, "tipus": "tema", "tema_id": 83, "tema": "El meu somni", "objectiu": "Explicar somni", "minifrase": ["m67", "v40_19", "m98"], "categories": ["emocio", "objecte", "opinio", "menjar"]},
-    {"nivell": 90, "bloc": "B1", "basic": 3, "tipus": "tema", "tema_id": 84, "tema": "Si plou, ens quedem a casa", "objectiu": "Si plou, condicional real", "minifrase": ["m86", "m82", "v40_20"], "categories": ["clima", "persona", "lloc", "rutina"]},
-    {"nivell": 91, "bloc": "B1", "basic": 3, "tipus": "tema", "tema_id": 85, "tema": "Hem quedat demà al matí", "objectiu": "Quedar demà", "minifrase": ["m91", "m99", "m94"], "categories": ["objecte", "numero", "lloc", "direccio"]},
-    {"nivell": 92, "bloc": "B1", "basic": 3, "tipus": "tema", "tema_id": 86, "tema": "M'agrada la música en català", "objectiu": "Agradar música", "minifrase": ["v40_14", "m93", "m77"], "categories": ["opinio", "roba", "forma_color", "musica"]},
-    {"nivell": 93, "bloc": "B1", "basic": 3, "tipus": "tema", "tema_id": 87, "tema": "Expliquem un conte", "objectiu": "Explicar conte, cultura", "minifrase": ["v40_21", "m98", "m93"], "categories": ["persona", "cultura", "lloc", "musica"]},
-    {"nivell": 94, "bloc": "B1", "basic": 3, "tipus": "tema", "tema_id": 88, "tema": "La meva rutina del finde", "objectiu": "Rutina finde", "minifrase": ["v40_13", "m99", "m94"], "categories": ["rutina", "lloc", "transport", "temps"]},
-    {"nivell": 95, "bloc": "B1", "basic": 3, "tipus": "tema", "tema_id": 89, "tema": "Viatgem per Catalunya", "objectiu": "Viatjar per Catalunya, cultura", "minifrase": ["v40_21", "m88", "m99"], "categories": ["cultura", "persona", "transport", "lloc"]},
-    {"nivell": 96, "bloc": "B1", "basic": 3, "tipus": "tema", "tema_id": 90, "tema": "Ja sé parlar català!", "objectiu": "Ja sé parlar, tancament", "minifrase": ["m100", "m98", "m93"], "categories": ["persona", "esport", "emocio", "lloc"]},
-    {"nivell": 97, "bloc": "B1", "basic": 1, "tipus": "repas", "tema_id": null, "tema": "Repàs B1 - Bàsic 1", "objectiu": "Repàs nivells 67-76", "minifrase": ["m67", "m68", "m71", "m74", "v40_16"], "categories": ["persona", "emocio", "so", "cortesia"]},
-    {"nivell": 98, "bloc": "B1", "basic": 2, "tipus": "repas", "tema_id": null, "tema": "Repàs B1 - Bàsic 2", "objectiu": "Repàs nivells 77-86", "minifrase": ["m78", "m79", "m80", "m82", "v40_18"], "categories": ["so", "simbol", "direccio", "lloc", "objecte"]},
-    {"nivell": 99, "bloc": "B1", "basic": 3, "tipus": "repas", "tema_id": null, "tema": "Repàs B1 - Bàsic 3", "objectiu": "Repàs nivells 87-96", "minifrase": ["m90", "m92", "m94", "m96", "v40_20"], "categories": ["so", "simbol", "lloc", "rutina", "clima"]},
-    {"nivell": 100, "bloc": "B1", "basic": 3, "tipus": "repas", "tema_id": null, "tema": "Examen Final B1", "objectiu": "Examen Final B1", "minifrase": ["m100", "m99", "m98", "m97", "v40_21"], "categories": ["persona", "esport", "emocio", "lloc", "cultura"]}
-  ]
+    {
+      "nivell": 1,
+      "bloc": "A1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 1,
+      "tema": "Hola, em dic l'Ona",
+      "objectiu": "Presentar-se i saludar",
+      "minifrase": [
+        "v42_01",
+        "v40_01",
+        "v40_02"
+      ],
+      "categories": [
+        "persona",
+        "cortesia"
+      ],
+      "gramatica": "Presentarse: em dic, sóc de, bon dia",
+      "ja_se_dir": "Ya sé: presentar-se i saludar",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 2,
+      "bloc": "A1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 2,
+      "tema": "Aquesta és la meva gent",
+      "objectiu": "Dir qui és la família",
+      "minifrase": [
+        "v42_03",
+        "a1_02_01",
+        "a1_02_02"
+      ],
+      "categories": [
+        "persona",
+        "possessiu"
+      ],
+      "gramatica": "Posesivos y familia: meu/meva, teu/teva, seu/seva",
+      "ja_se_dir": "Ya sé: dir qui és la família",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "meu/meva, teu/teva, seu/seva",
+      "repaso_nivells": [
+        1
+      ],
+      "lectura_relacionada": {
+        "bloc": "A1",
+        "id": 1,
+        "name": "La Meva Rutina del Matí",
+        "gramatica": "Present - Verbs reflexius: em llevo, em rento"
+      }
+    },
+    {
+      "nivell": 3,
+      "bloc": "A1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 3,
+      "tema": "Visc a Vilalba",
+      "objectiu": "Dir on visc",
+      "minifrase": [
+        "v42_02",
+        "v42_04",
+        "m17"
+      ],
+      "categories": [
+        "persona",
+        "lloc"
+      ],
+      "gramatica": "Presente y vocabulario del tema: Dir on visc",
+      "ja_se_dir": "Ya sé: dir on visc",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        1,
+        2
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 4,
+      "bloc": "A1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 4,
+      "tema": "A l'hivern sopo d'hora",
+      "objectiu": "Hora i rutina",
+      "minifrase": [
+        "m29",
+        "m65",
+        "m08"
+      ],
+      "categories": [
+        "temps",
+        "rutina",
+        "numero"
+      ],
+      "gramatica": "Horas y rutina: a les tres, sopar d'hora",
+      "ja_se_dir": "Ya sé: hora i rutina",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        1,
+        2,
+        3
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 5,
+      "bloc": "A1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 5,
+      "tema": "Aprenc català dos dies a la setmana",
+      "objectiu": "Dir què aprenc",
+      "minifrase": [
+        "m31",
+        "m09",
+        "v40_03"
+      ],
+      "categories": [
+        "persona",
+        "objecte",
+        "musica",
+        "pregunta"
+      ],
+      "gramatica": "Horas, días y rutina: a les tres, el dilluns, sempre/mai",
+      "ja_se_dir": "Ya sé: dir què aprenc",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "lectura_relacionada": {
+        "bloc": "A1",
+        "id": 47,
+        "name": "La Meva Setmana",
+        "gramatica": "Els dies de la setmana"
+      }
+    },
+    {
+      "nivell": 6,
+      "bloc": "A1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 6,
+      "tema": "Treballo a una cuina",
+      "objectiu": "Feines i lloc de feina",
+      "minifrase": [
+        "m23",
+        "m53",
+        "m15"
+      ],
+      "categories": [
+        "professio",
+        "lloc",
+        "menjar"
+      ],
+      "gramatica": "Trabajo: treballar de + profesión, lloc de feina",
+      "ja_se_dir": "Ya sé: feines i lloc de feina",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 7,
+      "bloc": "A1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 7,
+      "tema": "Compro al mercat del barri",
+      "objectiu": "Comprar menjar i objectes",
+      "minifrase": [
+        "m18",
+        "m13",
+        "m19"
+      ],
+      "categories": [
+        "persona",
+        "menjar",
+        "objecte",
+        "roba",
+        "lloc"
+      ],
+      "gramatica": "Describir lugares: és, té, hi ha + adjetivos",
+      "ja_se_dir": "Ya sé: comprar menjar i objectes",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "hi ha / no hi ha",
+      "repaso_nivells": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 8,
+      "bloc": "A1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 8,
+      "tema": "Sóc alegre i positiu",
+      "objectiu": "Dir com estic",
+      "minifrase": [
+        "m07",
+        "m05",
+        "m04"
+      ],
+      "categories": [
+        "persona",
+        "emocio",
+        "so",
+        "forma_color"
+      ],
+      "gramatica": "Presente y vocabulario del tema: Dir com estic",
+      "ja_se_dir": "Ya sé: dir com estic",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 9,
+      "bloc": "A1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 9,
+      "tema": "Porto les claus a la motxilla",
+      "objectiu": "Portar roba i objectes",
+      "minifrase": [
+        "m03",
+        "m20",
+        "m16"
+      ],
+      "categories": [
+        "persona",
+        "roba",
+        "objecte",
+        "lloc"
+      ],
+      "gramatica": "Presente y vocabulario del tema: Portar roba i objectes",
+      "ja_se_dir": "Ya sé: portar roba i objectes",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "lectura_relacionada": {
+        "bloc": "A1",
+        "id": 40,
+        "name": "La Meva Roba",
+        "gramatica": "Portar vs Posar-se"
+      }
+    },
+    {
+      "nivell": 10,
+      "bloc": "A1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 10,
+      "tema": "Vaig a la festa del poble",
+      "objectiu": "Anar a la festa i preguntar",
+      "minifrase": [
+        "a1_10_01",
+        "a1_10_02",
+        "a1_10_03"
+      ],
+      "categories": [
+        "persona",
+        "festa"
+      ],
+      "gramatica": "Anar a + lloc i proposar: vaig a la festa, vols venir?",
+      "ja_se_dir": "Ya sé: anar a la festa i preguntar",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 11,
+      "bloc": "A1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 11,
+      "tema": "Amb qui vivies quan eres petit?",
+      "objectiu": "Preguntar amb qui",
+      "minifrase": [
+        "a1_11_01",
+        "a1_11_02",
+        "a1_11_03"
+      ],
+      "categories": [
+        "pregunta",
+        "persona",
+        "lloc"
+      ],
+      "gramatica": "Imperfet: quan era petit, vivia, jugava",
+      "ja_se_dir": "Ya sé: preguntar amb qui",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "antes / ahora",
+      "repaso_nivells": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "lectura_relacionada": {
+        "bloc": "A1",
+        "id": 34,
+        "name": "La Meva Mestra",
+        "gramatica": "Quan + present"
+      }
+    },
+    {
+      "nivell": 12,
+      "bloc": "A1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 12,
+      "tema": "Tens feina nova?",
+      "objectiu": "Preguntar per la feina",
+      "minifrase": [
+        "v40_11",
+        "m23",
+        "m30"
+      ],
+      "categories": [
+        "pregunta",
+        "professio",
+        "persona"
+      ],
+      "gramatica": "Preguntas: què, on, amb qui, tens...?",
+      "ja_se_dir": "Ya sé: preguntar per la feina",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "pregunta / respuesta",
+      "repaso_nivells": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "lectura_relacionada": {
+        "bloc": "A2",
+        "id": 25,
+        "name": "La Gratitud",
+        "gramatica": "Tenir + nom - Tens menjar, tens una casa"
+      }
+    },
+    {
+      "nivell": 13,
+      "bloc": "A1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 13,
+      "tema": "Què fas cada dia?",
+      "objectiu": "Rutina diària",
+      "minifrase": [
+        "v40_04",
+        "m28",
+        "m63"
+      ],
+      "categories": [
+        "rutina",
+        "persona",
+        "accio",
+        "menjar"
+      ],
+      "gramatica": "Rutina en presente: sempre, sovint, mai + verb",
+      "ja_se_dir": "Ya sé: rutina diària",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "lectura_relacionada": {
+        "bloc": "A1",
+        "id": 1,
+        "name": "La Meva Rutina del Matí",
+        "gramatica": "Present - Verbs reflexius: em llevo, em rento"
+      }
+    },
+    {
+      "nivell": 14,
+      "bloc": "A1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 14,
+      "tema": "Tens el carnet de la biblio?",
+      "objectiu": "Tenir / no tenir",
+      "minifrase": [
+        "v40_06",
+        "m33",
+        "m01"
+      ],
+      "categories": [
+        "persona",
+        "objecte",
+        "animal"
+      ],
+      "gramatica": "Preguntas: què, on, amb qui, tens...?",
+      "ja_se_dir": "Ya sé: tenir / no tenir",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "pregunta / respuesta",
+      "repaso_nivells": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "lectura_relacionada": {
+        "bloc": "A2",
+        "id": 25,
+        "name": "La Gratitud",
+        "gramatica": "Tenir + nom - Tens menjar, tens una casa"
+      }
+    },
+    {
+      "nivell": 15,
+      "bloc": "A1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 15,
+      "tema": "Què li regalaràs a en Biel?",
+      "objectiu": "Regalar i futur proper",
+      "minifrase": [
+        "m56",
+        "m55",
+        "m47"
+      ],
+      "categories": [
+        "persona",
+        "festa",
+        "lloc",
+        "menjar"
+      ],
+      "gramatica": "Futuro: demà + futur (aniré, compraré, jugaré)",
+      "ja_se_dir": "Ya sé: regalar i futur proper",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "hoy en presente / mañana en futuro",
+      "repaso_nivells": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 16,
+      "bloc": "A1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 16,
+      "tema": "Com és la teva casa?",
+      "objectiu": "Descriure casa",
+      "minifrase": [
+        "m12",
+        "m16",
+        "v40_07"
+      ],
+      "categories": [
+        "objecte",
+        "posicio",
+        "lloc",
+        "possessiu"
+      ],
+      "gramatica": "Describir lugares: és, té, hi ha + adjetivos",
+      "ja_se_dir": "Ya sé: descriure casa",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "hi ha / no hi ha",
+      "repaso_nivells": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 17,
+      "bloc": "A1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 17,
+      "tema": "Recordes quan vas arribar aquí?",
+      "objectiu": "Recordar i temps",
+      "minifrase": [
+        "m29",
+        "m65",
+        "v40_13"
+      ],
+      "categories": [
+        "temps",
+        "rutina",
+        "lloc"
+      ],
+      "gramatica": "Presente y vocabulario del tema: Recordar i temps",
+      "ja_se_dir": "Ya sé: recordar i temps",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 18,
+      "bloc": "A1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 18,
+      "tema": "La Marta ha tingut un dia difícil",
+      "objectiu": "Dir com ha anat el dia",
+      "minifrase": [
+        "m07",
+        "m25",
+        "v40_05"
+      ],
+      "categories": [
+        "persona",
+        "emocio",
+        "clima"
+      ],
+      "gramatica": "Pasado: he anat / vaig anar / ha canviat",
+      "ja_se_dir": "Ya sé: dir com ha anat el dia",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "antes / ahora",
+      "repaso_nivells": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 19,
+      "bloc": "A1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 19,
+      "tema": "Has canviat molt aquests anys?",
+      "objectiu": "Canvis i comparació simple",
+      "minifrase": [
+        "a1_19_01",
+        "a1_19_02",
+        "a1_19_03"
+      ],
+      "categories": [
+        "persona",
+        "rutina",
+        "lloc"
+      ],
+      "gramatica": "Pasado: he anat / vaig anar / ha canviat",
+      "ja_se_dir": "Ya sé: canvis i comparació simple",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "antes / ahora",
+      "repaso_nivells": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 20,
+      "bloc": "A1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 20,
+      "tema": "Anem a veure la profe",
+      "objectiu": "Anar amb algú a un lloc",
+      "minifrase": [
+        "m34",
+        "m60",
+        "m21"
+      ],
+      "categories": [
+        "persona",
+        "direccio",
+        "temps",
+        "lloc"
+      ],
+      "gramatica": "Presente y vocabulario del tema: Anar amb algú a un lloc",
+      "ja_se_dir": "Ya sé: anar amb algú a un lloc",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 21,
+      "bloc": "A1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 21,
+      "tema": "La Júlia parla català amb la veïna",
+      "objectiu": "Parlar amb algú",
+      "minifrase": [
+        "m37",
+        "v40_15",
+        "m30"
+      ],
+      "categories": [
+        "persona",
+        "musica",
+        "mediacio",
+        "professio"
+      ],
+      "gramatica": "Presente y vocabulario del tema: Parlar amb algú",
+      "ja_se_dir": "Ya sé: parlar amb algú",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "lectura_relacionada": {
+        "bloc": "B1",
+        "id": 44,
+        "name": "La Saviesa",
+        "gramatica": "Saber + infinitiu - Saber parlar, saber callar"
+      }
+    },
+    {
+      "nivell": 22,
+      "bloc": "A1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 22,
+      "tema": "En Pol li agrada cuinar bé",
+      "objectiu": "Agradar i cuinar",
+      "minifrase": [
+        "v40_14",
+        "m53",
+        "m15"
+      ],
+      "categories": [
+        "opinio",
+        "menjar",
+        "professio"
+      ],
+      "gramatica": "M'agrada / m'agraden + nombre",
+      "ja_se_dir": "Ya sé: agradar i cuinar",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "m'agrada + singular / m'agraden + plural",
+      "repaso_nivells": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "lectura_relacionada": {
+        "bloc": "A1",
+        "id": 27,
+        "name": "El Meu Menjar",
+        "gramatica": "M'agrada / No m'agrada"
+      }
+    },
+    {
+      "nivell": 23,
+      "bloc": "A1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 23,
+      "tema": "Sortim a descobrir Catalunya",
+      "objectiu": "Sortir i descobrir llocs",
+      "minifrase": [
+        "m88",
+        "m59",
+        "m57"
+      ],
+      "categories": [
+        "persona",
+        "transport",
+        "natura",
+        "animal"
+      ],
+      "gramatica": "Presente y vocabulario del tema: Sortir i descobrir llocs",
+      "ja_se_dir": "Ya sé: sortir i descobrir llocs",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 24,
+      "bloc": "A1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 24,
+      "tema": "En Youssef vol anar un dia al Camp Nou",
+      "objectiu": "Voler anar a un lloc",
+      "minifrase": [
+        "m42",
+        "m46",
+        "m26"
+      ],
+      "categories": [
+        "persona",
+        "objecte",
+        "transport",
+        "esport"
+      ],
+      "gramatica": "Voler + infinitivo / aprendre a + infinitivo",
+      "ja_se_dir": "Ya sé: voler anar a un lloc",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 25,
+      "bloc": "A1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 25,
+      "tema": "Demà farà sol",
+      "objectiu": "Temps demà i clima",
+      "minifrase": [
+        "m65",
+        "m25",
+        "v40_20"
+      ],
+      "categories": [
+        "temps",
+        "clima",
+        "rutina",
+        "persona"
+      ],
+      "gramatica": "Futuro: demà + futur (aniré, compraré, jugaré)",
+      "ja_se_dir": "Ya sé: temps demà i clima",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "hoy en presente / mañana en futuro",
+      "repaso_nivells": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 26,
+      "bloc": "A1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 26,
+      "tema": "Ens comprem una bici",
+      "objectiu": "Comprar transport",
+      "minifrase": [
+        "m17",
+        "m61",
+        "m19"
+      ],
+      "categories": [
+        "persona",
+        "transport",
+        "lloc",
+        "roba"
+      ],
+      "gramatica": "Comprar y moverse: comprar + comida/objeto, anar amb + transporte",
+      "ja_se_dir": "Ya sé: comprar transport",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 27,
+      "bloc": "A1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 27,
+      "tema": "La Nora vol seguir estudiant",
+      "objectiu": "Voler continuar",
+      "minifrase": [
+        "m42",
+        "m44",
+        "m31"
+      ],
+      "categories": [
+        "persona",
+        "objecte",
+        "accio"
+      ],
+      "gramatica": "Voler + infinitivo / aprendre a + infinitivo",
+      "ja_se_dir": "Ya sé: voler continuar",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 28,
+      "bloc": "A1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 28,
+      "tema": "La Carme té mal de cap",
+      "objectiu": "Dir que em fa mal / no estic bé",
+      "minifrase": [
+        "a1_28_01",
+        "a1_28_02",
+        "a1_28_03"
+      ],
+      "categories": [
+        "persona",
+        "rutina",
+        "professio",
+        "lloc"
+      ],
+      "gramatica": "Estar + emoción / em fa mal + parte del cuerpo",
+      "ja_se_dir": "Ya sé: dir que em fa mal / no estic bé",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 29,
+      "bloc": "A1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 29,
+      "tema": "En Jan escriu correus",
+      "objectiu": "Escriure i comunicar",
+      "minifrase": [
+        "a1_29_01",
+        "a1_29_02",
+        "a1_29_03"
+      ],
+      "categories": [
+        "persona",
+        "objecte",
+        "rutina"
+      ],
+      "gramatica": "Comunicar: escriure, llegir, respondre, trucar",
+      "ja_se_dir": "Ya sé: escriure i comunicar",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "lectura_relacionada": {
+        "bloc": "A1",
+        "id": 9,
+        "name": "La Meva Casa",
+        "gramatica": "Hi ha / Té - Descriure una casa"
+      }
+    },
+    {
+      "nivell": 30,
+      "bloc": "A1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 30,
+      "tema": "S'acaba el curs, fem festa!",
+      "objectiu": "Celebrar i tancar A1",
+      "minifrase": [
+        "m55",
+        "m38",
+        "m56"
+      ],
+      "categories": [
+        "persona",
+        "festa",
+        "lloc",
+        "musica"
+      ],
+      "gramatica": "Presente y vocabulario del tema: Celebrar i tancar A1",
+      "ja_se_dir": "Ya sé: celebrar i tancar A1",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        26,
+        27,
+        28,
+        29
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 31,
+      "bloc": "A1",
+      "basic": 1,
+      "tipus": "repas",
+      "tema_id": null,
+      "tema": "Repàs A1 - Bàsic 1",
+      "objectiu": "Repàs nivells 1-10",
+      "minifrase": [
+        "m01",
+        "m02",
+        "m03",
+        "m04",
+        "m05"
+      ],
+      "categories": [
+        "persona",
+        "objecte",
+        "roba",
+        "forma_color",
+        "so"
+      ],
+      "gramatica": "Repaso mezclado del bloque",
+      "ja_se_dir": "Ya sé: repàs nivells 1-10",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 32,
+      "bloc": "A1",
+      "basic": 2,
+      "tipus": "repas",
+      "tema_id": null,
+      "tema": "Repàs A1 - Bàsic 2",
+      "objectiu": "Repàs nivells 11-20",
+      "minifrase": [
+        "v40_03",
+        "v40_04",
+        "v40_05",
+        "m16",
+        "m17"
+      ],
+      "categories": [
+        "pregunta",
+        "rutina",
+        "persona",
+        "objecte",
+        "lloc"
+      ],
+      "gramatica": "Repaso mezclado del bloque",
+      "ja_se_dir": "Ya sé: repàs nivells 11-20",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 33,
+      "bloc": "A1",
+      "basic": 3,
+      "tipus": "repas",
+      "tema_id": null,
+      "tema": "Repàs A1 - Examen A1",
+      "objectiu": "Examen A1",
+      "minifrase": [
+        "m33",
+        "m32",
+        "m30",
+        "m31",
+        "v40_07"
+      ],
+      "categories": [
+        "persona",
+        "animal",
+        "lloc",
+        "objecte",
+        "possessiu"
+      ],
+      "gramatica": "Repaso mezclado del bloque",
+      "ja_se_dir": "Ya sé: examen A1",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 34,
+      "bloc": "A2",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 31,
+      "tema": "Com és casa meva?",
+      "objectiu": "Descriure casa meva",
+      "minifrase": [
+        "m50",
+        "m12",
+        "v40_07"
+      ],
+      "categories": [
+        "persona",
+        "professio",
+        "lloc",
+        "possessiu"
+      ],
+      "gramatica": "Describir lugares: és, té, hi ha + adjetivos",
+      "ja_se_dir": "Ya sé: descriure casa meva",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "hi ha / no hi ha",
+      "repaso_nivells": [
+        30,
+        31,
+        32,
+        33
+      ],
+      "lectura_relacionada": {
+        "bloc": "A1",
+        "id": 9,
+        "name": "La Meva Casa",
+        "gramatica": "Hi ha / Té - Descriure una casa"
+      }
+    },
+    {
+      "nivell": 35,
+      "bloc": "A2",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 32,
+      "tema": "On és la botiga?",
+      "objectiu": "Preguntar on és i demanar amb cortesia",
+      "minifrase": [
+        "v40_09",
+        "v40_10",
+        "m17"
+      ],
+      "categories": [
+        "cortesia",
+        "lloc",
+        "objecte",
+        "transport"
+      ],
+      "gramatica": "Preguntas: què, on, amb qui, tens...?",
+      "ja_se_dir": "Ya sé: preguntar on és i demanar amb cortesia",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "pregunta / respuesta",
+      "repaso_nivells": [
+        31,
+        32,
+        33,
+        34
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 36,
+      "bloc": "A2",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 33,
+      "tema": "Què vas fer ahir?",
+      "objectiu": "Passat ahir",
+      "minifrase": [
+        "m41",
+        "m39",
+        "m40"
+      ],
+      "categories": [
+        "persona",
+        "objecte",
+        "menjar",
+        "rutina"
+      ],
+      "gramatica": "Pasado: he anat / vaig anar / ha canviat",
+      "ja_se_dir": "Ya sé: passat ahir",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "antes / ahora",
+      "repaso_nivells": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 37,
+      "bloc": "A2",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 34,
+      "tema": "Compro al súper",
+      "objectiu": "Comprar al súper",
+      "minifrase": [
+        "m39",
+        "m18",
+        "m62"
+      ],
+      "categories": [
+        "menjar",
+        "lloc",
+        "objecte",
+        "numero"
+      ],
+      "gramatica": "Comprar y moverse: comprar + comida/objeto, anar amb + transporte",
+      "ja_se_dir": "Ya sé: comprar al súper",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 38,
+      "bloc": "A2",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 35,
+      "tema": "Demano al bar",
+      "objectiu": "Demanar amb cortesia",
+      "minifrase": [
+        "v40_10",
+        "v40_09",
+        "m15"
+      ],
+      "categories": [
+        "cortesia",
+        "objecte",
+        "menjar",
+        "lloc"
+      ],
+      "gramatica": "Presente, pasado y planes: Demanar amb cortesia",
+      "ja_se_dir": "Ya sé: demanar amb cortesia",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "antes / ahora",
+      "repaso_nivells": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 39,
+      "bloc": "A2",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 36,
+      "tema": "Com va la feina?",
+      "objectiu": "Parlar de la feina",
+      "minifrase": [
+        "m50",
+        "m54",
+        "m23"
+      ],
+      "categories": [
+        "professio",
+        "lloc",
+        "animal",
+        "objecte"
+      ],
+      "gramatica": "Trabajo: treballar de + profesión, lloc de feina",
+      "ja_se_dir": "Ya sé: parlar de la feina",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 40,
+      "bloc": "A2",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 37,
+      "tema": "Els meus veïns són simpàtics",
+      "objectiu": "Descriure veïns",
+      "minifrase": [
+        "a2_40_01",
+        "a2_40_02",
+        "a2_40_03"
+      ],
+      "categories": [
+        "pregunta",
+        "persona",
+        "musica",
+        "emocio"
+      ],
+      "gramatica": "Posesivos y familia: meu/meva, teu/teva, seu/seva",
+      "ja_se_dir": "Ya sé: descriure veïns",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "meu/meva, teu/teva, seu/seva",
+      "repaso_nivells": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 41,
+      "bloc": "A2",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 38,
+      "tema": "El meu barri és tranquil",
+      "objectiu": "Descriure el barri",
+      "minifrase": [
+        "m17",
+        "m21",
+        "m50"
+      ],
+      "categories": [
+        "lloc",
+        "transport",
+        "professio"
+      ],
+      "gramatica": "Describir lugares: és, té, hi ha + adjetivos",
+      "ja_se_dir": "Ya sé: descriure el barri",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "hi ha / no hi ha",
+      "repaso_nivells": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 42,
+      "bloc": "A2",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 39,
+      "tema": "Què t'agrada fer?",
+      "objectiu": "Agradar i aficions",
+      "minifrase": [
+        "v40_14",
+        "m10",
+        "m09"
+      ],
+      "categories": [
+        "opinio",
+        "esport",
+        "musica",
+        "menjar"
+      ],
+      "gramatica": "M'agrada / m'agraden + nombre",
+      "ja_se_dir": "Ya sé: agradar i aficions",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "m'agrada + singular / m'agraden + plural",
+      "repaso_nivells": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "lectura_relacionada": {
+        "bloc": "A1",
+        "id": 27,
+        "name": "El Meu Menjar",
+        "gramatica": "M'agrada / No m'agrada"
+      }
+    },
+    {
+      "nivell": 43,
+      "bloc": "A2",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 40,
+      "tema": "Avui tinc un bon dia",
+      "objectiu": "Dir com va avui",
+      "minifrase": [
+        "m07",
+        "m25",
+        "v40_04"
+      ],
+      "categories": [
+        "emocio",
+        "clima",
+        "rutina"
+      ],
+      "gramatica": "Presente, pasado y planes: Dir com va avui",
+      "ja_se_dir": "Ya sé: dir com va avui",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "antes / ahora",
+      "repaso_nivells": [
+        39,
+        40,
+        41,
+        42
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 44,
+      "bloc": "A2",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 41,
+      "tema": "He anat al metge",
+      "objectiu": "Anar al metge i passat",
+      "minifrase": [
+        "a2_44_01",
+        "a2_44_02",
+        "a2_44_03"
+      ],
+      "categories": [
+        "persona",
+        "transport",
+        "objecte",
+        "professio"
+      ],
+      "gramatica": "Pasado: he anat / vaig anar / ha canviat",
+      "ja_se_dir": "Ya sé: anar al metge i passat",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "antes / ahora",
+      "repaso_nivells": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 45,
+      "bloc": "A2",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 42,
+      "tema": "Em pots ajudar?",
+      "objectiu": "Demanar ajuda i mediació",
+      "minifrase": [
+        "v40_10",
+        "v40_15",
+        "m64"
+      ],
+      "categories": [
+        "cortesia",
+        "mediacio",
+        "professio",
+        "objecte"
+      ],
+      "gramatica": "Pedir ayuda y mediación: em pots ajudar? / explicar cómo llegar",
+      "ja_se_dir": "Ya sé: demanar ajuda i mediació",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "lectura_relacionada": {
+        "bloc": "A2",
+        "id": 29,
+        "name": "La Creativitat",
+        "gramatica": "Pots ser creatiu + gerundi"
+      }
+    },
+    {
+      "nivell": 46,
+      "bloc": "A2",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 43,
+      "tema": "Quin temps fa?",
+      "objectiu": "Temps i clima",
+      "minifrase": [
+        "m65",
+        "v40_20",
+        "m25"
+      ],
+      "categories": [
+        "temps",
+        "clima",
+        "rutina",
+        "emocio"
+      ],
+      "gramatica": "Clima: fa sol, fa vent, si plou...",
+      "ja_se_dir": "Ya sé: temps i clima",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        42,
+        43,
+        44,
+        45
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 47,
+      "bloc": "A2",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 44,
+      "tema": "Viatjo en bus",
+      "objectiu": "Viatjar en transport",
+      "minifrase": [
+        "m17",
+        "m48",
+        "m36"
+      ],
+      "categories": [
+        "transport",
+        "lloc",
+        "direccio",
+        "so"
+      ],
+      "gramatica": "Comprar y moverse: comprar + comida/objeto, anar amb + transporte",
+      "ja_se_dir": "Ya sé: viatjar en transport",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        43,
+        44,
+        45,
+        46
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 48,
+      "bloc": "A2",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 45,
+      "tema": "La meva rutina d'ahir",
+      "objectiu": "Rutina ahir, primer / després",
+      "minifrase": [
+        "v40_13",
+        "m49",
+        "m62"
+      ],
+      "categories": [
+        "rutina",
+        "lloc",
+        "numero",
+        "animal"
+      ],
+      "gramatica": "Pasado: he anat / vaig anar / ha canviat",
+      "ja_se_dir": "Ya sé: rutina ahir, primer / després",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "antes / ahora",
+      "repaso_nivells": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "lectura_relacionada": {
+        "bloc": "A1",
+        "id": 1,
+        "name": "La Meva Rutina del Matí",
+        "gramatica": "Present - Verbs reflexius: em llevo, em rento"
+      }
+    },
+    {
+      "nivell": 49,
+      "bloc": "A2",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 46,
+      "tema": "Recomano aquest conte",
+      "objectiu": "Recomanar amb demostratiu",
+      "minifrase": [
+        "v40_07",
+        "v40_15",
+        "m57"
+      ],
+      "categories": [
+        "possessiu",
+        "mediacio",
+        "musica",
+        "natura"
+      ],
+      "gramatica": "Comunicar: escriure, llegir, respondre, trucar",
+      "ja_se_dir": "Ya sé: recomanar amb demostratiu",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        45,
+        46,
+        47,
+        48
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 50,
+      "bloc": "A2",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 47,
+      "tema": "Fem un pastís junts",
+      "objectiu": "Fer junts, plural",
+      "minifrase": [
+        "m38",
+        "m55",
+        "m66"
+      ],
+      "categories": [
+        "persona",
+        "lloc",
+        "musica",
+        "festa"
+      ],
+      "gramatica": "Presente, pasado y planes: Fer junts, plural",
+      "ja_se_dir": "Ya sé: fer junts, plural",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "antes / ahora",
+      "repaso_nivells": [
+        46,
+        47,
+        48,
+        49
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 51,
+      "bloc": "A2",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 48,
+      "tema": "La meva escola de petit",
+      "objectiu": "Parlar de quan era petit",
+      "minifrase": [
+        "a2_51_01",
+        "a2_51_02",
+        "a2_51_03"
+      ],
+      "categories": [
+        "professio",
+        "lloc",
+        "objecte",
+        "animal"
+      ],
+      "gramatica": "Imperfet: quan era petit, vivia, jugava",
+      "ja_se_dir": "Ya sé: parlar de quan era petit",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "antes / ahora",
+      "repaso_nivells": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "lectura_relacionada": {
+        "bloc": "A1",
+        "id": 3,
+        "name": "La Meva Escola",
+        "gramatica": "Present - Ser i tenir"
+      }
+    },
+    {
+      "nivell": 52,
+      "bloc": "A2",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 49,
+      "tema": "Els meus amics de sempre",
+      "objectiu": "Amics i sempre",
+      "minifrase": [
+        "m34",
+        "m37",
+        "v40_04"
+      ],
+      "categories": [
+        "persona",
+        "lloc",
+        "rutina",
+        "musica"
+      ],
+      "gramatica": "Posesivos y familia: meu/meva, teu/teva, seu/seva",
+      "ja_se_dir": "Ya sé: amics i sempre",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "meu/meva, teu/teva, seu/seva",
+      "repaso_nivells": [
+        48,
+        49,
+        50,
+        51
+      ],
+      "lectura_relacionada": {
+        "bloc": "A1",
+        "id": 26,
+        "name": "Els Meus Amics",
+        "gramatica": "Present - Verbs regulars -ar, -er, -ir"
+      }
+    },
+    {
+      "nivell": 53,
+      "bloc": "A2",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 50,
+      "tema": "Què faràs demà?",
+      "objectiu": "Futur demà",
+      "minifrase": [
+        "m46",
+        "m47",
+        "m84"
+      ],
+      "categories": [
+        "transport",
+        "menjar",
+        "lloc",
+        "esport"
+      ],
+      "gramatica": "Futuro: demà + futur (aniré, compraré, jugaré)",
+      "ja_se_dir": "Ya sé: futur demà",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "hoy en presente / mañana en futuro",
+      "repaso_nivells": [
+        49,
+        50,
+        51,
+        52
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 54,
+      "bloc": "A2",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 51,
+      "tema": "He perdut el mòbil",
+      "objectiu": "Perdre i trobar",
+      "minifrase": [
+        "m41",
+        "m16",
+        "m62"
+      ],
+      "categories": [
+        "objecte",
+        "lloc",
+        "numero",
+        "so"
+      ],
+      "gramatica": "Pasado: he anat / vaig anar / ha canviat",
+      "ja_se_dir": "Ya sé: perdre i trobar",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "antes / ahora",
+      "repaso_nivells": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 55,
+      "bloc": "A2",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 52,
+      "tema": "Em sento cansat",
+      "objectiu": "Dir com em sento",
+      "minifrase": [
+        "m07",
+        "m51",
+        "v40_17"
+      ],
+      "categories": [
+        "emocio",
+        "so",
+        "simbol",
+        "pregunta"
+      ],
+      "gramatica": "Estar + emoción / em fa mal + parte del cuerpo",
+      "ja_se_dir": "Ya sé: dir com em sento",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        51,
+        52,
+        53,
+        54
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 56,
+      "bloc": "A2",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 53,
+      "tema": "Anem al cinema?",
+      "objectiu": "Proposar anar a un lloc",
+      "minifrase": [
+        "m34",
+        "v40_11",
+        "m60"
+      ],
+      "categories": [
+        "persona",
+        "transport",
+        "pregunta",
+        "direccio"
+      ],
+      "gramatica": "Presente, pasado y planes: Proposar anar a un lloc",
+      "ja_se_dir": "Ya sé: proposar anar a un lloc",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "antes / ahora",
+      "repaso_nivells": [
+        52,
+        53,
+        54,
+        55
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 57,
+      "bloc": "A2",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 54,
+      "tema": "Com és el teu poble?",
+      "objectiu": "Descriure poble",
+      "minifrase": [
+        "a2_57_01",
+        "a2_57_02",
+        "a2_57_03"
+      ],
+      "categories": [
+        "possessiu",
+        "lloc",
+        "transport",
+        "direccio"
+      ],
+      "gramatica": "Describir lugares: és, té, hi ha + adjetivos",
+      "ja_se_dir": "Ya sé: descriure poble",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "hi ha / no hi ha",
+      "repaso_nivells": [
+        53,
+        54,
+        55,
+        56
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 58,
+      "bloc": "A2",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 55,
+      "tema": "Treballo a l'oficina",
+      "objectiu": "Feina a l'oficina",
+      "minifrase": [
+        "m64",
+        "m50",
+        "m23"
+      ],
+      "categories": [
+        "professio",
+        "persona",
+        "objecte",
+        "lloc"
+      ],
+      "gramatica": "Trabajo: treballar de + profesión, lloc de feina",
+      "ja_se_dir": "Ya sé: feina a l'oficina",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        54,
+        55,
+        56,
+        57
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 59,
+      "bloc": "A2",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 56,
+      "tema": "Truco per telèfon",
+      "objectiu": "Trucar i comunicar",
+      "minifrase": [
+        "a2_59_01",
+        "a2_59_02",
+        "a2_59_03"
+      ],
+      "categories": [
+        "mediacio",
+        "so",
+        "simbol",
+        "musica"
+      ],
+      "gramatica": "Comunicar: escriure, llegir, respondre, trucar",
+      "ja_se_dir": "Ya sé: trucar i comunicar",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        55,
+        56,
+        57,
+        58
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 60,
+      "bloc": "A2",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 57,
+      "tema": "Escric un missatge",
+      "objectiu": "Escriure missatge",
+      "minifrase": [
+        "a2_60_01",
+        "a2_60_02",
+        "a2_60_03"
+      ],
+      "categories": [
+        "objecte",
+        "mediacio",
+        "so",
+        "simbol"
+      ],
+      "gramatica": "Comunicar: escriure, llegir, respondre, trucar",
+      "ja_se_dir": "Ya sé: escriure missatge",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        56,
+        57,
+        58,
+        59
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 61,
+      "bloc": "A2",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 58,
+      "tema": "La meva família és gran",
+      "objectiu": "Família gran i possessiu",
+      "minifrase": [
+        "a2_61_01",
+        "a2_61_02",
+        "a2_61_03"
+      ],
+      "categories": [
+        "professio",
+        "lloc",
+        "animal",
+        "possessiu"
+      ],
+      "gramatica": "Posesivos y familia: meu/meva, teu/teva, seu/seva",
+      "ja_se_dir": "Ya sé: família gran i possessiu",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "meu/meva, teu/teva, seu/seva",
+      "repaso_nivells": [
+        57,
+        58,
+        59,
+        60
+      ],
+      "lectura_relacionada": {
+        "bloc": "A1",
+        "id": 2,
+        "name": "La Meva Família",
+        "gramatica": "Possessius: la meva, el meu"
+      }
+    },
+    {
+      "nivell": 62,
+      "bloc": "A2",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 59,
+      "tema": "El cap de setmana passat",
+      "objectiu": "Cap de setmana passat",
+      "minifrase": [
+        "m88",
+        "m49",
+        "m76"
+      ],
+      "categories": [
+        "persona",
+        "transport",
+        "animal",
+        "numero"
+      ],
+      "gramatica": "Pasado: he anat / vaig anar / ha canviat",
+      "ja_se_dir": "Ya sé: cap de setmana passat",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "antes / ahora",
+      "repaso_nivells": [
+        58,
+        59,
+        60,
+        61
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 63,
+      "bloc": "A2",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 60,
+      "tema": "Parlo del meu passat",
+      "objectiu": "Parlar del passat",
+      "minifrase": [
+        "m41",
+        "m40",
+        "m39"
+      ],
+      "categories": [
+        "objecte",
+        "menjar",
+        "lloc"
+      ],
+      "gramatica": "Pasado: he anat / vaig anar / ha canviat",
+      "ja_se_dir": "Ya sé: parlar del passat",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "antes / ahora",
+      "repaso_nivells": [
+        59,
+        60,
+        61,
+        62
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 64,
+      "bloc": "A2",
+      "basic": 1,
+      "tipus": "repas",
+      "tema_id": null,
+      "tema": "Repàs A2 - Bàsic 1",
+      "objectiu": "Repàs nivells 34-43",
+      "minifrase": [
+        "m34",
+        "m35",
+        "v40_09",
+        "v40_10",
+        "m39"
+      ],
+      "categories": [
+        "persona",
+        "lloc",
+        "cortesia",
+        "menjar"
+      ],
+      "gramatica": "Repaso mezclado del bloque",
+      "ja_se_dir": "Ya sé: repàs nivells 34-43",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 65,
+      "bloc": "A2",
+      "basic": 2,
+      "tipus": "repas",
+      "tema_id": null,
+      "tema": "Repàs A2 - Bàsic 2",
+      "objectiu": "Repàs nivells 44-53",
+      "minifrase": [
+        "v40_13",
+        "v40_14",
+        "v40_15",
+        "m48",
+        "m49"
+      ],
+      "categories": [
+        "rutina",
+        "opinio",
+        "mediacio",
+        "transport"
+      ],
+      "gramatica": "Repaso mezclado del bloque",
+      "ja_se_dir": "Ya sé: repàs nivells 44-53",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 66,
+      "bloc": "A2",
+      "basic": 3,
+      "tipus": "repas",
+      "tema_id": null,
+      "tema": "Repàs A2 - Examen A2",
+      "objectiu": "Examen A2",
+      "minifrase": [
+        "m66",
+        "m65",
+        "m62",
+        "m64",
+        "v40_12"
+      ],
+      "categories": [
+        "menjar",
+        "temps",
+        "clima",
+        "objecte"
+      ],
+      "gramatica": "Repaso mezclado del bloque",
+      "ja_se_dir": "Ya sé: examen A2",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 67,
+      "bloc": "B1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 61,
+      "tema": "Hi ha alguna habitació lliure?",
+      "objectiu": "Preguntar si hi ha",
+      "minifrase": [
+        "b1_67_01",
+        "b1_67_02",
+        "b1_67_03"
+      ],
+      "categories": [
+        "pregunta",
+        "persona",
+        "emocio",
+        "objecte"
+      ],
+      "gramatica": "Hi ha / hi ha alguna...? para existencia y disponibilidad",
+      "ja_se_dir": "Ya sé: preguntar si hi ha",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "hi ha / no hi ha",
+      "repaso_nivells": [
+        63,
+        64,
+        65,
+        66
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 68,
+      "bloc": "B1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 62,
+      "tema": "Busquem un pis",
+      "objectiu": "Buscar pis junts",
+      "minifrase": [
+        "b1_68_01",
+        "b1_68_02",
+        "b1_68_03"
+      ],
+      "categories": [
+        "persona",
+        "objecte",
+        "forma_color",
+        "direccio"
+      ],
+      "gramatica": "Hi ha / hi ha alguna...? para existencia y disponibilidad",
+      "ja_se_dir": "Ya sé: buscar pis junts",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "hi ha / no hi ha",
+      "repaso_nivells": [
+        64,
+        65,
+        66,
+        67
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 69,
+      "bloc": "B1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 63,
+      "tema": "Jo, de tu, canviaria de vida",
+      "objectiu": "Donar consell amb condicional",
+      "minifrase": [
+        "b1_69_01",
+        "b1_69_02",
+        "b1_69_03"
+      ],
+      "categories": [
+        "persona",
+        "emocio",
+        "objecte",
+        "opinio"
+      ],
+      "gramatica": "Condicional de consejo: jo, de tu, + condicional",
+      "ja_se_dir": "Ya sé: donar consell amb condicional",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "realidad / hipótesis con si",
+      "repaso_nivells": [
+        65,
+        66,
+        67,
+        68
+      ],
+      "lectura_relacionada": {
+        "bloc": "A2",
+        "id": 4,
+        "name": "Hàbits Diaris",
+        "gramatica": "Si + present, present - Condicional real"
+      }
+    },
+    {
+      "nivell": 70,
+      "bloc": "B1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 64,
+      "tema": "Què faràs aquest estiu?",
+      "objectiu": "Futur estiu",
+      "minifrase": [
+        "m84",
+        "m46",
+        "v40_17"
+      ],
+      "categories": [
+        "esport",
+        "transport",
+        "pregunta",
+        "emocio"
+      ],
+      "gramatica": "Futuro: demà + futur (aniré, compraré, jugaré)",
+      "ja_se_dir": "Ya sé: futur estiu",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "hoy en presente / mañana en futuro",
+      "repaso_nivells": [
+        66,
+        67,
+        68,
+        69
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 71,
+      "bloc": "B1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 65,
+      "tema": "Te'n recordes d'això?",
+      "objectiu": "Recordar amb pregunta",
+      "minifrase": [
+        "v40_17",
+        "m83",
+        "m96"
+      ],
+      "categories": [
+        "pregunta",
+        "animal",
+        "natura",
+        "forma_color"
+      ],
+      "gramatica": "Preguntas: què, on, amb qui, tens...?",
+      "ja_se_dir": "Ya sé: recordar amb pregunta",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "pregunta / respuesta",
+      "repaso_nivells": [
+        67,
+        68,
+        69,
+        70
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 72,
+      "bloc": "B1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 66,
+      "tema": "Buscar feina és difícil",
+      "objectiu": "Parlar de feina difícil",
+      "minifrase": [
+        "m89",
+        "m50",
+        "m54"
+      ],
+      "categories": [
+        "professio",
+        "lloc",
+        "esport",
+        "objecte"
+      ],
+      "gramatica": "Comprar y moverse: comprar + comida/objeto, anar amb + transporte",
+      "ja_se_dir": "Ya sé: parlar de feina difícil",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        68,
+        69,
+        70,
+        71
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 73,
+      "bloc": "B1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 67,
+      "tema": "Si no t'agrada, ho canviem",
+      "objectiu": "Condicional Si + opinió",
+      "minifrase": [
+        "m74",
+        "m86",
+        "m95"
+      ],
+      "categories": [
+        "emocio",
+        "objecte",
+        "clima",
+        "esport"
+      ],
+      "gramatica": "Opinión con perquè: penso que... perquè...",
+      "ja_se_dir": "Ya sé: condicional Si + opinió",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        69,
+        70,
+        71,
+        72
+      ],
+      "lectura_relacionada": {
+        "bloc": "A2",
+        "id": 20,
+        "name": "La Motivació",
+        "gramatica": "Per què / Perquè"
+      }
+    },
+    {
+      "nivell": 74,
+      "bloc": "B1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 68,
+      "tema": "Parlo del meu futur",
+      "objectiu": "Parlar del futur",
+      "minifrase": [
+        "m84",
+        "m46",
+        "m47"
+      ],
+      "categories": [
+        "esport",
+        "transport",
+        "menjar",
+        "temps"
+      ],
+      "gramatica": "Futuro: demà + futur (aniré, compraré, jugaré)",
+      "ja_se_dir": "Ya sé: parlar del futur",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "hoy en presente / mañana en futuro",
+      "repaso_nivells": [
+        70,
+        71,
+        72,
+        73
+      ],
+      "lectura_relacionada": {
+        "bloc": "A2",
+        "id": 43,
+        "name": "La Lectura",
+        "gramatica": "Si + present, futur - Si no t'agrada, prova'n un altre"
+      }
+    },
+    {
+      "nivell": 75,
+      "bloc": "B1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 69,
+      "tema": "Explico una anècdota",
+      "objectiu": "Explicar anècdota amb mentre",
+      "minifrase": [
+        "m71",
+        "m87",
+        "m78"
+      ],
+      "categories": [
+        "so",
+        "accio",
+        "musica",
+        "menjar"
+      ],
+      "gramatica": "Pasado: he anat / vaig anar / ha canviat",
+      "ja_se_dir": "Ya sé: explicar anècdota amb mentre",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "antes / ahora",
+      "repaso_nivells": [
+        71,
+        72,
+        73,
+        74
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 76,
+      "bloc": "B1",
+      "basic": 1,
+      "tipus": "tema",
+      "tema_id": 70,
+      "tema": "Dono la meva opinió",
+      "objectiu": "Donar opinió amb perquè",
+      "minifrase": [
+        "v40_19",
+        "m67",
+        "m81"
+      ],
+      "categories": [
+        "opinio",
+        "emocio",
+        "objecte",
+        "persona"
+      ],
+      "gramatica": "Opinión con perquè: penso que... perquè...",
+      "ja_se_dir": "Ya sé: donar opinió amb perquè",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        72,
+        73,
+        74,
+        75
+      ],
+      "lectura_relacionada": {
+        "bloc": "A2",
+        "id": 20,
+        "name": "La Motivació",
+        "gramatica": "Per què / Perquè"
+      }
+    },
+    {
+      "nivell": 77,
+      "bloc": "B1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 71,
+      "tema": "Què opines d'aquesta cançó?",
+      "objectiu": "Opinar d'una cançó",
+      "minifrase": [
+        "v40_19",
+        "m90",
+        "m51"
+      ],
+      "categories": [
+        "opinio",
+        "so",
+        "simbol",
+        "emocio"
+      ],
+      "gramatica": "Opinión con perquè: penso que... perquè...",
+      "ja_se_dir": "Ya sé: opinar d'una cançó",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        73,
+        74,
+        75,
+        76
+      ],
+      "lectura_relacionada": {
+        "bloc": "A2",
+        "id": 20,
+        "name": "La Motivació",
+        "gramatica": "Per què / Perquè"
+      }
+    },
+    {
+      "nivell": 78,
+      "bloc": "B1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 72,
+      "tema": "Hem de cuidar el planeta",
+      "objectiu": "Obligació cuidar planeta",
+      "minifrase": [
+        "m75",
+        "m97",
+        "m85"
+      ],
+      "categories": [
+        "accio",
+        "lloc",
+        "temps",
+        "animal",
+        "clima"
+      ],
+      "gramatica": "Haver de + infinitivo: hem de, he de",
+      "ja_se_dir": "Ya sé: obligació cuidar planeta",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        74,
+        75,
+        76,
+        77
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 79,
+      "bloc": "B1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 73,
+      "tema": "Vull aprendre a conduir",
+      "objectiu": "Voler aprendre",
+      "minifrase": [
+        "m42",
+        "m43",
+        "m44"
+      ],
+      "categories": [
+        "objecte",
+        "accio",
+        "lloc"
+      ],
+      "gramatica": "Voler + infinitivo / aprendre a + infinitivo",
+      "ja_se_dir": "Ya sé: voler aprendre",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        75,
+        76,
+        77,
+        78
+      ],
+      "lectura_relacionada": {
+        "bloc": "A2",
+        "id": 7,
+        "name": "Aprendre Català",
+        "gramatica": "Imperatiu - Escolta, llegeix, diu"
+      }
+    },
+    {
+      "nivell": 80,
+      "bloc": "B1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 74,
+      "tema": "La meva primera feina",
+      "objectiu": "Parlar de la primera feina",
+      "minifrase": [
+        "m89",
+        "m64",
+        "m50"
+      ],
+      "categories": [
+        "professio",
+        "lloc",
+        "esport",
+        "animal"
+      ],
+      "gramatica": "Imperfet: quan era petit, vivia, jugava",
+      "ja_se_dir": "Ya sé: parlar de la primera feina",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "antes / ahora",
+      "repaso_nivells": [
+        76,
+        77,
+        78,
+        79
+      ],
+      "lectura_relacionada": {
+        "bloc": "A1",
+        "id": 34,
+        "name": "La Meva Mestra",
+        "gramatica": "Quan + present"
+      }
+    },
+    {
+      "nivell": 81,
+      "bloc": "B1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 75,
+      "tema": "Si tingués diners, viatjaria",
+      "objectiu": "Condicional irreal",
+      "minifrase": [
+        "b1_81_01",
+        "b1_81_02",
+        "b1_81_03"
+      ],
+      "categories": [
+        "clima",
+        "esport",
+        "objecte",
+        "emocio"
+      ],
+      "gramatica": "Condicional irreal: si + imperfet de subjuntiu, condicional",
+      "ja_se_dir": "Ya sé: condicional irreal",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "antes / ahora",
+      "repaso_nivells": [
+        77,
+        78,
+        79,
+        80
+      ],
+      "lectura_relacionada": {
+        "bloc": "A2",
+        "id": 4,
+        "name": "Hàbits Diaris",
+        "gramatica": "Si + present, present - Condicional real"
+      }
+    },
+    {
+      "nivell": 82,
+      "bloc": "B1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 76,
+      "tema": "Explico com arribar-hi",
+      "objectiu": "Explicar com arribar, mediació",
+      "minifrase": [
+        "v40_15",
+        "v40_21",
+        "m79"
+      ],
+      "categories": [
+        "mediacio",
+        "persona",
+        "cultura",
+        "direccio"
+      ],
+      "gramatica": "Pedir ayuda y mediación: em pots ajudar? / explicar cómo llegar",
+      "ja_se_dir": "Ya sé: explicar com arribar, mediació",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        78,
+        79,
+        80,
+        81
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 83,
+      "bloc": "B1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 77,
+      "tema": "La tecnologia m'ajuda molt",
+      "objectiu": "Tecnologia ajuda",
+      "minifrase": [
+        "b1_83_01",
+        "b1_83_02",
+        "b1_83_03"
+      ],
+      "categories": [
+        "professio",
+        "objecte",
+        "so",
+        "simbol"
+      ],
+      "gramatica": "Opinión, explicación y conectores: Tecnologia ajuda",
+      "ja_se_dir": "Ya sé: tecnologia ajuda",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        79,
+        80,
+        81,
+        82
+      ],
+      "lectura_relacionada": {
+        "bloc": "A2",
+        "id": 30,
+        "name": "La Tecnologia",
+        "gramatica": "Imperatiu negatiu - No comparteixis"
+      }
+    },
+    {
+      "nivell": 84,
+      "bloc": "B1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 78,
+      "tema": "Fem esport junts",
+      "objectiu": "Fer esport junts",
+      "minifrase": [
+        "m35",
+        "m92",
+        "m86"
+      ],
+      "categories": [
+        "persona",
+        "esport",
+        "lloc",
+        "clima"
+      ],
+      "gramatica": "Opinión, explicación y conectores: Fer esport junts",
+      "ja_se_dir": "Ya sé: fer esport junts",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        80,
+        81,
+        82,
+        83
+      ],
+      "lectura_relacionada": {
+        "bloc": "A2",
+        "id": 38,
+        "name": "L'Esport",
+        "gramatica": "Aprendre a + infinitiu"
+      }
+    },
+    {
+      "nivell": 85,
+      "bloc": "B1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 79,
+      "tema": "La meva ciutat ha canviat",
+      "objectiu": "Ciutat ha canviat, passat",
+      "minifrase": [
+        "b1_85_01",
+        "b1_85_02",
+        "b1_85_03"
+      ],
+      "categories": [
+        "persona",
+        "transport",
+        "lloc",
+        "clima"
+      ],
+      "gramatica": "Pasado: he anat / vaig anar / ha canviat",
+      "ja_se_dir": "Ya sé: ciutat ha canviat, passat",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "antes / ahora",
+      "repaso_nivells": [
+        81,
+        82,
+        83,
+        84
+      ],
+      "lectura_relacionada": {
+        "bloc": "A1",
+        "id": 28,
+        "name": "La Meva Ciutat",
+        "gramatica": "Hi ha / És - Descriure un lloc"
+      }
+    },
+    {
+      "nivell": 86,
+      "bloc": "B1",
+      "basic": 2,
+      "tipus": "tema",
+      "tema_id": 80,
+      "tema": "Quan era petit, jugava al parc",
+      "objectiu": "Quan era petit, imperfet",
+      "minifrase": [
+        "b1_86_01",
+        "b1_86_02",
+        "b1_86_03"
+      ],
+      "categories": [
+        "persona",
+        "numero",
+        "animal",
+        "forma_color"
+      ],
+      "gramatica": "Imperfet: quan era petit, vivia, jugava",
+      "ja_se_dir": "Ya sé: quan era petit, imperfet",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "antes / ahora",
+      "repaso_nivells": [
+        82,
+        83,
+        84,
+        85
+      ],
+      "lectura_relacionada": {
+        "bloc": "A1",
+        "id": 34,
+        "name": "La Meva Mestra",
+        "gramatica": "Quan + present"
+      }
+    },
+    {
+      "nivell": 87,
+      "bloc": "B1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 81,
+      "tema": "Vull seguir aprenent català",
+      "objectiu": "Voler seguir aprenent",
+      "minifrase": [
+        "m42",
+        "m44",
+        "m31"
+      ],
+      "categories": [
+        "objecte",
+        "accio",
+        "lloc"
+      ],
+      "gramatica": "Voler + infinitivo / aprendre a + infinitivo",
+      "ja_se_dir": "Ya sé: voler seguir aprenent",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        83,
+        84,
+        85,
+        86
+      ],
+      "lectura_relacionada": {
+        "bloc": "A2",
+        "id": 7,
+        "name": "Aprendre Català",
+        "gramatica": "Imperatiu - Escolta, llegeix, diu"
+      }
+    },
+    {
+      "nivell": 88,
+      "bloc": "B1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 82,
+      "tema": "He de preparar l'examen",
+      "objectiu": "Haver de preparar",
+      "minifrase": [
+        "m75",
+        "m97",
+        "m45"
+      ],
+      "categories": [
+        "accio",
+        "lloc",
+        "temps",
+        "animal"
+      ],
+      "gramatica": "Haver de + infinitivo: hem de, he de",
+      "ja_se_dir": "Ya sé: haver de preparar",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        84,
+        85,
+        86,
+        87
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 89,
+      "bloc": "B1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 83,
+      "tema": "El meu somni",
+      "objectiu": "Explicar somni",
+      "minifrase": [
+        "b1_89_01",
+        "b1_89_02",
+        "b1_89_03"
+      ],
+      "categories": [
+        "emocio",
+        "objecte",
+        "opinio",
+        "menjar"
+      ],
+      "gramatica": "Opinión, explicación y conectores: Explicar somni",
+      "ja_se_dir": "Ya sé: explicar somni",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        85,
+        86,
+        87,
+        88
+      ],
+      "lectura_relacionada": {
+        "bloc": "B1",
+        "id": 50,
+        "name": "El Somni",
+        "gramatica": "Imperatiu - Escriu, fes, comença"
+      }
+    },
+    {
+      "nivell": 90,
+      "bloc": "B1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 84,
+      "tema": "Si plou, ens quedem a casa",
+      "objectiu": "Si plou, condicional real",
+      "minifrase": [
+        "m86",
+        "m82",
+        "v40_20"
+      ],
+      "categories": [
+        "clima",
+        "persona",
+        "lloc",
+        "rutina"
+      ],
+      "gramatica": "Describir lugares: és, té, hi ha + adjetivos",
+      "ja_se_dir": "Ya sé: si plou, condicional real",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "hi ha / no hi ha",
+      "repaso_nivells": [
+        86,
+        87,
+        88,
+        89
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 91,
+      "bloc": "B1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 85,
+      "tema": "Hem quedat demà al matí",
+      "objectiu": "Quedar demà",
+      "minifrase": [
+        "b1_91_01",
+        "b1_91_02",
+        "b1_91_03"
+      ],
+      "categories": [
+        "objecte",
+        "numero",
+        "lloc",
+        "direccio"
+      ],
+      "gramatica": "Futuro: demà + futur (aniré, compraré, jugaré)",
+      "ja_se_dir": "Ya sé: quedar demà",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "hoy en presente / mañana en futuro",
+      "repaso_nivells": [
+        87,
+        88,
+        89,
+        90
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 92,
+      "bloc": "B1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 86,
+      "tema": "M'agrada la música en català",
+      "objectiu": "Agradar música",
+      "minifrase": [
+        "v40_14",
+        "m93",
+        "m77"
+      ],
+      "categories": [
+        "opinio",
+        "roba",
+        "forma_color",
+        "musica"
+      ],
+      "gramatica": "M'agrada / m'agraden + nombre",
+      "ja_se_dir": "Ya sé: agradar música",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "m'agrada + singular / m'agraden + plural",
+      "repaso_nivells": [
+        88,
+        89,
+        90,
+        91
+      ],
+      "lectura_relacionada": {
+        "bloc": "A1",
+        "id": 27,
+        "name": "El Meu Menjar",
+        "gramatica": "M'agrada / No m'agrada"
+      }
+    },
+    {
+      "nivell": 93,
+      "bloc": "B1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 87,
+      "tema": "Expliquem un conte",
+      "objectiu": "Explicar conte, cultura",
+      "minifrase": [
+        "v40_21",
+        "m98",
+        "m93"
+      ],
+      "categories": [
+        "persona",
+        "cultura",
+        "lloc",
+        "musica"
+      ],
+      "gramatica": "Comunicar: escriure, llegir, respondre, trucar",
+      "ja_se_dir": "Ya sé: explicar conte, cultura",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        89,
+        90,
+        91,
+        92
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 94,
+      "bloc": "B1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 88,
+      "tema": "La meva rutina del finde",
+      "objectiu": "Rutina finde",
+      "minifrase": [
+        "v40_13",
+        "m99",
+        "m94"
+      ],
+      "categories": [
+        "rutina",
+        "lloc",
+        "transport",
+        "temps"
+      ],
+      "gramatica": "Horas, días y rutina: a les tres, el dilluns, sempre/mai",
+      "ja_se_dir": "Ya sé: rutina finde",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        90,
+        91,
+        92,
+        93
+      ],
+      "lectura_relacionada": {
+        "bloc": "A1",
+        "id": 1,
+        "name": "La Meva Rutina del Matí",
+        "gramatica": "Present - Verbs reflexius: em llevo, em rento"
+      }
+    },
+    {
+      "nivell": 95,
+      "bloc": "B1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 89,
+      "tema": "Viatgem per Catalunya",
+      "objectiu": "Viatjar per Catalunya, cultura",
+      "minifrase": [
+        "v40_21",
+        "m88",
+        "m99"
+      ],
+      "categories": [
+        "cultura",
+        "persona",
+        "transport",
+        "lloc"
+      ],
+      "gramatica": "Comprar y moverse: comprar + comida/objeto, anar amb + transporte",
+      "ja_se_dir": "Ya sé: viatjar per Catalunya, cultura",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        91,
+        92,
+        93,
+        94
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 96,
+      "bloc": "B1",
+      "basic": 3,
+      "tipus": "tema",
+      "tema_id": 90,
+      "tema": "Ja sé parlar català!",
+      "objectiu": "Ja sé parlar, tancament",
+      "minifrase": [
+        "b1_96_01",
+        "b1_96_02",
+        "b1_96_03"
+      ],
+      "categories": [
+        "persona",
+        "esport",
+        "emocio",
+        "lloc"
+      ],
+      "gramatica": "Opinión, explicación y conectores: Ja sé parlar, tancament",
+      "ja_se_dir": "Ya sé: ja sé parlar, tancament",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        92,
+        93,
+        94,
+        95
+      ],
+      "lectura_relacionada": {
+        "bloc": "B1",
+        "id": 44,
+        "name": "La Saviesa",
+        "gramatica": "Saber + infinitiu - Saber parlar, saber callar"
+      }
+    },
+    {
+      "nivell": 97,
+      "bloc": "B1",
+      "basic": 1,
+      "tipus": "repas",
+      "tema_id": null,
+      "tema": "Repàs B1 - Bàsic 1",
+      "objectiu": "Repàs nivells 67-76",
+      "minifrase": [
+        "m67",
+        "m68",
+        "m71",
+        "m74",
+        "v40_16"
+      ],
+      "categories": [
+        "persona",
+        "emocio",
+        "so",
+        "cortesia"
+      ],
+      "gramatica": "Repaso mezclado del bloque",
+      "ja_se_dir": "Ya sé: repàs nivells 67-76",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 98,
+      "bloc": "B1",
+      "basic": 2,
+      "tipus": "repas",
+      "tema_id": null,
+      "tema": "Repàs B1 - Bàsic 2",
+      "objectiu": "Repàs nivells 77-86",
+      "minifrase": [
+        "m78",
+        "m79",
+        "m80",
+        "m82",
+        "v40_18"
+      ],
+      "categories": [
+        "so",
+        "simbol",
+        "direccio",
+        "lloc",
+        "objecte"
+      ],
+      "gramatica": "Repaso mezclado del bloque",
+      "ja_se_dir": "Ya sé: repàs nivells 77-86",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 99,
+      "bloc": "B1",
+      "basic": 3,
+      "tipus": "repas",
+      "tema_id": null,
+      "tema": "Repàs B1 - Bàsic 3",
+      "objectiu": "Repàs nivells 87-96",
+      "minifrase": [
+        "m90",
+        "m92",
+        "m94",
+        "m96",
+        "v40_20"
+      ],
+      "categories": [
+        "so",
+        "simbol",
+        "lloc",
+        "rutina",
+        "clima"
+      ],
+      "gramatica": "Repaso mezclado del bloque",
+      "ja_se_dir": "Ya sé: repàs nivells 87-96",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98
+      ],
+      "lectura_relacionada": null
+    },
+    {
+      "nivell": 100,
+      "bloc": "B1",
+      "basic": 3,
+      "tipus": "repas",
+      "tema_id": null,
+      "tema": "Examen Final B1",
+      "objectiu": "Examen Final B1",
+      "minifrase": [
+        "m100",
+        "m99",
+        "m98",
+        "m97",
+        "v40_21"
+      ],
+      "categories": [
+        "persona",
+        "esport",
+        "emocio",
+        "lloc",
+        "cultura"
+      ],
+      "gramatica": "Repaso mezclado del bloque",
+      "ja_se_dir": "Ya sé: examen Final B1",
+      "distribucio_25": {
+        "marco_principal_personas": 8,
+        "huecos_controlados": 8,
+        "contraste": 5,
+        "repaso": 4
+      },
+      "contraste": "afirmativo / negativo, singular / plural",
+      "repaso_nivells": [
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "lectura_relacionada": null
+    }
+  ],
+  "formula": "objetivo + semillas correctas + huecos controlados + contraste gramatical + repaso mezclado"
 }
