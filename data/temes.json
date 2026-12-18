@@ -16,7 +16,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 1,
-      "tema": "Hola, em dic l'Ona",
+      "tema": "Hola, sóc nou a la ciutat",
       "objectiu": "Presentar-se i saludar",
       "minifrase": [
         "v42_01",
@@ -37,7 +37,18 @@
       },
       "contraste": "afirmativo / negativo, singular / plural",
       "repaso_nivells": [],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 2,
@@ -45,7 +56,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 2,
-      "tema": "Aquesta és la meva gent",
+      "tema": "La meva gent i la meva casa",
       "objectiu": "Dir qui és la família",
       "minifrase": [
         "v42_03",
@@ -73,7 +84,18 @@
         "id": 1,
         "name": "La Meva Rutina del Matí",
         "gramatica": "Present - Verbs reflexius: em llevo, em rento"
-      }
+      },
+      "mons": [
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 3,
@@ -81,7 +103,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 3,
-      "tema": "Visc a Vilalba",
+      "tema": "On visc i com és el barri",
       "objectiu": "Dir on visc",
       "minifrase": [
         "v42_02",
@@ -105,7 +127,18 @@
         1,
         2
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 4,
@@ -113,7 +146,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 4,
-      "tema": "A l'hivern sopo d'hora",
+      "tema": "El meu dia amb el mòbil",
       "objectiu": "Hora i rutina",
       "minifrase": [
         "m29",
@@ -139,7 +172,18 @@
         2,
         3
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 5,
@@ -147,7 +191,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 5,
-      "tema": "Aprenc català dos dies a la setmana",
+      "tema": "Aprenc català cada setmana",
       "objectiu": "Dir què aprenc",
       "minifrase": [
         "m31",
@@ -180,7 +224,18 @@
         "id": 47,
         "name": "La Meva Setmana",
         "gramatica": "Els dies de la setmana"
-      }
+      },
+      "mons": [
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 6,
@@ -188,7 +243,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 6,
-      "tema": "Treballo a una cuina",
+      "tema": "La meva feina i els meus horaris",
       "objectiu": "Feines i lloc de feina",
       "minifrase": [
         "m23",
@@ -215,7 +270,18 @@
         4,
         5
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 7,
@@ -223,7 +289,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 7,
-      "tema": "Compro al mercat del barri",
+      "tema": "Compro menjar sense gastar molt",
       "objectiu": "Comprar menjar i objectes",
       "minifrase": [
         "m18",
@@ -252,7 +318,18 @@
         5,
         6
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 8,
@@ -260,7 +337,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 8,
-      "tema": "Sóc alegre i positiu",
+      "tema": "Com sóc i com em sento",
       "objectiu": "Dir com estic",
       "minifrase": [
         "m07",
@@ -288,7 +365,18 @@
         6,
         7
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 9,
@@ -296,7 +384,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 9,
-      "tema": "Porto les claus a la motxilla",
+      "tema": "Què porto a la motxilla",
       "objectiu": "Portar roba i objectes",
       "minifrase": [
         "m03",
@@ -329,7 +417,18 @@
         "id": 40,
         "name": "La Meva Roba",
         "gramatica": "Portar vs Posar-se"
-      }
+      },
+      "mons": [
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 10,
@@ -337,7 +436,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 10,
-      "tema": "Vaig a la festa del poble",
+      "tema": "Una festa al barri",
       "objectiu": "Anar a la festa i preguntar",
       "minifrase": [
         "a1_10_01",
@@ -363,7 +462,18 @@
         8,
         9
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 11,
@@ -371,7 +481,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 11,
-      "tema": "Amb qui vivies quan eres petit?",
+      "tema": "Quan era petit",
       "objectiu": "Preguntar amb qui",
       "minifrase": [
         "a1_11_01",
@@ -403,7 +513,18 @@
         "id": 34,
         "name": "La Meva Mestra",
         "gramatica": "Quan + present"
-      }
+      },
+      "mons": [
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 12,
@@ -411,7 +532,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 12,
-      "tema": "Tens feina nova?",
+      "tema": "Feina nova, reptes nous",
       "objectiu": "Preguntar per la feina",
       "minifrase": [
         "v40_11",
@@ -443,7 +564,18 @@
         "id": 25,
         "name": "La Gratitud",
         "gramatica": "Tenir + nom - Tens menjar, tens una casa"
-      }
+      },
+      "mons": [
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 13,
@@ -451,7 +583,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 13,
-      "tema": "Què fas cada dia?",
+      "tema": "El temps avui: sol, pluja i vent",
       "objectiu": "Rutina diària",
       "minifrase": [
         "v40_04",
@@ -484,7 +616,18 @@
         "id": 1,
         "name": "La Meva Rutina del Matí",
         "gramatica": "Present - Verbs reflexius: em llevo, em rento"
-      }
+      },
+      "mons": [
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 14,
@@ -492,7 +635,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 14,
-      "tema": "Tens el carnet de la biblio?",
+      "tema": "Anar a peu, en bici o en bus",
       "objectiu": "Tenir / no tenir",
       "minifrase": [
         "v40_06",
@@ -524,7 +667,18 @@
         "id": 25,
         "name": "La Gratitud",
         "gramatica": "Tenir + nom - Tens menjar, tens una casa"
-      }
+      },
+      "mons": [
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 15,
@@ -532,7 +686,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 15,
-      "tema": "Què li regalaràs a en Biel?",
+      "tema": "Quina hora és?",
       "objectiu": "Regalar i futur proper",
       "minifrase": [
         "m56",
@@ -560,7 +714,18 @@
         13,
         14
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 16,
@@ -568,7 +733,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 16,
-      "tema": "Com és la teva casa?",
+      "tema": "Números, preus i descomptes",
       "objectiu": "Descriure casa",
       "minifrase": [
         "m12",
@@ -596,7 +761,18 @@
         14,
         15
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 17,
@@ -604,7 +780,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 17,
-      "tema": "Recordes quan vas arribar aquí?",
+      "tema": "A la dreta, a l'esquerra",
       "objectiu": "Recordar i temps",
       "minifrase": [
         "m29",
@@ -631,7 +807,18 @@
         15,
         16
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 18,
@@ -639,7 +826,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 18,
-      "tema": "La Marta ha tingut un dia difícil",
+      "tema": "Hi ha una farmàcia a prop?",
       "objectiu": "Dir com ha anat el dia",
       "minifrase": [
         "m07",
@@ -666,7 +853,18 @@
         16,
         17
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 19,
@@ -674,7 +872,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 19,
-      "tema": "Has canviat molt aquests anys?",
+      "tema": "Em fa mal el cap",
       "objectiu": "Canvis i comparació simple",
       "minifrase": [
         "a1_19_01",
@@ -701,7 +899,18 @@
         17,
         18
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 20,
@@ -709,7 +918,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 20,
-      "tema": "Anem a veure la profe",
+      "tema": "M'agrada la música i el cinema",
       "objectiu": "Anar amb algú a un lloc",
       "minifrase": [
         "m34",
@@ -737,7 +946,18 @@
         18,
         19
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 21,
@@ -745,7 +965,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 21,
-      "tema": "La Júlia parla català amb la veïna",
+      "tema": "Vull aprendre una cosa nova",
       "objectiu": "Parlar amb algú",
       "minifrase": [
         "m37",
@@ -778,7 +998,18 @@
         "id": 44,
         "name": "La Saviesa",
         "gramatica": "Saber + infinitiu - Saber parlar, saber callar"
-      }
+      },
+      "mons": [
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 22,
@@ -786,7 +1017,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 22,
-      "tema": "En Pol li agrada cuinar bé",
+      "tema": "No ho sé, m'ho pots repetir?",
       "objectiu": "Agradar i cuinar",
       "minifrase": [
         "v40_14",
@@ -818,7 +1049,18 @@
         "id": 27,
         "name": "El Meu Menjar",
         "gramatica": "M'agrada / No m'agrada"
-      }
+      },
+      "mons": [
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 23,
@@ -826,7 +1068,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 23,
-      "tema": "Sortim a descobrir Catalunya",
+      "tema": "Què fas aquest cap de setmana?",
       "objectiu": "Sortir i descobrir llocs",
       "minifrase": [
         "m88",
@@ -854,7 +1096,18 @@
         21,
         22
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 24,
@@ -862,7 +1115,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 24,
-      "tema": "En Youssef vol anar un dia al Camp Nou",
+      "tema": "Ahir vaig anar al mercat",
       "objectiu": "Voler anar a un lloc",
       "minifrase": [
         "m42",
@@ -890,7 +1143,18 @@
         22,
         23
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 25,
@@ -898,7 +1162,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 25,
-      "tema": "Demà farà sol",
+      "tema": "La família a taula",
       "objectiu": "Temps demà i clima",
       "minifrase": [
         "m65",
@@ -926,7 +1190,18 @@
         23,
         24
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 26,
@@ -934,7 +1209,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 26,
-      "tema": "Ens comprem una bici",
+      "tema": "Roba per a cada estació",
       "objectiu": "Comprar transport",
       "minifrase": [
         "m17",
@@ -962,7 +1237,18 @@
         24,
         25
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 27,
@@ -970,7 +1256,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 27,
-      "tema": "La Nora vol seguir estudiant",
+      "tema": "Animals i natura a la ciutat",
       "objectiu": "Voler continuar",
       "minifrase": [
         "m42",
@@ -997,7 +1283,18 @@
         25,
         26
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 28,
@@ -1005,7 +1302,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 28,
-      "tema": "La Carme té mal de cap",
+      "tema": "Escriure un missatge curt",
       "objectiu": "Dir que em fa mal / no estic bé",
       "minifrase": [
         "a1_28_01",
@@ -1033,7 +1330,18 @@
         26,
         27
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 29,
@@ -1041,7 +1349,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 29,
-      "tema": "En Jan escriu correus",
+      "tema": "Llegir notícies fàcils",
       "objectiu": "Escriure i comunicar",
       "minifrase": [
         "a1_29_01",
@@ -1073,7 +1381,18 @@
         "id": 9,
         "name": "La Meva Casa",
         "gramatica": "Hi ha / Té - Descriure una casa"
-      }
+      },
+      "mons": [
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 30,
@@ -1081,7 +1400,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 30,
-      "tema": "S'acaba el curs, fem festa!",
+      "tema": "El meu poble o la meva ciutat",
       "objectiu": "Celebrar i tancar A1",
       "minifrase": [
         "m55",
@@ -1109,7 +1428,18 @@
         28,
         29
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa",
+        "ciencia"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 31,
@@ -1117,7 +1447,7 @@
       "basic": 1,
       "tipus": "repas",
       "tema_id": null,
-      "tema": "Repàs A1 - Bàsic 1",
+      "tema": "Esport i salut cada dia",
       "objectiu": "Repàs nivells 1-10",
       "minifrase": [
         "m01",
@@ -1154,7 +1484,18 @@
         29,
         30
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners",
+        "empresa"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 32,
@@ -1162,7 +1503,7 @@
       "basic": 2,
       "tipus": "repas",
       "tema_id": null,
-      "tema": "Repàs A1 - Bàsic 2",
+      "tema": "Plans per demà",
       "objectiu": "Repàs nivells 11-20",
       "minifrase": [
         "v40_03",
@@ -1199,7 +1540,18 @@
         30,
         31
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura",
+        "diners"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 33,
@@ -1207,7 +1559,7 @@
       "basic": 3,
       "tipus": "repas",
       "tema_id": null,
-      "tema": "Repàs A1 - Examen A1",
+      "tema": "Repaso A1: el meu món",
       "objectiu": "Examen A1",
       "minifrase": [
         "m33",
@@ -1244,7 +1596,18 @@
         31,
         32
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "diners",
+        "empresa",
+        "ciencia",
+        "esport",
+        "societat",
+        "tecnologia_ia",
+        "viatge",
+        "cultura"
+      ],
+      "evolucio": "present simple + perquè"
     },
     {
       "nivell": 34,
@@ -1252,7 +1615,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 31,
-      "tema": "Com és casa meva?",
+      "tema": "Com és casa meva ara",
       "objectiu": "Descriure casa meva",
       "minifrase": [
         "m50",
@@ -1285,7 +1648,18 @@
         "id": 9,
         "name": "La Meva Casa",
         "gramatica": "Hi ha / Té - Descriure una casa"
-      }
+      },
+      "mons": [
+        "cultura",
+        "planeta",
+        "tecnologia_ia",
+        "ciutat",
+        "esport",
+        "societat",
+        "empresa",
+        "ciencia"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 35,
@@ -1293,7 +1667,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 32,
-      "tema": "On és la botiga?",
+      "tema": "On és tot al barri",
       "objectiu": "Preguntar on és i demanar amb cortesia",
       "minifrase": [
         "v40_09",
@@ -1321,7 +1695,18 @@
         33,
         34
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "ciutat",
+        "esport",
+        "societat",
+        "empresa",
+        "ciencia",
+        "educacio",
+        "diners",
+        "salut"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 36,
@@ -1329,7 +1714,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 33,
-      "tema": "Què vas fer ahir?",
+      "tema": "Què vas fer ahir de veritat",
       "objectiu": "Passat ahir",
       "minifrase": [
         "m41",
@@ -1357,7 +1742,18 @@
         34,
         35
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "empresa",
+        "ciencia",
+        "educacio",
+        "diners",
+        "salut",
+        "viatge",
+        "cultura",
+        "planeta"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 37,
@@ -1365,7 +1761,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 34,
-      "tema": "Compro al súper",
+      "tema": "El súper i els preus que pugen",
       "objectiu": "Comprar al súper",
       "minifrase": [
         "m39",
@@ -1393,7 +1789,18 @@
         35,
         36
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "diners",
+        "salut",
+        "viatge",
+        "cultura",
+        "planeta",
+        "tecnologia_ia",
+        "ciutat",
+        "esport"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 38,
@@ -1401,7 +1808,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 35,
-      "tema": "Demano al bar",
+      "tema": "Demanar, pagar i reclamar",
       "objectiu": "Demanar amb cortesia",
       "minifrase": [
         "v40_10",
@@ -1429,7 +1836,18 @@
         36,
         37
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "cultura",
+        "planeta",
+        "tecnologia_ia",
+        "ciutat",
+        "esport",
+        "societat",
+        "empresa",
+        "ciencia"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 39,
@@ -1437,7 +1855,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 36,
-      "tema": "Com va la feina?",
+      "tema": "La feina: equip i reunions",
       "objectiu": "Parlar de la feina",
       "minifrase": [
         "m50",
@@ -1465,7 +1883,18 @@
         37,
         38
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "ciutat",
+        "esport",
+        "societat",
+        "empresa",
+        "ciencia",
+        "educacio",
+        "diners",
+        "salut"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 40,
@@ -1473,7 +1902,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 37,
-      "tema": "Els meus veïns són simpàtics",
+      "tema": "Els veïns i la convivència",
       "objectiu": "Descriure veïns",
       "minifrase": [
         "a2_40_01",
@@ -1501,7 +1930,18 @@
         38,
         39
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "empresa",
+        "ciencia",
+        "educacio",
+        "diners",
+        "salut",
+        "viatge",
+        "cultura",
+        "planeta"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 41,
@@ -1509,7 +1949,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 38,
-      "tema": "El meu barri és tranquil",
+      "tema": "Un barri tranquil o sorollós?",
       "objectiu": "Descriure el barri",
       "minifrase": [
         "m17",
@@ -1536,7 +1976,18 @@
         39,
         40
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "diners",
+        "salut",
+        "viatge",
+        "cultura",
+        "planeta",
+        "tecnologia_ia",
+        "ciutat",
+        "esport"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 42,
@@ -1544,7 +1995,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 39,
-      "tema": "Què t'agrada fer?",
+      "tema": "Què t'agrada i què no",
       "objectiu": "Agradar i aficions",
       "minifrase": [
         "v40_14",
@@ -1577,7 +2028,18 @@
         "id": 27,
         "name": "El Meu Menjar",
         "gramatica": "M'agrada / No m'agrada"
-      }
+      },
+      "mons": [
+        "cultura",
+        "planeta",
+        "tecnologia_ia",
+        "ciutat",
+        "esport",
+        "societat",
+        "empresa",
+        "ciencia"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 43,
@@ -1585,7 +2047,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 40,
-      "tema": "Avui tinc un bon dia",
+      "tema": "Un bon dia i un mal dia",
       "objectiu": "Dir com va avui",
       "minifrase": [
         "m07",
@@ -1612,7 +2074,18 @@
         41,
         42
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "ciutat",
+        "esport",
+        "societat",
+        "empresa",
+        "ciencia",
+        "educacio",
+        "diners",
+        "salut"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 44,
@@ -1620,7 +2093,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 41,
-      "tema": "He anat al metge",
+      "tema": "Al metge: símptomes i consells",
       "objectiu": "Anar al metge i passat",
       "minifrase": [
         "a2_44_01",
@@ -1648,7 +2121,18 @@
         42,
         43
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "empresa",
+        "ciencia",
+        "educacio",
+        "diners",
+        "salut",
+        "viatge",
+        "cultura",
+        "planeta"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 45,
@@ -1656,7 +2140,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 42,
-      "tema": "Em pots ajudar?",
+      "tema": "Em pots ajudar amb això?",
       "objectiu": "Demanar ajuda i mediació",
       "minifrase": [
         "v40_10",
@@ -1689,7 +2173,18 @@
         "id": 29,
         "name": "La Creativitat",
         "gramatica": "Pots ser creatiu + gerundi"
-      }
+      },
+      "mons": [
+        "diners",
+        "salut",
+        "viatge",
+        "cultura",
+        "planeta",
+        "tecnologia_ia",
+        "ciutat",
+        "esport"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 46,
@@ -1697,7 +2192,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 43,
-      "tema": "Quin temps fa?",
+      "tema": "Quan era petit a l'escola",
       "objectiu": "Temps i clima",
       "minifrase": [
         "m65",
@@ -1725,7 +2220,18 @@
         44,
         45
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "cultura",
+        "planeta",
+        "tecnologia_ia",
+        "ciutat",
+        "esport",
+        "societat",
+        "empresa",
+        "ciencia"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 47,
@@ -1733,7 +2239,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 44,
-      "tema": "Viatjo en bus",
+      "tema": "Comparar ciutats i pobles",
       "objectiu": "Viatjar en transport",
       "minifrase": [
         "m17",
@@ -1761,7 +2267,18 @@
         45,
         46
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "ciutat",
+        "esport",
+        "societat",
+        "empresa",
+        "ciencia",
+        "educacio",
+        "diners",
+        "salut"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 48,
@@ -1769,7 +2286,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 45,
-      "tema": "La meva rutina d'ahir",
+      "tema": "Si fa sol, sortim",
       "objectiu": "Rutina ahir, primer / després",
       "minifrase": [
         "v40_13",
@@ -1802,7 +2319,18 @@
         "id": 1,
         "name": "La Meva Rutina del Matí",
         "gramatica": "Present - Verbs reflexius: em llevo, em rento"
-      }
+      },
+      "mons": [
+        "empresa",
+        "ciencia",
+        "educacio",
+        "diners",
+        "salut",
+        "viatge",
+        "cultura",
+        "planeta"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 49,
@@ -1810,7 +2338,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 46,
-      "tema": "Recomano aquest conte",
+      "tema": "Per què aprens català?",
       "objectiu": "Recomanar amb demostratiu",
       "minifrase": [
         "v40_07",
@@ -1838,7 +2366,18 @@
         47,
         48
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "diners",
+        "salut",
+        "viatge",
+        "cultura",
+        "planeta",
+        "tecnologia_ia",
+        "ciutat",
+        "esport"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 50,
@@ -1846,7 +2385,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 47,
-      "tema": "Fem un pastís junts",
+      "tema": "Estic treballant des de casa",
       "objectiu": "Fer junts, plural",
       "minifrase": [
         "m38",
@@ -1874,7 +2413,18 @@
         48,
         49
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "cultura",
+        "planeta",
+        "tecnologia_ia",
+        "ciutat",
+        "esport",
+        "societat",
+        "empresa",
+        "ciencia"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 51,
@@ -1882,7 +2432,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 48,
-      "tema": "La meva escola de petit",
+      "tema": "Primer això, després allò",
       "objectiu": "Parlar de quan era petit",
       "minifrase": [
         "a2_51_01",
@@ -1915,7 +2465,18 @@
         "id": 3,
         "name": "La Meva Escola",
         "gramatica": "Present - Ser i tenir"
-      }
+      },
+      "mons": [
+        "ciutat",
+        "esport",
+        "societat",
+        "empresa",
+        "ciencia",
+        "educacio",
+        "diners",
+        "salut"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 52,
@@ -1923,7 +2484,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 49,
-      "tema": "Els meus amics de sempre",
+      "tema": "Com és el teu poble avui",
       "objectiu": "Amics i sempre",
       "minifrase": [
         "m34",
@@ -1956,7 +2517,18 @@
         "id": 26,
         "name": "Els Meus Amics",
         "gramatica": "Present - Verbs regulars -ar, -er, -ir"
-      }
+      },
+      "mons": [
+        "empresa",
+        "ciencia",
+        "educacio",
+        "diners",
+        "salut",
+        "viatge",
+        "cultura",
+        "planeta"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 53,
@@ -1964,7 +2536,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 50,
-      "tema": "Què faràs demà?",
+      "tema": "Trucar, escriure i respondre",
       "objectiu": "Futur demà",
       "minifrase": [
         "m46",
@@ -1992,7 +2564,18 @@
         51,
         52
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "diners",
+        "salut",
+        "viatge",
+        "cultura",
+        "planeta",
+        "tecnologia_ia",
+        "ciutat",
+        "esport"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 54,
@@ -2000,7 +2583,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 51,
-      "tema": "He perdut el mòbil",
+      "tema": "Un missatge clar i amable",
       "objectiu": "Perdre i trobar",
       "minifrase": [
         "m41",
@@ -2028,7 +2611,18 @@
         52,
         53
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "cultura",
+        "planeta",
+        "tecnologia_ia",
+        "ciutat",
+        "esport",
+        "societat",
+        "empresa",
+        "ciencia"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 55,
@@ -2036,7 +2630,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 52,
-      "tema": "Em sento cansat",
+      "tema": "La família gran i les cures",
       "objectiu": "Dir com em sento",
       "minifrase": [
         "m07",
@@ -2064,7 +2658,18 @@
         53,
         54
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "ciutat",
+        "esport",
+        "societat",
+        "empresa",
+        "ciencia",
+        "educacio",
+        "diners",
+        "salut"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 56,
@@ -2072,7 +2677,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 53,
-      "tema": "Anem al cinema?",
+      "tema": "Diners: estalviar una mica",
       "objectiu": "Proposar anar a un lloc",
       "minifrase": [
         "m34",
@@ -2100,7 +2705,18 @@
         54,
         55
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "empresa",
+        "ciencia",
+        "educacio",
+        "diners",
+        "salut",
+        "viatge",
+        "cultura",
+        "planeta"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 57,
@@ -2108,7 +2724,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 54,
-      "tema": "Com és el teu poble?",
+      "tema": "Comprar en línia amb seguretat",
       "objectiu": "Descriure poble",
       "minifrase": [
         "a2_57_01",
@@ -2136,7 +2752,18 @@
         55,
         56
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "diners",
+        "salut",
+        "viatge",
+        "cultura",
+        "planeta",
+        "tecnologia_ia",
+        "ciutat",
+        "esport"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 58,
@@ -2144,7 +2771,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 55,
-      "tema": "Treballo a l'oficina",
+      "tema": "El mòbil: eines i distraccions",
       "objectiu": "Feina a l'oficina",
       "minifrase": [
         "m64",
@@ -2172,7 +2799,18 @@
         56,
         57
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "cultura",
+        "planeta",
+        "tecnologia_ia",
+        "ciutat",
+        "esport",
+        "societat",
+        "empresa",
+        "ciencia"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 59,
@@ -2180,7 +2818,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 56,
-      "tema": "Truco per telèfon",
+      "tema": "La IA m'ajuda a estudiar",
       "objectiu": "Trucar i comunicar",
       "minifrase": [
         "a2_59_01",
@@ -2208,7 +2846,18 @@
         57,
         58
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "ciutat",
+        "esport",
+        "societat",
+        "empresa",
+        "ciencia",
+        "educacio",
+        "diners",
+        "salut"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 60,
@@ -2216,7 +2865,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 57,
-      "tema": "Escric un missatge",
+      "tema": "Notícies: què ha passat?",
       "objectiu": "Escriure missatge",
       "minifrase": [
         "a2_60_01",
@@ -2244,7 +2893,18 @@
         58,
         59
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "empresa",
+        "ciencia",
+        "educacio",
+        "diners",
+        "salut",
+        "viatge",
+        "cultura",
+        "planeta"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 61,
@@ -2252,7 +2912,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 58,
-      "tema": "La meva família és gran",
+      "tema": "Cultura: una cançó, un llibre, una pel·lícula",
       "objectiu": "Família gran i possessiu",
       "minifrase": [
         "a2_61_01",
@@ -2285,7 +2945,18 @@
         "id": 2,
         "name": "La Meva Família",
         "gramatica": "Possessius: la meva, el meu"
-      }
+      },
+      "mons": [
+        "diners",
+        "salut",
+        "viatge",
+        "cultura",
+        "planeta",
+        "tecnologia_ia",
+        "ciutat",
+        "esport"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 62,
@@ -2293,7 +2964,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 59,
-      "tema": "El cap de setmana passat",
+      "tema": "El planeta comença al barri",
       "objectiu": "Cap de setmana passat",
       "minifrase": [
         "m88",
@@ -2321,7 +2992,18 @@
         60,
         61
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "cultura",
+        "planeta",
+        "tecnologia_ia",
+        "ciutat",
+        "esport",
+        "societat",
+        "empresa",
+        "ciencia"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 63,
@@ -2329,7 +3011,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 60,
-      "tema": "Parlo del meu passat",
+      "tema": "Viatjar sense gastar molt",
       "objectiu": "Parlar del passat",
       "minifrase": [
         "m41",
@@ -2356,7 +3038,18 @@
         61,
         62
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "ciutat",
+        "esport",
+        "societat",
+        "empresa",
+        "ciencia",
+        "educacio",
+        "diners",
+        "salut"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 64,
@@ -2364,7 +3057,7 @@
       "basic": 1,
       "tipus": "repas",
       "tema_id": null,
-      "tema": "Repàs A2 - Bàsic 1",
+      "tema": "Què faràs demà i la setmana que ve",
       "objectiu": "Repàs nivells 34-43",
       "minifrase": [
         "m34",
@@ -2400,7 +3093,18 @@
         62,
         63
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "empresa",
+        "ciencia",
+        "educacio",
+        "diners",
+        "salut",
+        "viatge",
+        "cultura",
+        "planeta"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 65,
@@ -2408,7 +3112,7 @@
       "basic": 2,
       "tipus": "repas",
       "tema_id": null,
-      "tema": "Repàs A2 - Bàsic 2",
+      "tema": "Històries de la gent gran",
       "objectiu": "Repàs nivells 44-53",
       "minifrase": [
         "v40_13",
@@ -2444,7 +3148,18 @@
         63,
         64
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "diners",
+        "salut",
+        "viatge",
+        "cultura",
+        "planeta",
+        "tecnologia_ia",
+        "ciutat",
+        "esport"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 66,
@@ -2452,7 +3167,7 @@
       "basic": 3,
       "tipus": "repas",
       "tema_id": null,
-      "tema": "Repàs A2 - Examen A2",
+      "tema": "Repaso A2: viure i decidir",
       "objectiu": "Examen A2",
       "minifrase": [
         "m66",
@@ -2488,7 +3203,18 @@
         64,
         65
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "cultura",
+        "planeta",
+        "tecnologia_ia",
+        "ciutat",
+        "esport",
+        "societat",
+        "empresa",
+        "ciencia"
+      ],
+      "evolucio": "passat/futur + si/però"
     },
     {
       "nivell": 67,
@@ -2496,7 +3222,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 61,
-      "tema": "Hi ha alguna habitació lliure?",
+      "tema": "Hi ha habitació lliure? Lloguer i habitatge",
       "objectiu": "Preguntar si hi ha",
       "minifrase": [
         "b1_67_01",
@@ -2524,7 +3250,18 @@
         65,
         66
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "ciutat",
+        "projecte",
+        "diners",
+        "salut",
+        "esport",
+        "societat",
+        "benestar",
+        "empresa"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 68,
@@ -2532,7 +3269,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 62,
-      "tema": "Busquem un pis",
+      "tema": "Busquem un pis: preus i condicions",
       "objectiu": "Buscar pis junts",
       "minifrase": [
         "b1_68_01",
@@ -2560,7 +3297,18 @@
         66,
         67
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "benestar",
+        "viatge",
+        "cultura",
+        "planeta",
+        "empresa",
+        "ciencia",
+        "educacio",
+        "futur"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 69,
@@ -2568,7 +3316,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 63,
-      "tema": "Jo, de tu, canviaria de vida",
+      "tema": "Jo, de tu, canviaria d'hàbits",
       "objectiu": "Donar consell amb condicional",
       "minifrase": [
         "b1_69_01",
@@ -2601,7 +3349,18 @@
         "id": 4,
         "name": "Hàbits Diaris",
         "gramatica": "Si + present, present - Condicional real"
-      }
+      },
+      "mons": [
+        "futur",
+        "tecnologia_ia",
+        "ciutat",
+        "projecte",
+        "diners",
+        "salut",
+        "esport",
+        "etica_ia"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 70,
@@ -2609,7 +3368,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 64,
-      "tema": "Què faràs aquest estiu?",
+      "tema": "Què faràs aquest estiu amb poc pressupost",
       "objectiu": "Futur estiu",
       "minifrase": [
         "m84",
@@ -2637,7 +3396,18 @@
         68,
         69
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "esport",
+        "societat",
+        "benestar",
+        "viatge",
+        "cultura",
+        "planeta",
+        "debat",
+        "ciencia"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 71,
@@ -2645,7 +3415,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 65,
-      "tema": "Te'n recordes d'això?",
+      "tema": "Te'n recordes? Memòria i canvi",
       "objectiu": "Recordar amb pregunta",
       "minifrase": [
         "v40_17",
@@ -2673,7 +3443,18 @@
         69,
         70
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "ciencia",
+        "educacio",
+        "futur",
+        "tecnologia_ia",
+        "ciutat",
+        "projecte",
+        "diners",
+        "salut"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 72,
@@ -2681,7 +3462,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 66,
-      "tema": "Buscar feina és difícil",
+      "tema": "Buscar feina en temps d'IA",
       "objectiu": "Parlar de feina difícil",
       "minifrase": [
         "m89",
@@ -2709,7 +3490,18 @@
         70,
         71
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "salut",
+        "diners",
+        "esport",
+        "societat",
+        "benestar",
+        "viatge",
+        "cultura",
+        "etica_ia"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 73,
@@ -2750,7 +3542,18 @@
         "id": 20,
         "name": "La Motivació",
         "gramatica": "Per què / Perquè"
-      }
+      },
+      "mons": [
+        "planeta",
+        "empresa",
+        "ciencia",
+        "educacio",
+        "futur",
+        "tecnologia_ia",
+        "ciutat",
+        "projecte"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 74,
@@ -2758,7 +3561,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 68,
-      "tema": "Parlo del meu futur",
+      "tema": "El meu futur professional",
       "objectiu": "Parlar del futur",
       "minifrase": [
         "m84",
@@ -2791,7 +3594,18 @@
         "id": 43,
         "name": "La Lectura",
         "gramatica": "Si + present, futur - Si no t'agrada, prova'n un altre"
-      }
+      },
+      "mons": [
+        "projecte",
+        "diners",
+        "salut",
+        "esport",
+        "societat",
+        "benestar",
+        "viatge",
+        "empresa"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 75,
@@ -2799,7 +3613,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 69,
-      "tema": "Explico una anècdota",
+      "tema": "Explicar una anècdota que ensenya",
       "objectiu": "Explicar anècdota amb mentre",
       "minifrase": [
         "m71",
@@ -2827,7 +3641,18 @@
         73,
         74
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "viatge",
+        "cultura",
+        "planeta",
+        "empresa",
+        "ciencia",
+        "educacio",
+        "debat",
+        "etica_ia"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 76,
@@ -2835,7 +3660,7 @@
       "basic": 1,
       "tipus": "tema",
       "tema_id": 70,
-      "tema": "Dono la meva opinió",
+      "tema": "Donar l'opinió amb arguments",
       "objectiu": "Donar opinió amb perquè",
       "minifrase": [
         "v40_19",
@@ -2868,7 +3693,18 @@
         "id": 20,
         "name": "La Motivació",
         "gramatica": "Per què / Perquè"
-      }
+      },
+      "mons": [
+        "tecnologia_ia",
+        "ciutat",
+        "projecte",
+        "diners",
+        "salut",
+        "esport",
+        "societat",
+        "empresa"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 77,
@@ -2876,7 +3712,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 71,
-      "tema": "Què opines d'aquesta cançó?",
+      "tema": "Què opines d'aquesta cançó i d'aquest món",
       "objectiu": "Opinar d'una cançó",
       "minifrase": [
         "v40_19",
@@ -2909,7 +3745,18 @@
         "id": 20,
         "name": "La Motivació",
         "gramatica": "Per què / Perquè"
-      }
+      },
+      "mons": [
+        "societat",
+        "benestar",
+        "viatge",
+        "cultura",
+        "planeta",
+        "empresa",
+        "ciencia",
+        "educacio"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 78,
@@ -2917,7 +3764,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 72,
-      "tema": "Hem de cuidar el planeta",
+      "tema": "Hem de cuidar el planeta: qui paga?",
       "objectiu": "Obligació cuidar planeta",
       "minifrase": [
         "m75",
@@ -2946,7 +3793,18 @@
         76,
         77
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "educacio",
+        "futur",
+        "tecnologia_ia",
+        "ciutat",
+        "projecte",
+        "diners",
+        "salut",
+        "etica_ia"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 79,
@@ -2954,7 +3812,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 73,
-      "tema": "Vull aprendre a conduir",
+      "tema": "La ciutat ha canviat: gentrificació",
       "objectiu": "Voler aprendre",
       "minifrase": [
         "m42",
@@ -2986,7 +3844,18 @@
         "id": 7,
         "name": "Aprendre Català",
         "gramatica": "Imperatiu - Escolta, llegeix, diu"
-      }
+      },
+      "mons": [
+        "diners",
+        "esport",
+        "societat",
+        "benestar",
+        "viatge",
+        "cultura",
+        "planeta",
+        "empresa"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 80,
@@ -2994,7 +3863,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 74,
-      "tema": "La meva primera feina",
+      "tema": "Quan era petit, el barri era diferent",
       "objectiu": "Parlar de la primera feina",
       "minifrase": [
         "m89",
@@ -3027,7 +3896,18 @@
         "id": 34,
         "name": "La Meva Mestra",
         "gramatica": "Quan + present"
-      }
+      },
+      "mons": [
+        "empresa",
+        "ciencia",
+        "educacio",
+        "futur",
+        "tecnologia_ia",
+        "ciutat",
+        "debat",
+        "diners"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 81,
@@ -3035,7 +3915,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 75,
-      "tema": "Si tingués diners, viatjaria",
+      "tema": "Ciència fàcil: per què passa això",
       "objectiu": "Condicional irreal",
       "minifrase": [
         "b1_81_01",
@@ -3068,7 +3948,18 @@
         "id": 4,
         "name": "Hàbits Diaris",
         "gramatica": "Si + present, present - Condicional real"
-      }
+      },
+      "mons": [
+        "diners",
+        "salut",
+        "esport",
+        "societat",
+        "benestar",
+        "viatge",
+        "cultura",
+        "etica_ia"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 82,
@@ -3076,7 +3967,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 76,
-      "tema": "Explico com arribar-hi",
+      "tema": "Salut mental i pantalles",
       "objectiu": "Explicar com arribar, mediació",
       "minifrase": [
         "v40_15",
@@ -3104,7 +3995,18 @@
         80,
         81
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "cultura",
+        "planeta",
+        "empresa",
+        "ciencia",
+        "educacio",
+        "futur",
+        "tecnologia_ia",
+        "ciutat"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 83,
@@ -3112,7 +4014,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 77,
-      "tema": "La tecnologia m'ajuda molt",
+      "tema": "Economia de cada dia: sou, lloguer, preus",
       "objectiu": "Tecnologia ajuda",
       "minifrase": [
         "b1_83_01",
@@ -3145,7 +4047,18 @@
         "id": 30,
         "name": "La Tecnologia",
         "gramatica": "Imperatiu negatiu - No comparteixis"
-      }
+      },
+      "mons": [
+        "ciutat",
+        "projecte",
+        "diners",
+        "salut",
+        "esport",
+        "societat",
+        "benestar",
+        "empresa"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 84,
@@ -3153,7 +4066,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 78,
-      "tema": "Fem esport junts",
+      "tema": "Agents d'IA: ajuda o dependència",
       "objectiu": "Fer esport junts",
       "minifrase": [
         "m35",
@@ -3186,7 +4099,18 @@
         "id": 38,
         "name": "L'Esport",
         "gramatica": "Aprendre a + infinitiu"
-      }
+      },
+      "mons": [
+        "benestar",
+        "viatge",
+        "cultura",
+        "planeta",
+        "empresa",
+        "ciencia",
+        "educacio",
+        "etica_ia"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 85,
@@ -3194,7 +4118,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 79,
-      "tema": "La meva ciutat ha canviat",
+      "tema": "Privadesa i dades personals",
       "objectiu": "Ciutat ha canviat, passat",
       "minifrase": [
         "b1_85_01",
@@ -3227,7 +4151,18 @@
         "id": 28,
         "name": "La Meva Ciutat",
         "gramatica": "Hi ha / És - Descriure un lloc"
-      }
+      },
+      "mons": [
+        "futur",
+        "tecnologia_ia",
+        "ciutat",
+        "projecte",
+        "diners",
+        "salut",
+        "debat",
+        "empresa"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 86,
@@ -3235,7 +4170,7 @@
       "basic": 2,
       "tipus": "tema",
       "tema_id": 80,
-      "tema": "Quan era petit, jugava al parc",
+      "tema": "Notícies falses i pensament crític",
       "objectiu": "Quan era petit, imperfet",
       "minifrase": [
         "b1_86_01",
@@ -3268,7 +4203,18 @@
         "id": 34,
         "name": "La Meva Mestra",
         "gramatica": "Quan + present"
-      }
+      },
+      "mons": [
+        "esport",
+        "societat",
+        "benestar",
+        "viatge",
+        "cultura",
+        "planeta",
+        "empresa",
+        "ciencia"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 87,
@@ -3276,7 +4222,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 81,
-      "tema": "Vull seguir aprenent català",
+      "tema": "Cultura catalana avui",
       "objectiu": "Voler seguir aprenent",
       "minifrase": [
         "m42",
@@ -3308,7 +4254,18 @@
         "id": 7,
         "name": "Aprendre Català",
         "gramatica": "Imperatiu - Escolta, llegeix, diu"
-      }
+      },
+      "mons": [
+        "ciencia",
+        "educacio",
+        "futur",
+        "tecnologia_ia",
+        "ciutat",
+        "projecte",
+        "diners",
+        "etica_ia"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 88,
@@ -3316,7 +4273,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 82,
-      "tema": "He de preparar l'examen",
+      "tema": "Llengües que conviuen",
       "objectiu": "Haver de preparar",
       "minifrase": [
         "m75",
@@ -3344,7 +4301,18 @@
         86,
         87
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "salut",
+        "diners",
+        "esport",
+        "societat",
+        "benestar",
+        "viatge",
+        "cultura",
+        "planeta"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 89,
@@ -3352,7 +4320,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 83,
-      "tema": "El meu somni",
+      "tema": "Migracions i noves veïnes",
       "objectiu": "Explicar somni",
       "minifrase": [
         "b1_89_01",
@@ -3385,7 +4353,18 @@
         "id": 50,
         "name": "El Somni",
         "gramatica": "Imperatiu - Escriu, fes, comença"
-      }
+      },
+      "mons": [
+        "planeta",
+        "empresa",
+        "ciencia",
+        "educacio",
+        "futur",
+        "tecnologia_ia",
+        "ciutat",
+        "projecte"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 90,
@@ -3393,7 +4372,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 84,
-      "tema": "Si plou, ens quedem a casa",
+      "tema": "Treball remot i equips globals",
       "objectiu": "Si plou, condicional real",
       "minifrase": [
         "m86",
@@ -3421,7 +4400,18 @@
         88,
         89
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "projecte",
+        "diners",
+        "salut",
+        "esport",
+        "societat",
+        "benestar",
+        "debat",
+        "etica_ia"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 91,
@@ -3429,7 +4419,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 85,
-      "tema": "Hem quedat demà al matí",
+      "tema": "Emprendre una idea petita",
       "objectiu": "Quedar demà",
       "minifrase": [
         "b1_91_01",
@@ -3457,7 +4447,18 @@
         89,
         90
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "viatge",
+        "cultura",
+        "planeta",
+        "empresa",
+        "ciencia",
+        "educacio",
+        "futur",
+        "tecnologia_ia"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 92,
@@ -3465,7 +4466,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 86,
-      "tema": "M'agrada la música en català",
+      "tema": "El clima: calor, aigua i ciutats",
       "objectiu": "Agradar música",
       "minifrase": [
         "v40_14",
@@ -3498,7 +4499,18 @@
         "id": 27,
         "name": "El Meu Menjar",
         "gramatica": "M'agrada / No m'agrada"
-      }
+      },
+      "mons": [
+        "tecnologia_ia",
+        "ciutat",
+        "projecte",
+        "diners",
+        "salut",
+        "esport",
+        "societat",
+        "empresa"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 93,
@@ -3506,7 +4518,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 87,
-      "tema": "Expliquem un conte",
+      "tema": "Energia neta i decisions difícils",
       "objectiu": "Explicar conte, cultura",
       "minifrase": [
         "v40_21",
@@ -3534,7 +4546,18 @@
         91,
         92
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "societat",
+        "benestar",
+        "viatge",
+        "cultura",
+        "planeta",
+        "empresa",
+        "ciencia",
+        "etica_ia"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 94,
@@ -3542,7 +4565,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 88,
-      "tema": "La meva rutina del finde",
+      "tema": "Educació per a tota la vida",
       "objectiu": "Rutina finde",
       "minifrase": [
         "v40_13",
@@ -3575,7 +4598,18 @@
         "id": 1,
         "name": "La Meva Rutina del Matí",
         "gramatica": "Present - Verbs reflexius: em llevo, em rento"
-      }
+      },
+      "mons": [
+        "educacio",
+        "futur",
+        "tecnologia_ia",
+        "ciutat",
+        "projecte",
+        "diners",
+        "salut",
+        "empresa"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 95,
@@ -3583,7 +4617,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 89,
-      "tema": "Viatgem per Catalunya",
+      "tema": "El meu somni amb un pla",
       "objectiu": "Viatjar per Catalunya, cultura",
       "minifrase": [
         "v40_21",
@@ -3611,7 +4645,18 @@
         93,
         94
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "diners",
+        "esport",
+        "societat",
+        "benestar",
+        "viatge",
+        "cultura",
+        "debat",
+        "empresa"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 96,
@@ -3619,7 +4664,7 @@
       "basic": 3,
       "tipus": "tema",
       "tema_id": 90,
-      "tema": "Ja sé parlar català!",
+      "tema": "Hem quedat demà: organitzar-nos",
       "objectiu": "Ja sé parlar, tancament",
       "minifrase": [
         "b1_96_01",
@@ -3652,7 +4697,18 @@
         "id": 44,
         "name": "La Saviesa",
         "gramatica": "Saber + infinitiu - Saber parlar, saber callar"
-      }
+      },
+      "mons": [
+        "empresa",
+        "ciencia",
+        "educacio",
+        "futur",
+        "tecnologia_ia",
+        "ciutat",
+        "projecte",
+        "etica_ia"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 97,
@@ -3660,7 +4716,7 @@
       "basic": 1,
       "tipus": "repas",
       "tema_id": null,
-      "tema": "Repàs B1 - Bàsic 1",
+      "tema": "Debat: tecnologia sí, però com?",
       "objectiu": "Repàs nivells 67-76",
       "minifrase": [
         "m67",
@@ -3696,7 +4752,18 @@
         95,
         96
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "diners",
+        "salut",
+        "esport",
+        "societat",
+        "benestar",
+        "viatge",
+        "cultura",
+        "empresa"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 98,
@@ -3704,7 +4771,7 @@
       "basic": 2,
       "tipus": "repas",
       "tema_id": null,
-      "tema": "Repàs B1 - Bàsic 2",
+      "tema": "Projecte final: la meva proposta per al barri",
       "objectiu": "Repàs nivells 77-86",
       "minifrase": [
         "m78",
@@ -3741,7 +4808,18 @@
         96,
         97
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "cultura",
+        "planeta",
+        "empresa",
+        "ciencia",
+        "educacio",
+        "futur",
+        "tecnologia_ia",
+        "ciutat"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 99,
@@ -3749,7 +4827,7 @@
       "basic": 3,
       "tipus": "repas",
       "tema_id": null,
-      "tema": "Repàs B1 - Bàsic 3",
+      "tema": "Ja sé parlar català i opinar",
       "objectiu": "Repàs nivells 87-96",
       "minifrase": [
         "m90",
@@ -3786,7 +4864,18 @@
         97,
         98
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "ciutat",
+        "projecte",
+        "diners",
+        "salut",
+        "esport",
+        "societat",
+        "benestar",
+        "etica_ia"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     },
     {
       "nivell": 100,
@@ -3794,7 +4883,7 @@
       "basic": 3,
       "tipus": "repas",
       "tema_id": null,
-      "tema": "Examen Final B1",
+      "tema": "Examen final: conversa real",
       "objectiu": "Examen Final B1",
       "minifrase": [
         "m100",
@@ -3831,8 +4920,20 @@
         98,
         99
       ],
-      "lectura_relacionada": null
+      "lectura_relacionada": null,
+      "mons": [
+        "benestar",
+        "viatge",
+        "cultura",
+        "planeta",
+        "empresa",
+        "ciencia",
+        "debat",
+        "futur"
+      ],
+      "evolucio": "aprenentatge pràctic: opinió simple/condicional + perquè/però, sense tertúlia"
     }
   ],
-  "formula": "objetivo + semillas correctas + huecos controlados + contraste gramatical + repaso mezclado"
+  "formula": "objetivo + semillas correctas + huecos controlados + contraste gramatical + repaso mezclado",
+  "algoritme": "8 mons per nivell + marcs gramaticals compatibles + emojis de categories/biblioteca; aprenentatge pràctic, sense tertúlia"
 }
