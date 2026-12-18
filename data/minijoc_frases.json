@@ -18117,6 +18117,116 @@
         "vull conviure millor",
         "m'agrada la gent"
       ]
+    },
+    {
+      "tema": "benestar",
+      "verb": "cuidar",
+      "objectes_compatibles": [
+        "la ment",
+        "el descans",
+        "els hàbits"
+      ],
+      "motius": [
+        "vull estar bé",
+        "vull concentrar-me"
+      ]
+    },
+    {
+      "tema": "ciutat",
+      "verb": "viure",
+      "objectes_compatibles": [
+        "a la ciutat",
+        "al barri",
+        "prop del parc"
+      ],
+      "motius": [
+        "m'agrada la gent",
+        "vull ser a prop de tot"
+      ]
+    },
+    {
+      "tema": "debat",
+      "verb": "creure",
+      "objectes_compatibles": [
+        "que el barri és tranquil",
+        "que aprendre és important"
+      ],
+      "motius": [
+        "ho veig cada dia"
+      ]
+    },
+    {
+      "tema": "educacio",
+      "verb": "aprendre",
+      "objectes_compatibles": [
+        "català",
+        "ciència",
+        "una feina nova"
+      ],
+      "motius": [
+        "vull créixer",
+        "m'agrada entendre"
+      ]
+    },
+    {
+      "tema": "etica_ia",
+      "verb": "protegir",
+      "objectes_compatibles": [
+        "les meves dades",
+        "la contrasenya",
+        "la privadesa"
+      ],
+      "motius": [
+        "vull estar segur"
+      ]
+    },
+    {
+      "tema": "futur",
+      "verb": "preparar",
+      "objectes_compatibles": [
+        "el meu pla",
+        "el projecte",
+        "el viatge"
+      ],
+      "motius": [
+        "vull un futur millor"
+      ]
+    },
+    {
+      "tema": "planeta",
+      "verb": "cuidar",
+      "objectes_compatibles": [
+        "el planeta",
+        "l'aigua",
+        "l'energia"
+      ],
+      "motius": [
+        "és casa nostra"
+      ]
+    },
+    {
+      "tema": "projecte",
+      "verb": "crear",
+      "objectes_compatibles": [
+        "un projecte",
+        "una aplicació",
+        "una idea"
+      ],
+      "motius": [
+        "vull aportar alguna cosa"
+      ]
+    },
+    {
+      "tema": "salut",
+      "verb": "fer",
+      "objectes_compatibles": [
+        "exercici",
+        "esport",
+        "una pausa"
+      ],
+      "motius": [
+        "vull estar en forma"
+      ]
     }
   ],
   "regla_marcs": "marc gramatical + categories compatibles; mai combinació lliure"
