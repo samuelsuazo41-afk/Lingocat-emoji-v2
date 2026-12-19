@@ -223,4 +223,4 @@ function comprarPack(id,preu){if(TESTEO_LIBRE){const pack0=PACKS_BOTIGA.find(p=>
 window.devSaltarNivell=function(n){estat.progres.nivellActualMapa=n;estat.progres.frasesDesDeUltimNivell=0;guardarEstat();actualitzarUI();renderMapa();mostrarMissatge('DEV: Nivell '+n+' desbloquejat');};
 window.devDesbloquejarTot=function(){estat.progres.nivellActualMapa=100;guardarEstat();actualitzarUI();renderMapa();mostrarMissatge('DEV: Tots els nivells desbloquejats');};
 window.devEnergia=function(){estat.progres.energia=9999;guardarEstat();actualitzarUI();mostrarMissatge('DEV: Energia infinita');};
-if('serviceWorker' in navigator){window.addEventListener('load',()=>{navigator.serviceWorker.register('./sw.js').catch(e=>console.log('SW error:',e));});}
+if('serviceWorker' in navigator){window.addEventListener('load',()=>{navigator.serviceWorker.register('./sw.js').catch(e=>console.log('SW error:',e));});} 
