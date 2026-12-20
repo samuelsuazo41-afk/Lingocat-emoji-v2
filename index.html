@@ -97,8 +97,8 @@ header h1{font-size:20px;line-height:1.1}
 .minijoc-botons{display:flex;gap:8px;justify-content:center;margin-bottom:12px;flex-wrap:wrap}
 .minijoc-botons .btn{flex:1;min-width:110px;max-width:220px}
 #minijoc-emojis{max-width:900px;margin:14px auto 0}
-#gremi-minijoc.minijoc-llarg #minijoc-emojis{grid-template-columns:repeat(6,1fr)}
-#gremi-minijoc.minijoc-molt-llarg #minijoc-emojis{grid-template-columns:repeat(7,1fr)}
+#gremi-minijoc.minijoc-llarg #minijoc-emojis{grid-template-columns:repeat(4,minmax(0,1fr))}
+#gremi-minijoc.minijoc-molt-llarg #minijoc-emojis{grid-template-columns:repeat(4,minmax(0,1fr))} #minijoc-emojis .emoji-item{min-width:0} #minijoc-emojis .emoji-name{overflow-wrap:anywhere}
 /* v36 - LECTURA / GRAMATICA / VOCAB */
 .lectura-card{max-width:900px;margin:0 auto}
 .lectura-text{font-size:17px;line-height:1.7}
@@ -167,7 +167,7 @@ header h1{font-size:20px;line-height:1.1}
 </div>
 </div>
 <div id="tab-lectura" class="tab-content">
-<div style="background:#2a1a00;border:1px solid #f59e0b;border-radius:12px;padding:12px;margin-bottom:12px;font-size:13px;line-height:1.6;text-align:center;">🔒 <b>Lliçó enlazada</b> · 1ª Lectura <b>GRATIS</b> · 2ª en adelante <b>30 ⚡</b> · Has de completar <b>4/4</b> per desbloquejar la següent: 📚 Lectura + 🃏 Vocab + 📝 Gramàtica<br>Cada dia comences amb <b>100 ⚡</b></div>
+<div style="background:#2a1a00;border:1px solid #f59e0b;border-radius:12px;padding:12px;margin-bottom:12px;font-size:13px;line-height:1.6;text-align:center;">🔒 <b>Lliçó enlazada</b> · 1ª Lectura <b>GRATIS</b> · A partir de la 2a <b>30 ⚡</b> · Has de completar <b>3/3</b> per desbloquejar la següent: 📚 Lectura + 🃏 Vocab + 📝 Gramàtica<br>Cada dia comences amb <b>100 ⚡</b></div>
 <div style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap;">
 <button class="sub-tab-btn" onclick="mostrarSubTab('lectura')">📚 Lectura</button>
 <button class="sub-tab-btn" onclick="mostrarSubTab('vocab')">🃏 Vocabulari</button>
@@ -194,7 +194,7 @@ header h1{font-size:20px;line-height:1.1}
 <div class="producte-card"><h3>🎯 Els 5 Mini-jocs</h3><p>1. 👀 <b>Veure</b> - Mira la frase i aprèn · 2. 🕵️ <b>Tapar</b> - Tria l'emoji que falta · 3. 🧩 <b>Construir</b> - Monta la frase amb emojis · 4. 🔊 <b>Escoltar</b> - Escolta i tria el que has sentit · 5. 🔤 <b>Ordenar</b> - Ordena les paraules per fer la frase</p></div>
 <div class="producte-card"><h3>🪙 Sistema de monedes</h3><ul><li>Minijoc: 5-15 🪙 · Costa 5 ⚡ per frase</li><li>1a lectura: GRATIS · A partir de la 2a: 30 ⚡ · +5 🪙 per pregunta · +15 🪙 bonus</li><li>Gramàtica: +3 🪙 per quiz · +10 🪙 bonus si fas 3/3</li><li>Ratxa 5: +10 🪙 bonus</li><li>Bonus diari: +10 🪙</li></ul></div>
 <div class="producte-card"><h3>⚡ Energia</h3><p>Cada dia comences amb <b>100 ⚡</b> a la capçalera. 1a lectura gratuïta. A partir de la 2a, 30 ⚡. Minijoc 5 ⚡. Recarrega per 50 🪙.</p></div>
-<div class="producte-card"><h3>🎯 Missions - 8</h3><p>1. Pujar de nivell · 2. Llegir una lectura · 3. Fer gramàtica · 4. Ratxa de 5 · 5. Bonus diari · 6. Desbloqueja un pack · 7. Completar la lliçó 4/4 · 8. Energia al màxim</p></div>
+<div class="producte-card"><h3>🎯 Missions - 8</h3><p>1. Pujar de nivell · 2. Llegir una lectura · 3. Fer gramàtica · 4. Ratxa de 5 · 5. Bonus diari · 6. Desbloqueja un pack · 7. Completar la lliçó 3/3 · 8. Energia al màxim</p></div>
 <div class="producte-card"><h3>🔒 Seguretat i escala</h3><p>Sense registre, sense anuncis, tot al dispositiu. Codi + JSON sense backend. Escalable a altres idiomes i a nous packs.</p></div>
 </div>
 <div id="tab-botiga" class="tab-content"><div id="botiga-contenidor"></div></div>
