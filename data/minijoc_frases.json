@@ -18021,8 +18021,7 @@
         "una empresa",
         "un projecte",
         "un equip nou",
-        "una reunió",
-        "un objectiu"
+        "una reunió"
       ],
       "motius": [
         "vull créixer",
@@ -18065,8 +18064,8 @@
         "en formació",
         "en un projecte",
         "en un pis",
-        "en estalvi",
-        "en un pressupost"
+        "en un negoci",
+        "en tecnologia"
       ],
       "motius": [
         "vull un futur millor",
@@ -18081,7 +18080,7 @@
         "una aplicació",
         "un ordinador",
         "una aplicació nova",
-        "les meves dades"
+        "el mòbil"
       ],
       "motius": [
         "vull aprendre català",
@@ -18111,8 +18110,8 @@
         "música",
         "cinema",
         "llibres",
-        "teatre",
-        "un museu",
+        "una obra de teatre",
+        "una cançó",
         "una exposició"
       ],
       "motius": [
@@ -18241,6 +18240,78 @@
       ],
       "motius": [
         "vull estar en forma"
+      ]
+    },
+    {
+      "tema": "gastronomia",
+      "verb": "cuinar",
+      "objectes_compatibles": [
+        "un plat nou",
+        "una recepta",
+        "el sopar"
+      ],
+      "motius": [
+        "vull menjar bé"
+      ]
+    },
+    {
+      "tema": "musica",
+      "verb": "tocar",
+      "objectes_compatibles": [
+        "la guitarra",
+        "el piano",
+        "una cançó"
+      ],
+      "motius": [
+        "m'agrada la música"
+      ]
+    },
+    {
+      "tema": "cinema",
+      "verb": "mirar",
+      "objectes_compatibles": [
+        "una pel·lícula",
+        "una sèrie",
+        "un documental"
+      ],
+      "motius": [
+        "m'agrada el cinema"
+      ]
+    },
+    {
+      "tema": "mar",
+      "verb": "nedar",
+      "objectes_compatibles": [
+        "a la platja",
+        "al mar",
+        "a la piscina"
+      ],
+      "motius": [
+        "m'agrada l'aigua"
+      ]
+    },
+    {
+      "tema": "muntanya",
+      "verb": "pujar",
+      "objectes_compatibles": [
+        "un cim",
+        "la muntanya",
+        "un camí"
+      ],
+      "motius": [
+        "m'agrada la natura"
+      ]
+    },
+    {
+      "tema": "animals",
+      "verb": "cuidar",
+      "objectes_compatibles": [
+        "un gos",
+        "un gat",
+        "els animals"
+      ],
+      "motius": [
+        "m'agraden els animals"
       ]
     }
   ],
