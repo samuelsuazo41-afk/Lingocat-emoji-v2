@@ -380,7 +380,7 @@
             "de dilluns a divendres",
             "a classe",
             "al pati",
-            "a l'hora del pati"
+            "a l'hora de dinar"
           ]
         },
         "gramatica": {
@@ -616,7 +616,7 @@
         "topic": "Els Meus Amics",
         "topic_cat": "els meus amics",
         "level": "A1",
-        "lectura": "Tinc bons amics. Els meus millors amics són la Marta i en Biel. Juguem junts al parc cada tarda. Juguem a futbol, correm i saltem. A vegades juguem a amagar-nos. Quan estic trist, els meus amics m'ajuden. Em pregunten què em passa. M'escolten. Quan ells estan tristos, jo els ajudo. Els dic que tot anirà bé. Compartim les joguines i els llapis. No ens barallem gaire. Riem molt junts. A l'escola, seiem junts. A l'hora del pati, mengem junts. Un bon amic escolta i ajuda. Un bon amic no es riu de tu. Estic molt content amb els meus amics. Amb ells, mai m'avorreixo.",
+        "lectura": "Tinc bons amics. Els meus millors amics són la Marta i en Biel. Juguem junts al parc cada tarda. Juguem a futbol, correm i saltem. A vegades juguem a amagar-nos. Quan estic trist, els meus amics m'ajuden. Em pregunten què em passa. M'escolten. Quan ells estan tristos, jo els ajudo. Els dic que tot anirà bé. Compartim les coses i els llapis. No ens barallem gaire. Riem molt junts. A l'escola, seiem junts. A l'hora del pati, mengem junts. Un bon amic escolta i ajuda. Un bon amic no es riu de tu. Estic molt content amb els meus amics. Amb ells, mai m'avorreixo.",
         "vocab": [
           "amic",
           "jugar",
@@ -631,7 +631,7 @@
             "parc",
             "tarda",
             "futbol",
-            "joguines",
+            "coses",
             "llapis",
             "escola",
             "pati"
@@ -662,7 +662,7 @@
             "cada tarda",
             "a vegades",
             "a l'escola",
-            "a l'hora del pati",
+            "a l'hora de dinar",
             "amb ells",
             "amb els meus amics"
           ]
@@ -694,7 +694,7 @@
           "exemples": [
             "Juguem junts al parc",
             "M'escolten",
-            "Compartim les joguines"
+            "Compartim les coses"
           ],
           "error_comu": "No diguis 'jo juga', diguis 'jo jugo'. El jo sempre acaba en -o.",
           "errors_frequents": [
@@ -739,7 +739,7 @@
             "opcions": [
               "Escolta i ajuda",
               "No parla mai",
-              "Agafa les teves joguines"
+              "Agafa les teves coses"
             ],
             "correcta": 0
           }
@@ -1106,7 +1106,7 @@
           "expressions": [
             "al matí",
             "a l'escola",
-            "a l'hora del pati",
+            "a l'hora de dinar",
             "després de l'escola",
             "a casa",
             "al vespre",
@@ -2052,11 +2052,11 @@
         "id": 48,
         "name": "Les Meves Joguines",
         "topic": "Les Meves Joguines",
-        "topic_cat": "les meves joguines",
+        "topic_cat": "les meves coses",
         "level": "A1",
-        "lectura": "Tinc moltes joguines. Tinc una pilota vermella, un cotxe blau, un puzle i un peluix. El meu peluix és un os. Es diu Tom. Dormo amb en Tom cada nit. Jugo amb el meu germà cada tarda. Compartim les joguines. Jo jugo amb la pilota i ell juga amb el cotxe. Després canviem. És més divertit compartir. Després de jugar, posem les joguines a la capsa. La pilota va a la capsa gran. El cotxe va a la capsa petita. És bo compartir. És bo endreçar. Quan tot està endreçat, la meva mare està contenta. Jugar amb joguines és divertit. Però jugar i després endreçar és ser responsable.",
+        "lectura": "Tinc moltes coses. Tinc una pilota vermella, un cotxe blau, un puzle i un peluix. El meu peluix és un os. Es diu Tom. Dormo amb en Tom cada nit. Jugo amb el meu germà cada tarda. Compartim les coses. Jo jugo amb la pilota i ell juga amb el cotxe. Després canviem. És més divertit compartir. Després de jugar, posem les coses a la capsa. La pilota va a la capsa gran. El cotxe va a la capsa petita. És bo compartir. És bo endreçar. Quan tot està endreçat, la meva mare està contenta. Jugar amb coses és divertit. Però jugar i després endreçar és ser responsable.",
         "vocab": [
-          "joguines",
+          "coses",
           "pilota",
           "cotxe",
           "puzle",
@@ -2065,7 +2065,7 @@
         ],
         "vocab_ampliat": {
           "noms": [
-            "joguines",
+            "coses",
             "pilota",
             "cotxe",
             "puzle",
@@ -2112,7 +2112,7 @@
           "titol": "És bo + infinitiu",
           "que_aprens": "Aprendràs és bo + infinitiu i la tx de cotxe.",
           "regla": "És bo + infinitiu: És bo compartir. És bo endreçar. No canvia el verb.",
-          "ortografia": "S'escriu cotxe, amb tx, no coche. En català, tx sona /tʃ/, com ch en castellà. I joguines s'escriu amb g: joguines, no yoguines.",
+          "ortografia": "S'escriu cotxe, amb tx, no coche. En català, tx sona /tʃ/, com ch en castellà. I coses s'escriu amb g: coses, no yoguines.",
           "pronuncia": "Cotxe es diu /kotʃə/. La tx sona /tʃ/. Joguines es diu /ʒuɣinəs/, amb g suau /ʒ/.",
           "taula": [
             [
@@ -2137,7 +2137,7 @@
           "errors_frequents": [
             "No diguis 'és bo compartim', diguis 'és bo compartir'",
             "No diguis 'coche', diguis 'cotxe'",
-            "No diguis 'yoguines', diguis 'joguines'"
+            "No diguis 'yoguines', diguis 'coses'"
           ],
           "practica": "Completa: És bo ___. (compartir) - Resposta: compartir",
           "mini_quiz": [
@@ -2162,7 +2162,7 @@
             {
               "q": "Joguines s'escriu...",
               "opcions": [
-                "Amb g: joguines",
+                "Amb g: coses",
                 "Amb y: yoguines",
                 "Amb j: yoguines"
               ],
@@ -2174,7 +2174,7 @@
           {
             "q": "Què fas després de jugar?",
             "opcions": [
-              "Posar les joguines a la capsa",
+              "Posar les coses a la capsa",
               "Deixar-les a terra",
               "Llençar-les"
             ],
