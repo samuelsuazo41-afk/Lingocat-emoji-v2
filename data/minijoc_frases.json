@@ -18020,15 +18020,27 @@
         "un equip",
         "una empresa",
         "un projecte",
-        "un equip nou",
         "una reunió",
+        "un negoci",
         "una oficina",
-        "un negoci"
+        "un equip nou",
+        "una empresa petita",
+        "un projecte internacional",
+        "una reunió amb el client",
+        "un equip de ciència",
+        "un negoci local",
+        "una empresa de tecnologia",
+        "un projecte de cultura",
+        "una reunió de feina",
+        "un equip d'enginyers",
+        "un projecte amb l'arquitecta"
       ],
       "motius": [
         "vull créixer",
         "m'agrada decidir",
-        "vull bons resultats"
+        "vull bons resultats",
+        "vull un equip content",
+        "m'agrada la feina"
       ]
     },
     {
@@ -18036,27 +18048,55 @@
       "verb": "pilotar",
       "objectes_compatibles": [
         "un avió",
-        "un helicòpter"
+        "un helicòpter",
+        "una avioneta",
+        "un coet",
+        "un veler",
+        "una llanxa",
+        "un iot",
+        "un ferri",
+        "un vaixell",
+        "un creuer",
+        "un avió petit",
+        "un vaixell de pesca",
+        "un veler al mar",
+        "un globus"
       ],
       "motius": [
         "m'agrada viatjar",
-        "vull veure el món"
+        "vull veure el món",
+        "m'agrada el mar",
+        "vull conèixer ciutats noves",
+        "m'agrada l'aventura"
       ]
     },
     {
       "tema": "esport",
       "verb": "fer",
       "objectes_compatibles": [
-        "snowboard",
-        "surf",
-        "escalada",
         "esport",
         "ioga",
-        "natació"
+        "natació",
+        "escalada",
+        "surf",
+        "snowboard",
+        "esquí",
+        "boxa",
+        "karate",
+        "pesca",
+        "esgrima",
+        "exercici",
+        "esport a la platja",
+        "ioga al parc",
+        "natació a la piscina",
+        "escalada a la muntanya"
       ],
       "motius": [
         "m'agrada la muntanya",
-        "vull estar en forma"
+        "vull estar en forma",
+        "m'agrada l'esport",
+        "vull cuidar la salut",
+        "m'agrada l'aire lliure"
       ]
     },
     {
@@ -18067,11 +18107,29 @@
         "en un projecte",
         "en un pis",
         "en un negoci",
-        "en tecnologia"
+        "en tecnologia",
+        "en educació",
+        "en salut",
+        "en energia solar",
+        "en una empresa",
+        "en cultura",
+        "en ciència",
+        "en música",
+        "en cinema",
+        "en esport",
+        "en el barri",
+        "en llibres",
+        "en la ciutat",
+        "en un hotel",
+        "en un restaurant",
+        "en una botiga"
       ],
       "motius": [
         "vull un futur millor",
-        "vull estalviar"
+        "vull estalviar",
+        "m'agrada tenir un pla",
+        "vull ajudar la família",
+        "vull viure amb calma"
       ]
     },
     {
@@ -18081,12 +18139,31 @@
         "un agent d'IA",
         "una aplicació",
         "un ordinador",
+        "el mòbil",
+        "una càmera",
+        "una impressora",
+        "un micròfon",
+        "un rellotge",
+        "una brúixola",
+        "una llanterna",
+        "la tele",
+        "la ràdio",
+        "la xarxa",
+        "el correu",
         "una aplicació nova",
-        "el mòbil"
+        "la intel·ligència artificial",
+        "el ratolí",
+        "una bateria",
+        "un endoll",
+        "una bombeta",
+        "un mirall"
       ],
       "motius": [
         "vull aprendre català",
-        "vull estalviar temps"
+        "vull estalviar temps",
+        "m'agrada la tecnologia",
+        "vull treballar millor",
+        "vull aprendre coses noves"
       ]
     },
     {
@@ -18098,11 +18175,32 @@
         "l'energia",
         "el clima",
         "les estrelles",
-        "el cos humà"
+        "el cos humà",
+        "l'aigua",
+        "la natura",
+        "l'espai",
+        "un experiment",
+        "una hipòtesi",
+        "la salut",
+        "la lluna",
+        "el sol",
+        "un volcà",
+        "els animals",
+        "les plantes",
+        "la muntanya",
+        "el dofí",
+        "la balena",
+        "el tigre",
+        "l'àguila",
+        "la papallona",
+        "l'abella"
       ],
       "motius": [
         "vull entendre el món",
-        "m'agrada la ciència"
+        "m'agrada la ciència",
+        "vull cuidar el planeta",
+        "m'agrada aprendre",
+        "vull entendre la natura"
       ]
     },
     {
@@ -18114,11 +18212,26 @@
         "llibres",
         "una obra de teatre",
         "una cançó",
-        "una exposició"
+        "una exposició",
+        "un conte",
+        "una festa",
+        "un regal",
+        "una pel·lícula",
+        "un llibre de cultura",
+        "música per al barri",
+        "un conte de Sant Jordi",
+        "una exposició al museu",
+        "un vestit",
+        "una samarreta",
+        "un barret",
+        "una bufanda"
       ],
       "motius": [
         "m'agrada crear",
-        "vull explicar històries"
+        "vull explicar històries",
+        "m'agrada la cultura",
+        "vull compartir música",
+        "m'agrada el teatre"
       ]
     },
     {
@@ -18127,11 +18240,32 @@
       "objectes_compatibles": [
         "el barri",
         "els veïns",
-        "la ciutat"
+        "la ciutat",
+        "la família",
+        "la gent",
+        "els avis",
+        "la mare",
+        "el pare",
+        "la germana",
+        "l'escola",
+        "l'hospital",
+        "la gent del mercat",
+        "l'equip",
+        "el client",
+        "la directora",
+        "la metgessa",
+        "el professor",
+        "l'artista",
+        "la cantant",
+        "l'enginyera",
+        "l'arquitecta"
       ],
       "motius": [
         "vull conviure millor",
-        "m'agrada la gent"
+        "m'agrada la gent",
+        "vull un barri tranquil",
+        "m'agrada ajudar",
+        "vull conèixer els veïns"
       ]
     },
     {
@@ -18140,11 +18274,28 @@
       "objectes_compatibles": [
         "la ment",
         "el descans",
-        "els hàbits"
+        "els hàbits",
+        "la salut",
+        "el son",
+        "l'alimentació",
+        "la concentració",
+        "el cos",
+        "els ulls",
+        "el cor",
+        "la respiració",
+        "l'energia",
+        "la calma",
+        "el jardí",
+        "les plantes",
+        "la pell",
+        "els cabells"
       ],
       "motius": [
         "vull estar bé",
-        "vull concentrar-me"
+        "vull concentrar-me",
+        "vull cuidar la salut",
+        "m'agrada la calma",
+        "vull descansar bé"
       ]
     },
     {
@@ -18153,11 +18304,32 @@
       "objectes_compatibles": [
         "a la ciutat",
         "al barri",
-        "prop del parc"
+        "prop del parc",
+        "a casa",
+        "en un pis",
+        "prop del mercat",
+        "prop de l'escola",
+        "prop de la platja",
+        "prop del museu",
+        "al poble",
+        "prop de l'oficina",
+        "prop de l'hospital",
+        "prop del teatre",
+        "en una casa amb jardí",
+        "prop del banc",
+        "prop de la botiga",
+        "prop del castell",
+        "prop del pont",
+        "prop de la torre",
+        "prop del tren",
+        "prop del riu"
       ],
       "motius": [
         "m'agrada la gent",
-        "vull ser a prop de tot"
+        "vull ser a prop de tot",
+        "m'agrada el barri",
+        "vull viure prop del parc",
+        "m'agrada la ciutat"
       ]
     },
     {
@@ -18177,11 +18349,32 @@
       "objectes_compatibles": [
         "català",
         "ciència",
-        "una feina nova"
+        "una feina nova",
+        "música",
+        "cuina",
+        "esport",
+        "tecnologia",
+        "cinema",
+        "teatre",
+        "una llengua nova",
+        "amb llibres",
+        "història",
+        "matemàtiques",
+        "a cuinar",
+        "a nedar",
+        "a tocar el piano",
+        "a dibuixar",
+        "a escriure",
+        "a llegir",
+        "a ballar",
+        "a córrer"
       ],
       "motius": [
         "vull créixer",
-        "m'agrada entendre"
+        "m'agrada entendre",
+        "vull aprendre català",
+        "m'agrada llegir",
+        "vull una feina millor"
       ]
     },
     {
@@ -18190,10 +18383,26 @@
       "objectes_compatibles": [
         "les meves dades",
         "la contrasenya",
-        "la privadesa"
+        "la privadesa",
+        "el mòbil",
+        "l'ordinador",
+        "el correu",
+        "la targeta",
+        "la clau",
+        "la casa",
+        "la família",
+        "la feina",
+        "el negoci",
+        "la salut",
+        "les dades del client",
+        "el passaport",
+        "el compte del banc"
       ],
       "motius": [
-        "vull estar segur"
+        "vull protegir les meves dades",
+        "m'agrada la privadesa",
+        "vull viure amb calma",
+        "vull cuidar la contrasenya"
       ]
     },
     {
@@ -18214,10 +18423,26 @@
       "objectes_compatibles": [
         "el planeta",
         "l'aigua",
-        "l'energia"
+        "l'energia",
+        "la natura",
+        "un arbre",
+        "el parc",
+        "el jardí",
+        "la platja",
+        "el mar",
+        "la muntanya",
+        "els animals",
+        "una flor",
+        "les plantes",
+        "l'aire net",
+        "el clima"
       ],
       "motius": [
-        "és casa nostra"
+        "és casa nostra",
+        "vull cuidar la natura",
+        "m'agrada el planeta",
+        "vull un futur millor",
+        "m'agrada l'aire net"
       ]
     },
     {
@@ -18238,10 +18463,25 @@
       "objectes_compatibles": [
         "exercici",
         "esport",
-        "una pausa"
+        "una pausa",
+        "ioga",
+        "natació",
+        "escalada",
+        "exercici a casa",
+        "esport al parc",
+        "una pausa per descansar",
+        "ioga al matí",
+        "natació a la piscina",
+        "exercici amb música",
+        "estiraments",
+        "una caminada"
       ],
       "motius": [
-        "vull estar en forma"
+        "vull estar en forma",
+        "vull cuidar la salut",
+        "m'agrada l'esport",
+        "vull tenir energia",
+        "vull descansar bé"
       ]
     },
     {
@@ -18251,10 +18491,32 @@
         "un plat nou",
         "una recepta",
         "el sopar",
-        "una recepta nova"
+        "una recepta nova",
+        "una paella",
+        "una amanida",
+        "una pizza",
+        "espaguetis",
+        "ramen",
+        "curri",
+        "sushi",
+        "una hamburguesa",
+        "un entrepà de formatge",
+        "un pastís",
+        "pollastre amb patates",
+        "sopar per a la família",
+        "formatge amb pa",
+        "una amanida de tomàquet",
+        "patates fregides",
+        "croissants",
+        "pa casolà",
+        "una pizza de formatge"
       ],
       "motius": [
-        "vull menjar bé"
+        "vull menjar bé",
+        "m'agrada la cuina",
+        "vull compartir el sopar",
+        "m'agrada provar receptes noves",
+        "vull cuinar per a la família"
       ]
     },
     {
@@ -18263,10 +18525,25 @@
       "objectes_compatibles": [
         "la guitarra",
         "el piano",
-        "una cançó"
+        "el violí",
+        "la trompeta",
+        "el saxòfon",
+        "el banjo",
+        "la bateria",
+        "una cançó",
+        "música",
+        "una cançó amb la guitarra",
+        "música amb el piano",
+        "la guitarra al parc",
+        "el piano a casa",
+        "una cançó amb el micròfon"
       ],
       "motius": [
-        "m'agrada la música"
+        "m'agrada la música",
+        "vull crear cançons",
+        "m'agrada tocar amb els amics",
+        "vull aprendre música",
+        "m'agrada compartir música"
       ]
     },
     {
@@ -18275,10 +18552,23 @@
       "objectes_compatibles": [
         "una pel·lícula",
         "una sèrie",
-        "un documental"
+        "un documental",
+        "una pel·lícula al cinema",
+        "una sèrie a la tele",
+        "un documental de natura",
+        "una pel·lícula de cultura",
+        "un documental del planeta",
+        "una sèrie amb la família",
+        "una pel·lícula amb els amics",
+        "una pel·lícula de por",
+        "una pel·lícula d'amor"
       ],
       "motius": [
-        "m'agrada el cinema"
+        "m'agrada el cinema",
+        "vull veure històries noves",
+        "m'agrada mirar pel·lícules",
+        "vull aprendre cultura",
+        "m'agrada compartir el cinema"
       ]
     },
     {
@@ -18287,10 +18577,21 @@
       "objectes_compatibles": [
         "a la platja",
         "al mar",
-        "a la piscina"
+        "a la piscina",
+        "amb els dofins",
+        "prop de la platja",
+        "a l'aigua clara",
+        "prop del vaixell",
+        "a la platja amb la família",
+        "al mar al matí",
+        "a la piscina amb els amics"
       ],
       "motius": [
-        "m'agrada l'aigua"
+        "m'agrada l'aigua",
+        "m'agrada la platja",
+        "vull cuidar el mar",
+        "m'agraden els dofins",
+        "vull estar en forma"
       ]
     },
     {
@@ -18299,10 +18600,23 @@
       "objectes_compatibles": [
         "un cim",
         "la muntanya",
-        "un camí"
+        "un camí",
+        "un camí de muntanya",
+        "fins a un arbre alt",
+        "la muntanya nevada",
+        "un cim alt",
+        "un camí entre arbres",
+        "la muntanya amb els amics",
+        "un camí prop del parc",
+        "fins a la neu",
+        "un camí amb flors"
       ],
       "motius": [
-        "m'agrada la natura"
+        "m'agrada la natura",
+        "vull veure el cim",
+        "m'agrada caminar",
+        "vull respirar aire net",
+        "m'agrada la muntanya"
       ]
     },
     {
@@ -18311,10 +18625,29 @@
       "objectes_compatibles": [
         "un gos",
         "un gat",
-        "els animals"
+        "un conill",
+        "un hàmster",
+        "un cavall",
+        "una tortuga",
+        "un peix",
+        "un ocell",
+        "una gallina",
+        "un ànec",
+        "una cabra",
+        "una ovella",
+        "els animals",
+        "un gos petit",
+        "un gat a casa",
+        "un ratolí",
+        "una granota",
+        "un cargol"
       ],
       "motius": [
-        "m'agraden els animals"
+        "m'agraden els animals",
+        "m'agrada la natura",
+        "vull conviure amb els animals",
+        "m'agrada cuidar",
+        "vull cuidar la família"
       ]
     }
   ],
