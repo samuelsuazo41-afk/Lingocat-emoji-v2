@@ -18026,7 +18026,12 @@
         "un equip nou",
         "una empresa petita",
         "un projecte internacional",
-        "una reunió amb el client"
+        "una reunió amb el client",
+        "un equip de ciència",
+        "un negoci local",
+        "una empresa de tecnologia",
+        "un projecte de cultura",
+        "una reunió de feina"
       ],
       "motius": [
         "vull créixer",
@@ -18049,7 +18054,10 @@
         "un iot",
         "un ferri",
         "un vaixell",
-        "un creuer"
+        "un creuer",
+        "un avió petit",
+        "un vaixell de pesca",
+        "un veler al mar"
       ],
       "motius": [
         "m'agrada viatjar",
@@ -18072,7 +18080,13 @@
         "esquí",
         "boxa",
         "karate",
-        "pesca"
+        "pesca",
+        "esgrima",
+        "exercici",
+        "esport a la platja",
+        "ioga al parc",
+        "natació a la piscina",
+        "escalada a la muntanya"
       ],
       "motius": [
         "m'agrada la muntanya",
@@ -18095,7 +18109,15 @@
         "en salut",
         "en energia solar",
         "en una empresa",
-        "en cultura"
+        "en cultura",
+        "en ciència",
+        "en música",
+        "en cinema",
+        "en esport",
+        "en el barri",
+        "en llibres",
+        "en la ciutat",
+        "en un hotel"
       ],
       "motius": [
         "vull un futur millor",
@@ -18118,7 +18140,13 @@
         "un micròfon",
         "un rellotge",
         "una brúixola",
-        "una llanterna"
+        "una llanterna",
+        "la tele",
+        "la ràdio",
+        "la xarxa",
+        "el correu",
+        "una aplicació nova",
+        "la intel·ligència artificial"
       ],
       "motius": [
         "vull aprendre català",
@@ -18141,7 +18169,15 @@
         "l'aigua",
         "la natura",
         "l'espai",
-        "un experiment"
+        "un experiment",
+        "una hipòtesi",
+        "la salut",
+        "la lluna",
+        "el sol",
+        "un volcà",
+        "els animals",
+        "les plantes",
+        "la muntanya"
       ],
       "motius": [
         "vull entendre el món",
@@ -18164,7 +18200,11 @@
         "un conte",
         "una festa",
         "un regal",
-        "una pel·lícula"
+        "una pel·lícula",
+        "un llibre de cultura",
+        "música per al barri",
+        "un conte de Sant Jordi",
+        "una exposició al museu"
       ],
       "motius": [
         "m'agrada crear",
@@ -18187,7 +18227,12 @@
         "la mare",
         "el pare",
         "la germana",
-        "l'escola"
+        "l'escola",
+        "l'hospital",
+        "la gent del mercat",
+        "l'equip",
+        "el client",
+        "la directora"
       ],
       "motius": [
         "vull conviure millor",
@@ -18210,7 +18255,12 @@
         "la concentració",
         "el cos",
         "els ulls",
-        "el cor"
+        "el cor",
+        "la respiració",
+        "l'energia",
+        "la calma",
+        "el jardí",
+        "les plantes"
       ],
       "motius": [
         "vull estar bé",
@@ -18233,7 +18283,13 @@
         "prop de l'escola",
         "prop de la platja",
         "prop del museu",
-        "al poble"
+        "al poble",
+        "prop de l'oficina",
+        "prop de l'hospital",
+        "prop del teatre",
+        "en una casa amb jardí",
+        "prop del banc",
+        "prop de la botiga"
       ],
       "motius": [
         "m'agrada la gent",
@@ -18267,7 +18323,13 @@
         "tecnologia",
         "cinema",
         "teatre",
-        "una llengua nova"
+        "una llengua nova",
+        "amb llibres",
+        "història",
+        "matemàtiques",
+        "a cuinar",
+        "a nedar",
+        "a tocar el piano"
       ],
       "motius": [
         "vull créixer",
@@ -18290,7 +18352,11 @@
         "la targeta",
         "la clau",
         "la casa",
-        "la família"
+        "la família",
+        "la feina",
+        "el negoci",
+        "la salut",
+        "les dades del client"
       ],
       "motius": [
         "vull protegir les meves dades",
@@ -18324,7 +18390,12 @@
         "el jardí",
         "la platja",
         "el mar",
-        "la muntanya"
+        "la muntanya",
+        "els animals",
+        "una flor",
+        "les plantes",
+        "l'aire net",
+        "el clima"
       ],
       "motius": [
         "és casa nostra",
@@ -18359,7 +18430,9 @@
         "exercici a casa",
         "esport al parc",
         "una pausa per descansar",
-        "ioga al matí"
+        "ioga al matí",
+        "natació a la piscina",
+        "exercici amb música"
       ],
       "motius": [
         "vull estar en forma",
@@ -18382,7 +18455,13 @@
         "una pizza",
         "espaguetis",
         "ramen",
-        "curri"
+        "curri",
+        "sushi",
+        "una hamburguesa",
+        "un entrepà de formatge",
+        "un pastís",
+        "pollastre amb patates",
+        "sopar per a la família"
       ],
       "motius": [
         "vull menjar bé",
@@ -18405,7 +18484,10 @@
         "la bateria",
         "una cançó",
         "música",
-        "una cançó amb la guitarra"
+        "una cançó amb la guitarra",
+        "música amb el piano",
+        "la guitarra al parc",
+        "el piano a casa"
       ],
       "motius": [
         "m'agrada la música",
@@ -18497,7 +18579,12 @@
         "un peix",
         "un ocell",
         "una gallina",
-        "un ànec"
+        "un ànec",
+        "una cabra",
+        "una ovella",
+        "els animals",
+        "un gos petit",
+        "un gat a casa"
       ],
       "motius": [
         "m'agraden els animals",
