@@ -18021,7 +18021,9 @@
         "una empresa",
         "un projecte",
         "un equip nou",
-        "una reunió"
+        "una reunió",
+        "una oficina",
+        "un negoci"
       ],
       "motius": [
         "vull créixer",
@@ -18248,7 +18250,8 @@
       "objectes_compatibles": [
         "un plat nou",
         "una recepta",
-        "el sopar"
+        "el sopar",
+        "una recepta nova"
       ],
       "motius": [
         "vull menjar bé"
