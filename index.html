@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>Cat Lingo Emoji - Aprèn català jugant</title>
 <link rel="manifest" href="./manifest.json">
-<meta name="theme-color" content="#121212">
+<meta name="theme-color" content="#1c0e0e">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:linear-gradient(180deg,#1a0d0d,#120a0a);color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding-bottom:90px}
-header{position:sticky;top:0;z-index:100;background:#121212;border-bottom:1px solid #333;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;width:100%}
+body{background:linear-gradient(180deg,#221010 0%,#170b0b 45%,#120a0a 100%);color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding-bottom:90px}
+header{position:sticky;top:0;z-index:100;background:#1c0e0e;border-bottom:2px solid #b91c1c;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;width:100%}
 header h1{font-size:20px;line-height:1.1}
 .header-stats{display:flex;gap:12px;align-items:center;font-weight:800;font-size:14px}
 #barra-progres{height:6px;background:#333;border-radius:4px;width:80px;overflow:hidden}
@@ -22,7 +22,7 @@ header h1{font-size:20px;line-height:1.1}
 .btn-perill{background:#f44336;color:#fff}
 .tab-content{display:none;padding:16px;max-width:1100px;margin:0 auto;width:100%}
 .tab-content.active{display:block}
-.bottom-nav{position:fixed;bottom:0;left:0;right:0;background:#1a1a1a;border-top:1px solid #333;display:flex;justify-content:space-around;padding:8px 0;z-index:100;max-width:1100px;margin:0 auto}
+.bottom-nav{position:fixed;bottom:0;left:0;right:0;background:#1c0e0e;border-top:2px solid #b91c1c;display:flex;justify-content:space-around;padding:8px 0;z-index:100;max-width:1100px;margin:0 auto}
 .nav-item{background:none;border:none;color:#aaa;cursor:pointer;font-size:11px;display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px 6px;border-radius:10px}
 .nav-item.active{color:#22c55e;background:rgba(34,197,94,.12)}
 .nav-item span:first-child{font-size:22px}
@@ -52,7 +52,7 @@ header h1{font-size:20px;line-height:1.1}
 .vocab-card{background:#222;border:1px solid #333;border-radius:10px;padding:10px;text-align:center}
 .vocab-word{font-weight:800}
 .grammar-card{background:#1e1e1e;border:1px solid #333;border-radius:12px;padding:14px}
-#intro{position:fixed;inset:0;background:#121212;z-index:10000;display:none;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center}
+#intro{position:fixed;inset:0;background:linear-gradient(180deg,#221010,#120a0a);z-index:10000;display:none;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center}
 #intro-emoji{font-size:80px}
 .producte-card{background:#1e1e1e;border:1px solid #333;border-radius:16px;padding:16px;margin-bottom:12px}
 .producte-card h3{color:#22c55e;margin-bottom:8px}
@@ -71,7 +71,7 @@ header h1{font-size:20px;line-height:1.1}
 .tip-badge{padding:6px 14px;border-radius:20px;font-size:13px;font-weight:800}
 .tip-badge.a1{background:#22c55e;color:#000}.tip-badge.a2{background:#f59e0b;color:#000}.tip-badge.b1{background:#3b82f6;color:#fff}
 /* BENVINGUDA */
-#benvinguda{position:fixed;inset:0;background:#121212;z-index:20000;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;gap:14px;cursor:pointer;transition:opacity .35s}
+#benvinguda{position:fixed;inset:0;background:linear-gradient(180deg,#221010,#120a0a);z-index:20000;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;gap:14px;cursor:pointer;transition:opacity .35s}
 #benvinguda.amagada{opacity:0;pointer-events:none}
 .benv-emoji{font-size:90px;line-height:1}
 .benv-titol{font-size:32px;line-height:1.1}
@@ -82,7 +82,7 @@ header h1{font-size:20px;line-height:1.1}
 .benv-entrar{margin-top:8px;color:#22c55e;font-size:13px;font-weight:800}
 /* v36 - MINI-JOC 5 FASES + ESPAI HORITZONTAL */
 #gremi-minijoc{max-width:900px;margin:0 auto}
-.minijoc-card{background:#1a1a1a;border:1px solid #333;border-radius:20px;padding:20px}
+.minijoc-card{background:#201212;border:1px solid #5b2a2a;border-radius:20px;padding:20px}
 #minijoc-frase{font-size:26px;line-height:1.35}
 #minijoc-triats{font-size:32px;margin:14px 0;min-height:44px;word-break:break-word}
 #minijoc-triats.llarg{font-size:26px}
@@ -146,7 +146,9 @@ header h1{font-size:20px;line-height:1.1}
 <p id="minijoc-nivell" style="color:#aaa;font-size:13px;"></p>
 <h2 id="minijoc-frase" style="margin:16px 0;line-height:1.4;">Carregant...</h2>
 <div id="minijoc-emojis" class="emoji-grid" style="margin-top:14px;"></div>
+<div id="minijoc-triats" style="font-size:28px;margin:14px 0;min-height:40px;">○ ○ ○</div>
 <p id="minijoc-instruccio" style="color:#aaa;font-size:13px;">👀 Mira, tapa, construeix, escolta i ordena</p>
+<div id="minijoc-feedback"></div>
 <div class="minijoc-fases">
 <button class="minijoc-fase" onclick="minijocFase=0;minijocMostrarFaseActual()">1 👀 Veure</button>
 <button class="minijoc-fase" onclick="minijocFase=1;minijocMostrarFaseActual()">2 🕵️ Tapar</button>
@@ -154,14 +156,12 @@ header h1{font-size:20px;line-height:1.1}
 <button class="minijoc-fase" onclick="minijocFase=3;minijocMostrarFaseActual()">4 🔊 Escoltar</button>
 <button class="minijoc-fase" onclick="minijocFase=4;minijocMostrarFaseActual()">5 🔤 Ordenar</button>
 </div>
-<div id="minijoc-triats" style="font-size:28px;margin:14px 0;min-height:40px;">○ ○ ○</div>
 <div class="minijoc-botons">
 <button class="btn btn-sec" id="minijoc-desfer" onclick="desferUltimEmoji()">↩ Desfer</button>
 <button class="btn btn-sec" onclick="parlarFraseMinijoc()">🔊 Escoltar</button>
 <button class="btn btn-sec" onclick="minijocAvancarFase()">⏭ Següent fase</button>
 <button class="btn btn-primari" onclick="minijocFase=0;novaFraseMinijoc()">🔄 Nova frase</button>
 </div>
-<div id="minijoc-feedback"></div>
 <p style="color:#666;font-size:12px;margin-top:14px;">Cada frase passa per 5 fases · 5-15 🪙 · Costa 5 ⚡ · Ratxa de 5 = +10 🪙</p>
 </div>
 </div>
