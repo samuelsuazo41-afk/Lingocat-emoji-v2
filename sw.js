@@ -5,7 +5,7 @@
 // netejar la cache vella i recollir tots els fitxers actualitzats
 // (categories, biblioteca, temes, minijoc_frases, main v53 i botiga),
 // i instal·lació resilient: un fitxer que falli ja no tomba tota la cache.
-const CACHE_NAME = 'parlem-v1.1';
+const CACHE_NAME = 'parlem-v1.2';
 const URLS_TO_CACHE = [
   './',
   './index.html',
