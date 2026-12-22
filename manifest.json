@@ -1,13 +1,13 @@
 {
-  "name": "Lingocat Emoji v2",
-  "short_name": "LingoCat",
-  "description": "Aprèn català amb RPG d'emojis",
+  "name": "Parlem",
+  "short_name": "Parlem",
+  "description": "Aprèn català amb emojis",
   "start_url": "./",
   "scope": "./",
   "id": "./",
   "display": "standalone",
-  "background_color": "#0f0f0f",
-  "theme_color": "#4CAF50",
+  "background_color": "#1c0e0e",
+  "theme_color": "#1c0e0e",
   "orientation": "portrait",
   "icons": [
     {
