@@ -1,13 +1,19 @@
-// sw.js v88 - Cat Lingo Emoji
-// Canvis v88: + data/temes.json (90 temes) + CACHE_NAME pujat a v88 per forçar neteja
-const CACHE_NAME = 'lingocat-v1.3.25';
+// sw.js v89 - Parlem
+// Canvis v89: icones a l'arrel (./icon-192.png, ./icon-512.png,
+// ./icon-maskable-512.png; abans apuntava a ./icons/... que no existeix
+// i feia fallar cache.addAll sencer), CACHE_NAME pujat a v1.3.1 per
+// netejar la cache vella i recollir tots els fitxers actualitzats
+// (categories, biblioteca, temes, minijoc_frases, main v53 i botiga),
+// i instal·lació resilient: un fitxer que falli ja no tomba tota la cache.
+const CACHE_NAME = 'parlem-v1.0';
 const URLS_TO_CACHE = [
   './',
   './index.html',
   './main.js',
   './manifest.json',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
+  './icon-192.png',
+  './icon-512.png',
+  './icon-maskable-512.png',
   './data/biblioteca_emoji.json',
   './data/categories_emoji.json',
   './data/botiga_emoji.json',
@@ -18,10 +24,13 @@ const URLS_TO_CACHE = [
 ];
 
 // Instal·lació: cachejar només lo que existeix
+// Cada fitxer per separat: si un falla (404), la resta queda cachejada.
 self.addEventListener('install', event => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then(cache => cache.addAll(URLS_TO_CACHE))
+      .then(cache => Promise.allSettled(
+        URLS_TO_CACHE.map(url => cache.add(url))
+      ))
       .then(() => self.skipWaiting())
   );
 });
