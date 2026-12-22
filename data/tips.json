@@ -1,6 +1,14 @@
 {
   "a1": [
     {
+      "id": 0,
+      "lectura": "Com estudiar",
+      "truc": "Ordre: Lectura → Vocabulari → Gramàtica → Preposicions → Producció",
+      "exemples": [
+        "Primer llegeix, després aprèn les paraules i la gramàtica de la lectura. Preposicions i Producció són pràctica general."
+      ]
+    },
+    {
       "id": 1,
       "lectura": "La Meva Rutina del Matí",
       "truc": "Present - Verbs reflexius: em llevo, em rento",
