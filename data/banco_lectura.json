@@ -1,5 +1,5 @@
 {
-  "version": "V3.3 CATALA LLARG + VOCAB AMPLIAT + LLICO GRAMATICA V21 ORTOGRAFIA PRONUNCIA - 50 plantilles",
+  "version": "V3.3 CATALA LLARG + VOCAB AMPLIAT + LLICO GRAMATICA V21 ORTOGRAFIA PRONUNCIA - 50 plantilles + TO INTERMEDI UNIVERSAL (lectures/tips)",
   "personatges": [
     "La Laia",
     "En Pau",
@@ -24,13 +24,13 @@
         "topic": "La Meva Rutina del Matí",
         "topic_cat": "la meva rutina del matí",
         "level": "A1",
-        "lectura": "Cada matí em llevo a les set. Primer em rento la cara amb aigua freda i em rento les dents. Després em vesteixo. Trio la roba la nit abans, així al matí no perdo temps. Després vaig a la cuina i esmorzo. Menjo pa amb melmelada i bec un got de llet. A vegades menjo una poma. La meva mare em prepara l'esmorzar i parlem una mica. Després d'esmorzar, agafo la motxilla i miro si tinc els llibres. Agafo les claus i vaig a l'escola caminant. Pel camí veig els meus amics. M'agrada la meva rutina del matí. M'ajuda a començar el dia tranquil i amb energia. Quan faig la mateixa rutina cada dia, no m'oblido de res.",
+        "lectura": "Cada matí em llevo a les set. Primer em rento la cara amb aigua freda i em rento les dents. Després em vesteixo. Trio la roba la nit abans, així al matí no perdo temps. Després vaig a la cuina i esmorzo tranquil. Menjo pa amb melmelada i bec un got de llet o un cafè. A vegades menjo una poma. Miro el mòbil i llegeixo les notícies del dia. Després d'esmorzar, agafo la bossa, les claus i el carnet del metro. Surto de casa i vaig a la feina caminant o amb metro. Pel camí veig els veïns i saludo la gent del barri. M'agrada la meva rutina del matí. M'ajuda a començar el dia amb energia. Quan faig la mateixa rutina cada dia, no m'oblido de res i arribo content a tot arreu.",
         "vocab": [
           "matí",
           "llevar-se",
           "rentar-se",
           "esmorzar",
-          "escola",
+          "feina",
           "energia"
         ],
         "vocab_ampliat": {
@@ -44,14 +44,14 @@
             "pa",
             "llet",
             "poma",
-            "mare",
-            "motxilla",
-            "llibre",
+            "cafè",
+            "bossa",
             "claus",
-            "escola",
-            "amics",
+            "metro",
+            "feina",
+            "veïns",
+            "barri",
             "rutina",
-            "dia",
             "energia"
           ],
           "verbs": [
@@ -64,11 +64,11 @@
             "esmorzar",
             "menjar",
             "beure",
-            "preparar",
-            "parlar",
-            "agafar",
             "mirar",
+            "llegir",
+            "agafar",
             "veure",
+            "saludar",
             "agradar",
             "ajudar",
             "començar",
@@ -116,8 +116,8 @@
           ],
           "exemples": [
             "Em llevo a les set",
-            "Em rento la cara",
-            "Em vesteixo"
+            "Em rento la cara amb aigua freda",
+            "Després d'esmorzar, agafo les claus"
           ],
           "error_comu": "No diguis 'llevo me', diguis 'em llevo'. El pronom va abans.",
           "errors_frequents": [
@@ -160,9 +160,9 @@
           {
             "q": "Què fa la persona al matí?",
             "opcions": [
-              "Es lleva i va a l'escola",
+              "Es lleva, esmorza i va a la feina",
               "Va a dormir",
-              "Juga a futbol"
+              "Mira la tele tot el matí"
             ],
             "correcta": 0
           }
@@ -180,7 +180,7 @@
         "topic": "La Meva Família",
         "topic_cat": "la meva família",
         "level": "A1",
-        "lectura": "M'encanta la meva família. La meva mare es diu Marta. És amable i cuina molt bé. El meu pare es diu Joan. És divertit i sempre explica acudits. Tinc un germà petit que es diu Pau. Juguem junts cada tarda. Vivim junts en una casa petita amb un jardí. Al jardí tenim flors i una taula. Al vespre, sopem junts a la cuina. Parlem del dia. La meva mare em pregunta què he après. El meu pare em pregunta com m'ha anat. Després del sopar, mirem una mica la tele. La meva família és molt important per a mi. M'ajuden quan estic trist. M'ajuden amb els deures. Quan estic amb ells, em sento segur i feliç.",
+        "lectura": "Estimo molt la meva família. La meva mare es diu Marta. És amable i cuina molt bé. El meu pare es diu Joan. És divertit i sempre explica històries de la seva joventut. Tinc un germà que es diu Pau. Viu a la mateixa ciutat i ens veiem sovint. Els meus pares viuen en una casa petita amb un jardí. Al jardí tenim flors i una taula gran. Cada diumenge dinem o sopem junts a la cuina o al jardí. Al vespre, parlem del dia, de la feina i dels viatges. La meva mare em pregunta com va tot. El meu pare em pregunta pels meus plans. Després del sopar, riem i prenem un cafè tranquil. La meva família és molt important per a mi. M'ajuden quan estic trist o tinc un problema. Quan estic amb ells, em sento segur i feliç.",
         "vocab": [
           "família",
           "mare",
@@ -203,24 +203,24 @@
             "cuina",
             "dia",
             "sopar",
-            "tele",
-            "deures"
+            "ciutat",
+            "feina"
           ],
           "verbs": [
-            "encantar",
+            "estimar",
             "dir-se",
             "cuinar",
             "explicar",
-            "jugar",
             "viure",
+            "veure",
             "tenir",
             "sopar",
             "parlar",
             "preguntar",
-            "aprendre",
-            "mirar",
             "ajudar",
-            "sentir-se"
+            "sentir-se",
+            "visitar",
+            "riure"
           ],
           "adjectius": [
             "amable",
@@ -232,7 +232,7 @@
             "feliç"
           ],
           "expressions": [
-            "cada tarda",
+            "cada diumenge",
             "al vespre",
             "després del sopar",
             "per a mi",
@@ -266,7 +266,7 @@
           "exemples": [
             "La meva mare es diu Marta",
             "El meu pare es diu Joan",
-            "La meva família és important"
+            "La meva família és molt important per a mi"
           ],
           "error_comu": "No diguis 'el meva mare', diguis 'la meva mare'. Mare és femení.",
           "errors_frequents": [
@@ -310,8 +310,8 @@
             "q": "Qui hi ha a la família?",
             "opcions": [
               "Mare, pare i germà",
-              "Només amics",
-              "Només mestres"
+              "Només companys de feina",
+              "Només veïns"
             ],
             "correcta": 0
           }
@@ -322,35 +322,35 @@
       },
       {
         "id": 3,
-        "name": "La Meva Escola",
-        "topic": "La Meva Escola",
-        "topic_cat": "la meva escola",
+        "name": "El Meu Curs de Català",
+        "topic": "El Meu Curs de Català",
+        "topic_cat": "el meu curs de català",
         "level": "A1",
-        "lectura": "La meva escola és gran i bonica. Té moltes classes, una biblioteca i un pati molt gran. Vaig a l'escola cada dia de dilluns a divendres. La meva mestra es diu Anna. És amable i pacient. Ens ensenya català, mates i ciències. A classe, llegeixo llibres i escric al quadern. M'agrada molt quan llegim contes. Al pati, jugo amb els meus amics. Juguem a futbol i a pilla-pilla. A l'hora del pati, mengem un entrepà. Després tornem a classe. M'agrada la meva escola perquè aprenc coses noves cada dia. També tinc molts amics. L'escola és el meu segon lloc preferit després de casa meva.",
+        "lectura": "El meu curs de català és en un centre del barri. El centre és gran i bonic. Té aules, una biblioteca i una cafeteria petita. Vaig al curs cada setmana, el dilluns i el dimecres a la tarda. La meva professora es diu Anna. És amable i pacient. Ens ensenya català amb exemples de la vida real: el mercat, la feina i un viatge. A classe, llegeixo textos curts i escric al quadern. M'agrada molt quan parlem en parelles i practiquem converses noves. A la pausa, prenc un cafè amb els companys. Després de la pausa tornem a classe. M'agrada el meu curs perquè aprenc paraules noves cada setmana. També tinc bons companys de molts llocs. És el meu lloc preferit per aprendre català i conèixer gent del barri.",
         "vocab": [
-          "escola",
-          "mestra",
+          "curs",
+          "professora",
           "classe",
-          "llibre",
-          "pati",
-          "amic"
+          "quadern",
+          "company",
+          "català"
         ],
         "vocab_ampliat": {
           "noms": [
-            "escola",
-            "classes",
+            "curs",
+            "centre",
+            "barri",
+            "aula",
             "biblioteca",
-            "pati",
-            "mestra",
+            "cafeteria",
+            "professora",
             "català",
-            "mates",
-            "ciències",
+            "mercat",
+            "feina",
+            "viatge",
             "quadern",
-            "llibre",
-            "conte",
-            "amic",
-            "futbol",
-            "entrepà"
+            "text",
+            "company"
           ],
           "verbs": [
             "ser",
@@ -361,8 +361,8 @@
             "llegir",
             "escriure",
             "agradar",
-            "jugar",
-            "menjar",
+            "parlar",
+            "prendre",
             "tornar",
             "aprendre"
           ],
@@ -373,22 +373,22 @@
             "pacient",
             "nou",
             "preferit",
-            "segon"
+            "curt"
           ],
           "expressions": [
-            "cada dia",
-            "de dilluns a divendres",
+            "cada setmana",
             "a classe",
-            "al pati",
-            "a l'hora de dinar"
+            "en parelles",
+            "a la pausa",
+            "després de la pausa"
           ]
         },
         "gramatica": {
           "titol": "Present - Ser i tenir",
-          "que_aprens": "Aprendràs ser i tenir, i l'apòstrof de l'escola.",
-          "regla": "Ser per descriure: L'escola és gran. Tenir per posseir: Tinc molts amics. Jo sóc, tu ets, ell és.",
-          "ortografia": "S'escriu l'escola, amb apòstrof, perquè escola comença per vocal. Mai el escola. I és porta accent: és, no es. És = verb ser. Es = pronom.",
-          "pronuncia": "L'escola es diu /ləskɔlə/. La l' sona junt. És es diu /es/, amb e tancada. No diguis /ès/ oberta.",
+          "que_aprens": "Aprendràs ser i tenir, i l'apòstrof de l'aula.",
+          "regla": "Ser per descriure: El centre és gran. Tenir per posseir: Tinc bons companys. Jo sóc, tu ets, ell és.",
+          "ortografia": "S'escriu l'aula, amb apòstrof, perquè aula comença per vocal. Mai la aula. I és porta accent: és, no es. És = verb ser. Es = pronom.",
+          "pronuncia": "L'aula es diu /lawlə/. La l' sona junt. És es diu /es/, amb e tancada. No diguis /ès/ oberta.",
           "taula": [
             [
               "Jo",
@@ -408,24 +408,24 @@
             ]
           ],
           "exemples": [
-            "La meva escola és gran",
-            "Tinc molts amics",
-            "La mestra és amable"
+            "El meu curs de català és en un centre del barri",
+            "Tinc bons companys",
+            "La professora és amable"
           ],
-          "error_comu": "No diguis 'la escola és té gran', diguis 'l'escola és gran'.",
+          "error_comu": "No diguis 'el curs és té gran', diguis 'el curs és en un centre gran'.",
           "errors_frequents": [
-            "No diguis 'el escola', diguis \"l'escola\"",
+            "No diguis 'la aula', diguis \"l'aula\"",
             "No diguis 'es gran' sense accent, diguis 'és gran'",
             "No diguis 'tinc és gran', diguis 'és gran'"
           ],
-          "practica": "Completa: La meva escola ___ gran. (ser) - Resposta: és",
+          "practica": "Completa: El centre ___ gran. (ser) - Resposta: és",
           "mini_quiz": [
             {
-              "q": "Com s'escriu 'el escola'?",
+              "q": "Com s'escriu 'la aula'?",
               "opcions": [
-                "L'escola",
-                "El escola",
-                "La escola"
+                "L'aula",
+                "La aula",
+                "El aula"
               ],
               "correcta": 0
             },
@@ -439,7 +439,7 @@
               "correcta": 0
             },
             {
-              "q": "Tinc molts amics és...",
+              "q": "Tinc bons companys és...",
               "opcions": [
                 "Tenir",
                 "Ser",
@@ -451,11 +451,11 @@
         },
         "preguntes": [
           {
-            "q": "Què fas a l'escola?",
+            "q": "Què fas al curs de català?",
             "opcions": [
-              "Aprendre i jugar amb amics",
+              "Aprendre català i parlar amb companys",
               "Dormir tot el dia",
-              "Cuinar"
+              "Cuinar per a tothom"
             ],
             "correcta": 0
           }
@@ -470,7 +470,7 @@
         "topic": "La Meva Casa",
         "topic_cat": "la meva casa",
         "level": "A1",
-        "lectura": "La meva casa és petita però bonica. Té una cuina, un menjador, un bany i dues habitacions. A la cuina, la meva mare cuina el dinar. Al menjador, tenim un sofà i una tele. A la meva habitació, tinc un llit, una taula, una cadira i una finestra gran. A la taula faig els deures. M'agrada molt la meva finestra. Per la finestra puc veure el parc i els arbres. Al matí, el sol entra per la finestra. A casa, descanso, llegeixo contes i jugo amb el meu germà. A la nit, sopem junts i parlem. La meva casa és el meu lloc preferit. És un lloc tranquil. Quan sóc a casa, em sento segur.",
+        "lectura": "La meva casa és petita però bonica. Té una cuina, un menjador, un bany i dues habitacions. A la cuina, cuino el dinar i preparo el cafè del matí. Al menjador, tenim un sofà, una taula i una tele. A la meva habitació, tinc un llit, una taula, una cadira i una finestra gran. A la taula treballo, llegeixo i escric correus. M'agrada molt la meva finestra. Per la finestra puc veure el parc i els arbres del carrer. Al matí, el sol entra per la finestra i la casa és clara. A casa, descanso, llegeixo llibres i rebo els meus amics el cap de setmana. A la nit, sopem junts i parlem tranquil·lament. La meva casa és el meu lloc preferit. És un lloc tranquil. Quan sóc a casa, em sento segur i bé.",
         "vocab": [
           "casa",
           "cuina",
@@ -496,8 +496,8 @@
             "parc",
             "arbres",
             "sol",
-            "conte",
-            "germà",
+            "llibre",
+            "amics",
             "lloc"
           ],
           "verbs": [
@@ -506,7 +506,7 @@
             "cuinar",
             "descansar",
             "llegir",
-            "jugar",
+            "treballar",
             "sopar",
             "parlar",
             "sentir-se",
@@ -555,7 +555,7 @@
           "exemples": [
             "Té una cuina, un menjador i dues habitacions",
             "A la meva habitació, tinc un llit",
-            "A casa, descanso"
+            "A casa, descanso i llegeixo"
           ],
           "error_comu": "No diguis 'a la casa és una cuina', diguis 'a la casa hi ha una cuina'.",
           "errors_frequents": [
@@ -599,8 +599,8 @@
             "q": "Què hi ha a la casa?",
             "opcions": [
               "Cuina, menjador i habitacions",
-              "Una escola i una botiga",
-              "Una platja"
+              "Un mercat i una botiga",
+              "Una platja i un port"
             ],
             "correcta": 0
           }
@@ -616,11 +616,11 @@
         "topic": "Els Meus Amics",
         "topic_cat": "els meus amics",
         "level": "A1",
-        "lectura": "Tinc bons amics. Els meus millors amics són la Marta i en Biel. Juguem junts al parc cada tarda. Juguem a futbol, correm i saltem. A vegades juguem a amagar-nos. Quan estic trist, els meus amics m'ajuden. Em pregunten què em passa. M'escolten. Quan ells estan tristos, jo els ajudo. Els dic que tot anirà bé. Compartim les coses i els llapis. No ens barallem gaire. Riem molt junts. A l'escola, seiem junts. A l'hora del pati, mengem junts. Un bon amic escolta i ajuda. Un bon amic no es riu de tu. Estic molt content amb els meus amics. Amb ells, mai m'avorreixo.",
+        "lectura": "Tinc bons amics. Els meus millors amics són la Marta i en Biel. Quedem cada setmana després de la feina. A vegades passegem pel parc o per la ciutat. A vegades prenem un cafè, sopem junts o fem esport. Quan estic trist, els meus amics m'ajuden. Em pregunten què em passa i m'escolten amb calma. Quan ells estan tristos, jo els ajudo. Els dic que tot anirà bé. Compartim temps, converses i també les coses importants de la vida. Si algú canvia de casa, ens ajudem amb les caixes. Riem molt junts i parlem de tot. Ens enviem missatges durant la setmana. Un bon amic escolta i ajuda. Un bon amic no es riu de tu. Estic molt content amb els meus amics. Amb ells, mai m'avorreixo i sempre aprenc alguna cosa nova.",
         "vocab": [
           "amic",
-          "jugar",
           "parc",
+          "quedar",
           "compartir",
           "ajudar",
           "riure"
@@ -630,26 +630,26 @@
             "amic",
             "parc",
             "tarda",
-            "futbol",
-            "coses",
-            "llapis",
-            "escola",
-            "pati"
+            "cafè",
+            "sopar",
+            "ciutat",
+            "feina",
+            "missatge"
           ],
           "verbs": [
             "tenir",
-            "jugar",
+            "quedar",
+            "passejar",
             "córrer",
-            "saltar",
             "ajudar",
             "preguntar",
             "escoltar",
             "dir",
             "compartir",
-            "barallar-se",
             "riure",
             "seure",
             "menjar",
+            "parlar",
             "avorrir-se"
           ],
           "adjectius": [
@@ -659,75 +659,75 @@
             "content"
           ],
           "expressions": [
-            "cada tarda",
+            "cada setmana",
             "a vegades",
-            "a l'escola",
-            "a l'hora de dinar",
+            "al parc",
             "amb ells",
-            "amb els meus amics"
+            "amb els meus amics",
+            "després de la feina"
           ]
         },
         "gramatica": {
           "titol": "Present - Verbs regulars -ar, -er, -ir",
           "que_aprens": "Aprendràs els verbs en -ar i la s de la 2a persona.",
-          "regla": "Jugar: jo jugo, tu jugues, ell juga. Ajudar igual. Escoltar igual. El jo acaba en -o.",
-          "ortografia": "S'escriu jugues, amb s final, no jugue. I juguem, amb m final, no jugem. La -m de nosaltres és obligatòria. I amagar-nos porta guionet: amagar-nos.",
-          "pronuncia": "Juguem es diu /ʒuɣem/. La g de jugar és suau, /ʒ/, com en francès jour. No diguis /g/ dura com en castellà.",
+          "regla": "Quedar: jo quedo, tu quedes, ell queda, nosaltres quedem. Passejar i escoltar van igual. El jo acaba en -o.",
+          "ortografia": "S'escriu quedes, amb s final, no quede. I quedem, amb m final, no quedam. La -m de nosaltres és obligatòria.",
+          "pronuncia": "Quedem es diu /kəðem/. La e de la primera síl·laba és neutra, molt fluixa.",
           "taula": [
             [
               "Jo",
-              "jugo"
+              "quedo"
             ],
             [
               "Tu",
-              "jugues"
+              "quedes"
             ],
             [
               "Ell",
-              "juga"
+              "queda"
             ],
             [
               "Nosaltres",
-              "juguen / juguem"
+              "quedem"
             ]
           ],
           "exemples": [
-            "Juguem junts al parc",
-            "M'escolten",
-            "Compartim les coses"
+            "Quedem cada setmana després de la feina",
+            "M'escolten amb calma",
+            "Compartim temps i converses"
           ],
-          "error_comu": "No diguis 'jo juga', diguis 'jo jugo'. El jo sempre acaba en -o.",
+          "error_comu": "No diguis 'jo queda', diguis 'jo quedo'. El jo sempre acaba en -o.",
           "errors_frequents": [
-            "No diguis 'jo juga', diguis 'jo jugo'",
-            "No diguis 'tu juga', diguis 'tu jugues'",
-            "No diguis 'nosaltres jugem', diguis 'juguen / juguem'"
+            "No diguis 'jo queda', diguis 'jo quedo'",
+            "No diguis 'tu queda', diguis 'tu quedes'",
+            "No diguis 'nosaltres quedam', diguis 'quedem'"
           ],
-          "practica": "Completa: Jo ___ amb els meus amics. (jugar) - Resposta: jugo",
+          "practica": "Completa: Jo ___ amb els meus amics. (quedar) - Resposta: quedo",
           "mini_quiz": [
             {
-              "q": "Jo jugar és...",
+              "q": "Jo quedar és...",
               "opcions": [
-                "Jugo",
-                "Juga",
-                "Jugues"
+                "Quedo",
+                "Queda",
+                "Quedes"
               ],
               "correcta": 0
             },
             {
-              "q": "Tu jugar és...",
+              "q": "Tu quedar és...",
               "opcions": [
-                "Jugues",
-                "Jugo",
-                "Juga"
+                "Quedes",
+                "Quedo",
+                "Queda"
               ],
               "correcta": 0
             },
             {
-              "q": "La g de jugar sona...",
+              "q": "Nosaltres quedar és...",
               "opcions": [
-                "Suau /ʒ/",
-                "Dura /g/",
-                "Com k"
+                "Quedem",
+                "Quedam",
+                "Queden"
               ],
               "correcta": 0
             }
@@ -750,70 +750,70 @@
       },
       {
         "id": 27,
-        "name": "El Meu Menjar",
-        "topic": "El Meu Menjar",
-        "topic_cat": "el meu menjar",
+        "name": "Al Mercat i a Taula",
+        "topic": "Al Mercat i a Taula",
+        "topic_cat": "al mercat i a taula",
         "level": "A1",
-        "lectura": "M'agrada el menjar saludable. Al matí, menjo fruita i pa amb melmelada. M'agrada molt la poma i el plàtan. Al migdia, menjo arròs amb pollastre i amanida. L'amanida té enciam, tomàquet i pastanaga. Bec aigua cada dia. Bec molts gots d'aigua. No bec gaires begudes amb sucre. Només bec refresc el diumenge. El menjar saludable em dona energia per jugar i estudiar. Quan menjo bé, em sento fort. Quan menjo moltes llaminadures, em sento cansat. Per això trio menjar bé. La meva mare m'ensenya a menjar de tot. Menjar bé és cuidar el meu cos.",
+        "lectura": "M'agrada menjar bé i comprar al mercat del barri. El dissabte compro fruita fresca i verdura de temporada. M'agrada molt la poma, el plàtan, el tomàquet i la pastanaga. També compro pa, formatge i peix per al cap de setmana. Miro els preus i pago amb diners o amb targeta. Al matí, menjo fruita i pa amb tomàquet. Al migdia, cuino arròs amb pollastre i una amanida gran. L'amanida té enciam, tomàquet i pastanaga. Bec aigua cada dia, molts gots d'aigua. No bec gaires begudes amb sucre. Només bec un refresc a vegades, quan surto amb amics. El menjar saludable em dona energia per treballar i fer esport. Quan menjo bé, em sento fort. Quan menjo malament, em sento cansat. Per això trio menjar bé. Menjar bé és cuidar el meu cos i també el meu pressupost.",
         "vocab": [
-          "menjar",
+          "mercat",
           "fruita",
-          "pa",
           "arròs",
           "amanida",
-          "aigua"
+          "aigua",
+          "comprar"
         ],
         "vocab_ampliat": {
           "noms": [
-            "menjar",
+            "mercat",
+            "dissabte",
             "fruita",
-            "pa",
-            "melmelada",
+            "verdura",
             "poma",
             "plàtan",
-            "migdia",
+            "tomàquet",
+            "pastanaga",
+            "pa",
+            "formatge",
+            "peix",
             "arròs",
             "pollastre",
             "amanida",
             "enciam",
-            "tomàquet",
-            "pastanaga",
             "aigua",
             "got",
-            "beguda",
             "sucre",
             "refresc",
-            "diumenge",
             "energia",
-            "llaminadures",
-            "mare",
-            "cos"
+            "cos",
+            "preu",
+            "diners"
           ],
           "verbs": [
             "agradar",
+            "comprar",
             "menjar",
             "beure",
+            "cuinar",
             "donar",
-            "jugar",
-            "estudiar",
             "sentir-se",
             "triar",
-            "ensenyar",
+            "pagar",
             "cuidar"
           ],
           "adjectius": [
             "saludable",
+            "fresc",
             "fort",
-            "cansat",
-            "bo"
+            "cansat"
           ],
           "expressions": [
+            "al mercat",
             "al matí",
             "al migdia",
             "cada dia",
             "per això",
-            "menjar bé",
-            "menjar de tot"
+            "menjar bé"
           ]
         },
         "gramatica": {
@@ -837,7 +837,7 @@
             ]
           ],
           "exemples": [
-            "M'agrada el menjar saludable",
+            "M'agrada menjar bé i comprar al mercat",
             "M'agrada molt la poma",
             "Menjar bé és cuidar el meu cos"
           ],
@@ -883,7 +883,7 @@
             "q": "Quin és el menjar saludable?",
             "opcions": [
               "Fruita, arròs i amanida",
-              "Només llaminadures",
+              "Només refrescos amb sucre",
               "Només patates fregides"
             ],
             "correcta": 0
@@ -901,7 +901,7 @@
         "topic": "La Meva Ciutat",
         "topic_cat": "la meva ciutat",
         "level": "A1",
-        "lectura": "La meva ciutat és bonica. Es diu Girona. Té un parc gran, una biblioteca, un mercat i moltes botigues. Al parc, passejo amb la meva família i jugo amb els meus amics. Hi ha arbres, gronxadors i un llac petit. A la biblioteca, llegeixo llibres i faig els deures. És un lloc tranquil. Al mercat, compro fruita i verdures amb la meva mare. El dissabte, passejo pel centre amb la meva família. Veiem les botigues i mengem un gelat. M'encanta la meva ciutat. És casa meva. Coneixo els carrers. Coneixo els veïns. Quan passejo per la ciutat, em sento feliç.",
+        "lectura": "La meva ciutat és bonica. Es diu Girona. Té un parc gran, una biblioteca, un mercat, un museu i moltes botigues. Al parc, passejo amb els meus amics i faig esport a la tarda. Hi ha arbres, un riu i un pont petit. A la biblioteca, llegeixo llibres i treballo tranquil. És un lloc tranquil i clar. Al mercat, compro fruita i verdures fresques per a la setmana. El dissabte, passejo pel centre amb amics. Veiem les botigues, prenem un cafè i mengem alguna cosa. M'encanta la meva ciutat. És casa meva. Coneixo els carrers, els barris i els veïns. La feina és a prop de casa i hi vaig caminant. Quan passejo per la ciutat al vespre, em sento feliç i molt a gust.",
         "vocab": [
           "ciutat",
           "parc",
@@ -917,29 +917,29 @@
             "biblioteca",
             "mercat",
             "botigues",
-            "família",
             "amics",
             "arbres",
-            "gronxadors",
-            "llac",
+            "riu",
+            "pont",
             "llibre",
-            "deures",
             "lloc",
             "fruita",
             "verdures",
-            "mare",
             "dissabte",
             "centre",
-            "gelat",
+            "museu",
             "carrers",
-            "veïns"
+            "veïns",
+            "barri",
+            "cafè",
+            "feina"
           ],
           "verbs": [
             "ser",
             "dir-se",
             "tenir",
             "passejar",
-            "jugar",
+            "treballar",
             "llegir",
             "fer",
             "comprar",
@@ -987,7 +987,7 @@
           ],
           "exemples": [
             "La meva ciutat és bonica",
-            "Hi ha arbres, gronxadors i un llac",
+            "Hi ha arbres, un riu i un pont petit",
             "És un lloc tranquil"
           ],
           "error_comu": "No diguis 'a la ciutat és un parc', diguis 'a la ciutat hi ha un parc'.",
@@ -1048,12 +1048,12 @@
         "topic": "El Meu Dia",
         "topic_cat": "el meu dia",
         "level": "A1",
-        "lectura": "El meu dia comença al matí. Em llevo, em rento i esmorzo. Després vaig a l'escola caminant. A l'escola, aprenc i jugo. Tinc classes de català, mates i ciències. A l'hora del pati, jugo amb els meus amics. Després de l'escola, torno a casa. Arribo a casa i dinem junts. Després faig els deures a la meva habitació. Quan acabo els deures, jugo al parc amb els meus amics. Al vespre, sopo amb la meva família. Parlem del dia. A la nit, llegeixo un llibre al llit i després dormo. M'agrada el meu dia. Cada dia aprenc una cosa nova. Cada dia és una mica diferent.",
+        "lectura": "El meu dia comença al matí. Em llevo, em rento i esmorzo tranquil a casa. Després vaig a la feina caminant o amb metro. A la feina, treballo amb els meus companys i parlo amb clients. Tinc una pausa per prendre un cafè i descansar una mica. Al migdia, dino a prop de la feina o a casa. Després de la feina, alguns dies vaig al curs de català. Al curs aprenc paraules noves i practico converses. Després del curs torno a casa. Si tinc temps, compro alguna cosa al mercat o passejo pel parc amb amics. Al vespre, sopo amb la meva família o amb el meu company de pis. Parlem del dia. A la nit, llegeixo un llibre al llit i després dormo. M'agrada el meu dia. Cada dia aprenc una cosa nova. Cada dia és una mica diferent.",
         "vocab": [
           "dia",
           "matí",
-          "escola",
-          "deures",
+          "feina",
+          "curs",
           "vespre",
           "nit"
         ],
@@ -1061,15 +1061,15 @@
           "noms": [
             "dia",
             "matí",
-            "escola",
-            "classes",
+            "feina",
+            "company",
             "català",
-            "mates",
-            "ciències",
-            "pati",
+            "curs",
+            "pausa",
+            "cafè",
             "amics",
             "casa",
-            "deures",
+            "mercat",
             "habitació",
             "parc",
             "vespre",
@@ -1085,8 +1085,8 @@
             "rentar-se",
             "esmorzar",
             "anar",
+            "treballar",
             "aprendre",
-            "jugar",
             "tenir",
             "tornar",
             "arribar",
@@ -1105,21 +1105,21 @@
           ],
           "expressions": [
             "al matí",
-            "a l'escola",
-            "a l'hora de dinar",
-            "després de l'escola",
+            "a la feina",
+            "després de la feina",
             "a casa",
             "al vespre",
             "a la nit",
-            "cada dia"
+            "cada dia",
+            "després del curs"
           ]
         },
         "gramatica": {
           "titol": "Present - Verbs reflexius: em llevo, em rento",
-          "que_aprens": "Aprendràs els reflexius i l'apostrofació de l'escola.",
+          "que_aprens": "Aprendràs els reflexius i l'apostrofació de l'aula.",
           "regla": "Amb els verbs reflexius, el pronom va davant del verb: em, et, es, ens, us, es. Jo em llevo. Tu et lleves.",
-          "ortografia": "S'escriu a l'escola, amb apòstrof, perquè escola comença per vocal. Mai a la escola. I em llevo amb espai, no emllevo.",
-          "pronuncia": "Em llevo es diu /əm ʎevu/. L'escola es diu /ləskɔlə/. La l' sona junt, no separada.",
+          "ortografia": "S'escriu a l'aula, amb apòstrof, perquè aula comença per vocal. Mai a la aula. I em llevo amb espai, no emllevo.",
+          "pronuncia": "Em llevo es diu /əm ʎevu/. L'aula es diu /lawlə/. La l' sona junt, no separada.",
           "taula": [
             [
               "Jo",
@@ -1141,12 +1141,12 @@
           "exemples": [
             "Em llevo, em rento i esmorzo",
             "El meu dia comença al matí",
-            "Després vaig a l'escola"
+            "Després vaig a la feina"
           ],
           "error_comu": "No diguis 'llevo me', diguis 'em llevo'. El pronom va abans.",
           "errors_frequents": [
             "No diguis 'llevo me', diguis 'em llevo'",
-            "No diguis 'a la escola', diguis \"a l'escola\"",
+            "No diguis 'a la aula', diguis \"a l'aula\"",
             "No diguis 'em rento me', diguis 'em rento'"
           ],
           "practica": "Completa: Jo ___ a les set. (llevar-se) - Resposta: em llevo",
@@ -1161,11 +1161,11 @@
               "correcta": 0
             },
             {
-              "q": "A + la escola és...",
+              "q": "A + la aula és...",
               "opcions": [
-                "A l'escola",
-                "A la escola",
-                "A el escola"
+                "A l'aula",
+                "A la aula",
+                "A el aula"
               ],
               "correcta": 0
             },
@@ -1182,11 +1182,11 @@
         },
         "preguntes": [
           {
-            "q": "Què fas després de l'escola?",
+            "q": "Què fas després de la feina?",
             "opcions": [
-              "Tornar a casa i fer els deures",
+              "Anar al curs de català o tornar a casa",
               "Dormir al parc",
-              "Anar a la platja"
+              "Anar a la platja cada dia"
             ],
             "correcta": 0
           }
@@ -1195,36 +1195,36 @@
       },
       {
         "id": 32,
-        "name": "El Meu Hobby",
-        "topic": "El Meu Hobby",
-        "topic_cat": "el meu hobby",
+        "name": "La Meva Afició",
+        "topic": "La Meva Afició",
+        "topic_cat": "la meva afició",
         "level": "A1",
-        "lectura": "El meu hobby és dibuixar. Dibuixo cada dia després dels deures. Dibuixo animals, cases, cotxes i la meva família. El meu animal preferit per dibuixar és el gos. Tinc colors, llapis i molt paper. Tinc una capsa plena de colors. Dibuixar em fa molt feliç. Quan dibuixo, em sento tranquil i content. No penso en res més. Només penso en el dibuix. A vegades dibuixo amb el meu germà. Ell dibuixa dinosaures. Jo dibuixo cases. Després pengem els dibuixos a la paret. Vull aprendre a dibuixar millor. El meu hobby és la meva hora preferida del dia. És el meu moment de calma.",
+        "lectura": "La meva afició és dibuixar. Dibuixo a la tarda, després de la feina, o el cap de setmana amb calma. Dibuixo paisatges de la ciutat, el mar, la muntanya i carrers amb gent. El meu lloc preferit per dibuixar és un parc tranquil o una plaça del barri. Tinc colors, llapis, un quadern i molt paper. Tinc una capsa plena de colors i llapis nous. Dibuixar em fa molt feliç. Quan dibuixo, em sento tranquil i content. No penso en la feina ni en els problemes. Només penso en el dibuix i en la llum. A vegades dibuixo amb la meva amiga. Ella fa fotografia i jo dibuixo la mateixa plaça. Després pengem els dibuixos i les fotos a la paret de casa. Vull aprendre a dibuixar millor i fer una petita exposició algun dia. La meva afició és la meva hora preferida del dia. És el meu moment de calma.",
         "vocab": [
-          "hobby",
+          "afició",
           "dibuixar",
-          "color",
+          "colors",
           "paper",
           "feliç",
           "tranquil"
         ],
         "vocab_ampliat": {
           "noms": [
-            "hobby",
-            "dia",
-            "deures",
-            "animals",
-            "cases",
-            "cotxes",
-            "família",
-            "gos",
+            "afició",
+            "tarda",
+            "feina",
+            "paisatge",
+            "ciutat",
+            "mar",
+            "muntanya",
+            "quadern",
             "colors",
             "llapis",
             "paper",
             "capsa",
             "dibuix",
-            "germà",
-            "dinosaurus",
+            "amiga",
+            "fotografia",
             "paret",
             "hora",
             "moment",
@@ -1250,9 +1250,9 @@
           ],
           "expressions": [
             "cada dia",
-            "després dels deures",
+            "després de la feina",
             "a vegades",
-            "amb el meu germà",
+            "amb la meva amiga",
             "a la paret"
           ]
         },
@@ -1278,8 +1278,8 @@
           ],
           "exemples": [
             "Vull aprendre a dibuixar millor",
-            "El meu hobby és dibuixar",
-            "Dibuixo cada dia"
+            "La meva afició és dibuixar",
+            "Dibuixo després de la feina"
           ],
           "error_comu": "No diguis 'vull aprenc', diguis 'vull aprendre'. Després de vull va infinitiu.",
           "errors_frequents": [
@@ -1320,11 +1320,11 @@
         },
         "preguntes": [
           {
-            "q": "Quin és el hobby?",
+            "q": "Quina és l'afició?",
             "opcions": [
               "Dibuixar",
-              "Dormir",
-              "Cuinar"
+              "Dormir tot el dia",
+              "Cuinar per a un restaurant"
             ],
             "correcta": 0
           }
@@ -1337,11 +1337,11 @@
         "topic": "La Meva Mascota",
         "topic_cat": "la meva mascota",
         "level": "A1",
-        "lectura": "Tinc un gos. Es diu Max. En Max és petit i marró. Té les orelles grans i la cua llarga. Cada dia, jugo amb en Max al parc. Li llenço la pilota i ell corre a buscar-la. Li dono aigua neta i menjar cada matí i cada vespre. En Max corre, salta i juga amb mi. Quan torno de l'escola, en Max em ve a saludar. Mou la cua molt content. M'encanta en Max. Una mascota és un amic. Hem de cuidar la nostra mascota cada dia. Hem de donar-li menjar, aigua i amor. També l'hem de portar al veterinari. Cuidar una mascota és una responsabilitat. Però és molt bonic tenir un amic com en Max.",
+        "lectura": "Tinc un gos. Es diu Max. En Max és petit i marró. Té les orelles grans i la cua llarga. Cada dia, passejo amb en Max pel parc al matí i al vespre. Li llenço la pilota i ell corre a buscar-la. Li dono aigua neta i menjar cada matí i cada vespre. En Max corre, salta i juga amb mi una estona. Quan torno de la feina, en Max em ve a saludar a la porta. Mou la cua molt content. M'encanta en Max. Una mascota és un amic i també una responsabilitat. Hem de cuidar la nostra mascota cada dia. Hem de donar-li menjar, aigua, temps i amor. També l'hem de portar al veterinari quan està malalt o per a les vacunes. Cuidar una mascota costa temps i diners. Però és molt bonic tenir un amic com en Max a casa.",
         "vocab": [
           "mascota",
           "gos",
-          "jugar",
+          "passejar",
           "parc",
           "menjar",
           "cuidar"
@@ -1359,7 +1359,7 @@
             "menjar",
             "matí",
             "vespre",
-            "escola",
+            "feina",
             "amic",
             "amor",
             "veterinari",
@@ -1369,7 +1369,7 @@
             "tenir",
             "dir-se",
             "ser",
-            "jugar",
+            "passejar",
             "llençar",
             "córrer",
             "buscar",
@@ -1397,7 +1397,7 @@
             "cada matí",
             "cada vespre",
             "amb mi",
-            "de l'escola"
+            "de la feina"
           ]
         },
         "gramatica": {
@@ -1466,8 +1466,8 @@
           {
             "q": "Què fas amb la teva mascota?",
             "opcions": [
-              "Jugar i cuidar-la",
-              "Deixar-la sola",
+              "Passejar i cuidar-la",
+              "Deixar-la sola tot el dia",
               "No donar-li menjar"
             ],
             "correcta": 0
@@ -1477,35 +1477,35 @@
       },
       {
         "id": 34,
-        "name": "La Meva Mestra",
-        "topic": "La Meva Mestra",
-        "topic_cat": "la meva mestra",
+        "name": "La Meva Professora de Català",
+        "topic": "La Meva Professora de Català",
+        "topic_cat": "la meva professora de català",
         "level": "A1",
-        "lectura": "La meva mestra és amable. Es diu Anna. És alta i té el cabell castany. Ens ensenya a classe cada dia. Ens ensenya català, mates i ciències. Llegeix contes molt bonics. Quan llegeix, tots escoltem en silenci. També ens ajuda amb els deures. Quan no entenc una cosa, m'ho explica una altra vegada amb calma. No s'enfada mai. És molt pacient. A classe, fem jocs, cantem cançons i dibuixem. La mestra ens diu que hem de ser bons amics. M'agrada molt la meva mestra. Aprenc molt amb ella. Gràcies a ella, cada dia sé més paraules.",
+        "lectura": "La meva professora de català és amable. Es diu Anna. És alta i té el cabell castany. Ens ensenya a classe cada setmana, en un centre del barri. Ens ensenya català amb textos i converses de la vida real: la ciutat, la feina i els viatges. Llegeix textos curts i bonics en veu alta. Quan llegeix, tots escoltem en silenci. També ens ajuda amb els exercicis i amb les paraules noves. Quan no entenc una cosa, m'ho explica una altra vegada amb calma. No s'enfada mai. És molt pacient. A classe, fem converses en parelles, escrivim textos curts i parlem de plans i de cultura. La professora ens diu que parlar cada dia és la clau. M'agrada molt la meva professora. Aprenc molt amb ella. Gràcies a ella, cada setmana sé més paraules i parlo amb més confiança.",
         "vocab": [
-          "mestra",
+          "professora",
           "classe",
-          "conte",
+          "text",
           "ajudar",
           "pacient",
           "aprendre"
         ],
         "vocab_ampliat": {
           "noms": [
-            "mestra",
+            "professora",
             "cabell",
             "classe",
             "dia",
             "català",
-            "mates",
-            "ciències",
-            "conte",
-            "deures",
+            "text",
+            "exercici",
             "cosa",
             "calma",
-            "jocs",
-            "cançons",
-            "amic",
+            "conversa",
+            "ciutat",
+            "feina",
+            "viatge",
+            "company",
             "paraules"
           ],
           "verbs": [
@@ -1520,8 +1520,8 @@
             "explicar",
             "enfadar-se",
             "fer",
-            "cantar",
-            "dibuixar",
+            "parlar",
+            "escriure",
             "dir",
             "agradar",
             "aprendre",
@@ -1536,7 +1536,7 @@
             "bo"
           ],
           "expressions": [
-            "cada dia",
+            "cada setmana",
             "a classe",
             "en silenci",
             "una altra vegada",
@@ -1546,10 +1546,10 @@
         },
         "gramatica": {
           "titol": "Quan + present",
-          "que_aprens": "Aprendràs quan + present i la ç de cançons.",
+          "que_aprens": "Aprendràs quan + present i l'accent de gràcies.",
           "regla": "Quan + present per hàbits: Quan llegeix, escoltem. Quan no entenc, m'ho explica.",
-          "ortografia": "S'escriu cançons, amb ç i accent a la o. Cançons, no cansons. I gràcies porta accent: gràcies, no gracies.",
-          "pronuncia": "Cançons es diu /kənsɔns/. La ç sona /s/. Gràcies es diu /ɡɾasiəs/, amb a oberta.",
+          "ortografia": "S'escriu gràcies, amb accent a la a. Gràcies, no gracies. I conversa s'escriu amb s: conversa, no converza.",
+          "pronuncia": "Gràcies es diu /ɡɾasiəs/, amb a oberta. Conversa es diu /kumbɛɾsə/.",
           "taula": [
             [
               "Quan llegeix",
@@ -1560,19 +1560,19 @@
               "m'ho explica"
             ],
             [
-              "Quan cantem",
-              "ens divertim"
+              "Quan parlem",
+              "practiquem"
             ]
           ],
           "exemples": [
             "Quan llegeix, tots escoltem en silenci",
             "Quan no entenc una cosa, m'ho explica",
-            "Cada dia sé més paraules"
+            "Cada setmana sé més paraules"
           ],
           "error_comu": "No diguis 'quan llegeix, escoltarem demà', si és hàbit va en present, no en futur.",
           "errors_frequents": [
             "No diguis 'quan llegeix, escoltarem', diguis 'escoltem'",
-            "No diguis 'cansons', diguis 'cançons'",
+            "No diguis 'converza', diguis 'conversa'",
             "No diguis 'gracies' sense accent, diguis 'gràcies'"
           ],
           "practica": "Completa: Quan no entenc, ella m'ho ___. (explicar) - Resposta: explica",
@@ -1587,11 +1587,11 @@
               "correcta": 0
             },
             {
-              "q": "Cançons s'escriu...",
+              "q": "Conversa s'escriu...",
               "opcions": [
-                "Amb ç: cançons",
-                "Amb s: cansons",
-                "Amb z: canzons"
+                "Amb s: conversa",
+                "Amb z: converza",
+                "Amb ç: converça"
               ],
               "correcta": 0
             },
@@ -1608,11 +1608,11 @@
         },
         "preguntes": [
           {
-            "q": "Què fa la mestra?",
+            "q": "Què fa la professora?",
             "opcions": [
-              "Ensenyar i ajudar",
+              "Ensenyar català i ajudar els alumnes",
               "Dormir a classe",
-              "Jugar a futbol"
+              "Treballar en un mercat"
             ],
             "correcta": 0
           }
@@ -1629,7 +1629,7 @@
         "topic": "La Meva Roba",
         "topic_cat": "la meva roba",
         "level": "A1",
-        "lectura": "Avui porto una samarreta blava i uns pantalons negres. Porto sabates blanques i uns mitjons blaus. M'agrada molt la roba blava. A l'hivern, porto una jaqueta calenta i una bufanda. Fa fred i necessito anar calent. A l'estiu, porto una samarreta curta, uns pantalons curts i un barret. Fa calor i necessito anar fresc. Trio la roba al matí. A vegades la meva mare m'ajuda. M'agrada la roba neta i còmoda. No m'agrada la roba que pica. Em vesteixo jo sol. Primer em poso la roba interior, després els pantalons i després la samarreta. Al final em poso les sabates. Vestir-se sol és ser gran.",
+        "lectura": "Avui porto una samarreta blava i uns pantalons negres. Porto sabates blanques i uns mitjons blaus. M'agrada molt la roba blava, neta i còmoda. A l'hivern, porto una jaqueta calenta, una bufanda i sabates tancades. Fa fred i necessito anar calent pel carrer i al metro. A l'estiu, porto una samarreta curta, uns pantalons curts i un barret. Fa calor i necessito anar fresc. Trio la roba al matí segons el temps i el dia que tinc. Per a la feina trio roba neta i una mica elegant. A vegades compro roba nova en una botiga del barri i miro bé el preu. No m'agrada la roba que pica ni la roba molt cara. Em vesteixo per sortir de casa. Primer em poso la roba, després la jaqueta si fa fred. Al final em poso les sabates i agafo la bossa.",
         "vocab": [
           "roba",
           "samarreta",
@@ -1651,8 +1651,8 @@
             "estiu",
             "barret",
             "matí",
-            "mare",
-            "roba interior"
+            "botiga",
+            "feina"
           ],
           "verbs": [
             "portar",
@@ -1661,7 +1661,7 @@
             "necessitar",
             "anar",
             "triar",
-            "ajudar",
+            "comprar",
             "vestir-se",
             "posar-se"
           ],
@@ -1674,8 +1674,8 @@
             "fresc",
             "net",
             "còmode",
-            "sol",
-            "gran"
+            "nou",
+            "elegant"
           ],
           "expressions": [
             "avui",
@@ -1683,7 +1683,7 @@
             "a l'estiu",
             "al matí",
             "a vegades",
-            "jo sol",
+            "per a la feina",
             "al final"
           ]
         },
@@ -1704,13 +1704,13 @@
             ],
             [
               "Vestir-se",
-              "Em vesteixo jo sol"
+              "Em vesteixo per sortir de casa"
             ]
           ],
           "exemples": [
             "Avui porto una samarreta blava",
             "Em poso les sabates",
-            "Em vesteixo jo sol"
+            "Em vesteixo per anar a la feina"
           ],
           "error_comu": "No diguis 'porto me les sabates', diguis 'em poso les sabates'.",
           "errors_frequents": [
@@ -1755,7 +1755,7 @@
             "opcions": [
               "Samarreta blava i pantalons negres",
               "Pijama",
-              "Banyador"
+              "Banyador i tovallola"
             ],
             "correcta": 0
           }
@@ -1770,7 +1770,7 @@
         "topic": "El Meu Cos",
         "topic_cat": "el meu cos",
         "level": "A1",
-        "lectura": "El meu cos és important. Tinc dues mans, dos peus, dos ulls, dues orelles, un nas i una boca. Amb les mans, escric i dibuixo. Amb els peus, corro i salto. Amb els ulls, veig els llibres i els meus amics. Amb les orelles, escolto la mestra. Em rento les mans cada dia, abans de menjar i després de jugar. Em dutxo i em rento les dents. Corro al parc amb els meus amics. Menjo menjar saludable. Dormo vuit hores cada nit. Quan cuido el meu cos, em sento fort i feliç. Quan no dormo bé, em sento cansat. Per això cuido el meu cos cada dia. El meu cos és el meu tresor.",
+        "lectura": "El meu cos és important i la meva salut també. Tinc dues mans, dos peus, dos ulls, dues orelles, un nas i una boca. Amb les mans, escric, treballo i cuino. Amb els peus, camino per la ciutat i corro al parc. Amb els ulls, veig els llibres, la pantalla i els meus amics. Amb les orelles, escolto música i les converses de la gent. Em rento les mans cada dia, abans de menjar i després del metro. Em dutxo cada matí i em rento les dents. Faig esport al parc o camino una hora amb amics. Menjo menjar saludable i bec aigua. Dormo set o vuit hores cada nit. Quan cuido el meu cos, em sento fort i feliç. Quan no dormo bé, em sento cansat i treballo pitjor. Per això cuido el meu cos cada dia, amb calma i sense presses.",
         "vocab": [
           "cos",
           "mans",
@@ -1789,31 +1789,31 @@
             "nas",
             "boca",
             "llibre",
-            "amic",
-            "mestra",
+            "música",
+            "conversa",
             "dia",
             "parc",
             "menjar",
             "nit",
             "hores",
-            "tresor"
+            "salut"
           ],
           "verbs": [
             "ser",
             "tenir",
             "escriure",
-            "dibuixar",
+            "treballar",
+            "caminar",
             "córrer",
-            "saltar",
             "veure",
             "escoltar",
             "rentar-se",
             "menjar",
-            "jugar",
             "dutxar-se",
             "dormir",
             "cuidar",
-            "sentir-se"
+            "sentir-se",
+            "fer"
           ],
           "adjectius": [
             "important",
@@ -1825,7 +1825,7 @@
           "expressions": [
             "cada dia",
             "abans de menjar",
-            "després de jugar",
+            "després del metro",
             "al parc",
             "cada nit",
             "per això"
@@ -1852,8 +1852,8 @@
             ]
           ],
           "exemples": [
-            "Amb les mans, escric i dibuixo",
-            "Amb els peus, corro i salto",
+            "Amb les mans, escric i treballo",
+            "Amb els peus, camino i corro",
             "Amb els ulls, veig els llibres"
           ],
           "error_comu": "No diguis 'amb les mans, escric amb elles'. Només cal dir-ho un cop.",
@@ -1912,14 +1912,14 @@
         "topic": "La Meva Setmana",
         "topic_cat": "la meva setmana",
         "level": "A1",
-        "lectura": "La meva setmana té set dies. Són dilluns, dimarts, dimecres, dijous, divendres, dissabte i diumenge. De dilluns a divendres, vaig a l'escola. A l'escola aprenc i jugo. El dilluns tinc català. El dimarts tinc mates. El divendres tinc educació física. El dissabte no vaig a l'escola. El dissabte jugo amb els meus amics al parc. A vegades anem a la platja. El diumenge descanso amb la meva família. Mengem junts i passegem. Cada dia és diferent. El que més m'agrada és el dissabte. És el meu dia per jugar i descansar. El diumenge a la nit, preparo la motxilla per dilluns. Així comença una altra setmana.",
+        "lectura": "La meva setmana té set dies. Són dilluns, dimarts, dimecres, dijous, divendres, dissabte i diumenge. De dilluns a divendres, vaig a la feina al matí. El dilluns tinc una reunió amb els companys. El dimarts i el dijous tinc curs de català a la tarda. El dimecres faig esport o passejo pel parc. El divendres, després de la feina, quedo amb amics per sopar. El dissabte no treballo. El dissabte vaig al mercat, compro menjar per a la setmana i passejo pel centre. A vegades anem a la platja si fa bon temps. El diumenge descanso amb la meva família. Mengem junts i passegem sense presses. Cada dia és diferent. El meu dia preferit és el dissabte, per descansar i veure amics. El diumenge a la nit, preparo la bossa i la roba per dilluns. Així comença una altra setmana tranquil·la.",
         "vocab": [
           "setmana",
           "dilluns",
           "divendres",
           "dissabte",
           "diumenge",
-          "escola"
+          "feina"
         ],
         "vocab_ampliat": {
           "noms": [
@@ -1932,23 +1932,23 @@
             "divendres",
             "dissabte",
             "diumenge",
-            "escola",
+            "feina",
             "català",
-            "mates",
-            "educació física",
+            "curs",
+            "esport",
             "amics",
-            "parc",
+            "mercat",
             "platja",
             "família",
-            "motxilla",
+            "bossa",
             "nit"
           ],
           "verbs": [
             "tenir",
             "ser",
             "anar",
+            "treballar",
             "aprendre",
-            "jugar",
             "descansar",
             "menjar",
             "passejar",
@@ -1964,8 +1964,8 @@
             "de dilluns a divendres",
             "el dissabte",
             "el diumenge",
-            "a l'escola",
-            "al parc",
+            "a la feina",
+            "al mercat",
             "a la platja",
             "amb la meva família",
             "a la nit"
@@ -1974,27 +1974,27 @@
         "gramatica": {
           "titol": "Els dies de la setmana",
           "que_aprens": "Aprendràs els dies i que van amb el, no amb en.",
-          "regla": "Els dies van amb 'el': El dilluns tinc català. El dissabte jugo. Sense preposició 'en'.",
+          "regla": "Els dies van amb 'el': El dilluns tinc feina. El dissabte descanso. Sense preposició 'en'.",
           "ortografia": "S'escriu dimecres, amb c, no dimercres. I dissabte amb ss: dissabte. I diumenge amb g: diumenge, no diumenje.",
           "pronuncia": "Dimecres es diu /diməkɾəs/. Diumenge es diu /diwməɲʒə/, amb ny /ɲ/ com en català ny. No diguis /diumenje/.",
           "taula": [
             [
               "El dilluns",
-              "tinc català"
+              "tinc feina"
             ],
             [
               "El dimarts",
-              "tinc mates"
+              "tinc curs de català"
             ],
             [
               "El dissabte",
-              "jugo al parc"
+              "vaig al mercat"
             ]
           ],
           "exemples": [
-            "De dilluns a divendres, vaig a l'escola",
-            "El dilluns tinc català",
-            "El dissabte jugo amb els meus amics"
+            "De dilluns a divendres, vaig a la feina",
+            "El dimarts tinc curs de català",
+            "El dissabte vaig al mercat amb amics"
           ],
           "error_comu": "No diguis 'en dilluns', diguis 'el dilluns'. En català no va 'en'.",
           "errors_frequents": [
@@ -2035,7 +2035,7 @@
         },
         "preguntes": [
           {
-            "q": "Quan vas a l'escola?",
+            "q": "Quan vas a la feina?",
             "opcions": [
               "De dilluns a divendres",
               "Només el diumenge",
@@ -2050,45 +2050,45 @@
       },
       {
         "id": 48,
-        "name": "Les Meves Joguines",
-        "topic": "Les Meves Joguines",
-        "topic_cat": "les meves coses",
+        "name": "Compartir i Endreçar",
+        "topic": "Compartir i Endreçar",
+        "topic_cat": "compartir i endreçar",
         "level": "A1",
-        "lectura": "Tinc moltes coses. Tinc una pilota vermella, un cotxe blau, un puzle i un peluix. El meu peluix és un os. Es diu Tom. Dormo amb en Tom cada nit. Jugo amb el meu germà cada tarda. Compartim les coses. Jo jugo amb la pilota i ell juga amb el cotxe. Després canviem. És més divertit compartir. Després de jugar, posem les coses a la capsa. La pilota va a la capsa gran. El cotxe va a la capsa petita. És bo compartir. És bo endreçar. Quan tot està endreçat, la meva mare està contenta. Jugar amb coses és divertit. Però jugar i després endreçar és ser responsable.",
+        "lectura": "Visc en un pis compartit amb un company. Tenim moltes coses a casa: llibres, roba, coses de cuina i una taula gran per treballar i sopar. Compartim la cuina, el bany i les despeses del pis. Cada setmana cuinem junts algunes nits i parlem del dia. És més divertit i més barat compartir. Després de cuinar, netegem la cuina i posem cada cosa al seu lloc. Els llibres van a la capsa blava o a l'armari. La roba neta va a l'armari de cada habitació. Les coses petites van a la capsa vermella de l'entrada. És bo compartir. És bo endreçar. Quan tot està endreçat, el pis és tranquil i el meu company està content. Viure amb altres persones és bonic, però cal respectar els espais. Compartir i endreçar és ser responsable i cuidar la casa de tots.",
         "vocab": [
           "coses",
-          "pilota",
-          "cotxe",
-          "puzle",
+          "pis",
           "compartir",
-          "capsa"
+          "endreçar",
+          "capsa",
+          "armari"
         ],
         "vocab_ampliat": {
           "noms": [
             "coses",
-            "pilota",
-            "cotxe",
-            "puzle",
-            "peluix",
-            "os",
-            "nit",
-            "germà",
-            "tarda",
+            "pis",
+            "cuina",
+            "llibre",
+            "roba",
             "capsa",
-            "mare"
+            "armari",
+            "company",
+            "tarda",
+            "taula",
+            "despeses"
           ],
           "verbs": [
             "tenir",
             "ser",
-            "dir-se",
-            "dormir",
-            "jugar",
+            "viure",
             "compartir",
             "canviar",
             "posar",
             "anar",
             "endreçar",
-            "estar"
+            "estar",
+            "netejar",
+            "cuinar"
           ],
           "adjectius": [
             "vermell",
@@ -2101,19 +2101,19 @@
             "responsable"
           ],
           "expressions": [
-            "cada nit",
-            "cada tarda",
-            "amb el meu germà",
-            "després de jugar",
-            "a la capsa"
+            "cada setmana",
+            "amb el meu company",
+            "després de cuinar",
+            "a la capsa",
+            "a casa"
           ]
         },
         "gramatica": {
           "titol": "És bo + infinitiu",
-          "que_aprens": "Aprendràs és bo + infinitiu i la tx de cotxe.",
+          "que_aprens": "Aprendràs és bo + infinitiu i la ç d'endreçar.",
           "regla": "És bo + infinitiu: És bo compartir. És bo endreçar. No canvia el verb.",
-          "ortografia": "S'escriu cotxe, amb tx, no coche. En català, tx sona /tʃ/, com ch en castellà. I coses s'escriu amb g: coses, no yoguines.",
-          "pronuncia": "Cotxe es diu /kotʃə/. La tx sona /tʃ/. Joguines es diu /ʒuɣinəs/, amb g suau /ʒ/.",
+          "ortografia": "S'escriu endreçar, amb ç, no endresar. I capsa s'escriu amb ps: capsa, no caixa ni capza.",
+          "pronuncia": "Endreçar es diu /əndɾəsa/. La ç sona /s/. Capsa es diu /kapsə/.",
           "taula": [
             [
               "És bo",
@@ -2125,19 +2125,19 @@
             ],
             [
               "És divertit",
-              "jugar"
+              "cuinar junts"
             ]
           ],
           "exemples": [
             "És més divertit compartir",
-            "És bo compartir",
-            "És bo endreçar"
+            "És bo compartir les despeses",
+            "És bo endreçar la cuina"
           ],
           "error_comu": "No diguis 'és bo compartim', diguis 'és bo compartir'. Després d'és bo va infinitiu.",
           "errors_frequents": [
             "No diguis 'és bo compartim', diguis 'és bo compartir'",
-            "No diguis 'coche', diguis 'cotxe'",
-            "No diguis 'yoguines', diguis 'coses'"
+            "No diguis 'endresar', diguis 'endreçar'",
+            "No diguis 'capza', diguis 'capsa'"
           ],
           "practica": "Completa: És bo ___. (compartir) - Resposta: compartir",
           "mini_quiz": [
@@ -2151,20 +2151,20 @@
               "correcta": 0
             },
             {
-              "q": "Cotxe s'escriu...",
+              "q": "Endreçar s'escriu...",
               "opcions": [
-                "Amb tx: cotxe",
-                "Amb ch: coche",
-                "Amb x: coxe"
+                "Amb ç: endreçar",
+                "Amb s: endresar",
+                "Amb z: endrezar"
               ],
               "correcta": 0
             },
             {
-              "q": "Joguines s'escriu...",
+              "q": "Capsa s'escriu...",
               "opcions": [
-                "Amb g: coses",
-                "Amb y: yoguines",
-                "Amb j: yoguines"
+                "Amb ps: capsa",
+                "Amb z: capza",
+                "Amb x: caxa"
               ],
               "correcta": 0
             }
@@ -2172,11 +2172,11 @@
         },
         "preguntes": [
           {
-            "q": "Què fas després de jugar?",
+            "q": "Què fas després de cuinar?",
             "opcions": [
-              "Posar les coses a la capsa",
-              "Deixar-les a terra",
-              "Llençar-les"
+              "Netejar i endreçar la cuina",
+              "Deixar-ho tot brut",
+              "Llençar les coses"
             ],
             "correcta": 0
           }
@@ -2193,7 +2193,7 @@
         "topic": "Hàbits Diaris",
         "topic_cat": "els hàbits diaris",
         "level": "A2",
-        "lectura": "Els teus hàbits fan el teu dia. Si et lleves d'hora, tens més temps per fer les coses amb calma. No has de córrer. Si fas una llista petita la nit abans, al matí ja saps què has de fer. No t'oblides de res. Els bons hàbits són accions petites que repeteixes cada dia. No cal que siguin grans. Beure un got d'aigua al matí. Llegir deu minuts abans de dormir. Preparar la motxilla. Fer el llit. Són coses petites, però si les fas cada dia, et canvien la vida. No necessites un dia perfecte. Necessites una rutina senzilla que puguis seguir. Quan falles un dia, no passa res. L'endemà tornes. El secret no és ser perfecte. El secret és no deixar-ho. Els hàbits petits, repetits cada dia, et fan més fort, més tranquil i més constant.",
+        "lectura": "Els teus hàbits fan el teu dia. Si et lleves d'hora, tens més temps per fer les coses amb calma. No has de córrer. Si fas una llista petita la nit abans, al matí ja saps què has de fer. No t'oblides de res. Els bons hàbits són accions petites que repeteixes cada dia. No cal que siguin grans. Beure un got d'aigua al matí. Llegir deu minuts abans de dormir. Deixar la bossa preparada. Fer el llit. Són coses petites, però si les fas cada dia, et canvien la vida. No necessites un dia perfecte. Necessites una rutina senzilla que puguis seguir. Quan falles un dia, no passa res. L'endemà tornes. El secret no és ser perfecte. El secret és no deixar-ho. Els hàbits petits, repetits cada dia, et fan més fort, més tranquil i més constant.",
         "vocab": [
           "hàbit",
           "rutina",
@@ -2213,7 +2213,7 @@
             "aigua",
             "matí",
             "minuts",
-            "motxilla",
+            "bossa",
             "llit",
             "coses",
             "vida",
@@ -3344,7 +3344,7 @@
         "topic": "La Por",
         "topic_cat": "la por",
         "level": "A2",
-        "lectura": "La por és normal. Tothom sent por. Por de parlar en públic, por de fallar, por de l'examen, por de fer el ridícul. Tothom, fins i tot la gent valenta, sent por. La por no vol dir que t'aturis. Vol dir que respiris i facis un pas petit. Respira fondo. Compta fins a tres. Fes un pas. Parla de la teva por amb un amic. Demana ajuda. No t'ho guardis tot. Fes la cosa que et fa por a trossos petits. Si et fa por parlar, primer parla amb un amic. Després parla amb dos. Després parla a classe. Quan t'enfrontes a la teva por, es fa més petita. Cada vegada fa menys por. Tu ets més valent del que penses. Només cal que ho provi.",
+        "lectura": "La por és normal. Tothom sent por. Por de parlar en públic, por de fallar, por de la reunió, por de fer el ridícul. Tothom, fins i tot la gent valenta, sent por. La por no vol dir que t'aturis. Vol dir que respiris i facis un pas petit. Respira fondo. Compta fins a tres. Fes un pas. Parla de la teva por amb un amic. Demana ajuda. No t'ho guardis tot. Fes la cosa que et fa por a trossos petits. Si et fa por parlar, primer parla amb un amic. Després parla amb dos. Després parla davant d'un grup. Quan t'enfrontes a la teva por, es fa més petita. Cada vegada fa menys por. Tu ets més valent del que penses. Només cal que ho provi.",
         "vocab": [
           "por",
           "normal",
@@ -3358,7 +3358,7 @@
             "por",
             "tothom",
             "públic",
-            "examen",
+            "reunió",
             "ridícul",
             "gent",
             "pas",
@@ -3366,7 +3366,7 @@
             "ajuda",
             "cosa",
             "trossos",
-            "classe",
+            "grup",
             "vegada"
           ],
           "verbs": [
@@ -3412,7 +3412,7 @@
             ],
             [
               "Por de fallar",
-              "a l'examen"
+              "a la reunió"
             ],
             [
               "Por de fer",
@@ -3422,7 +3422,7 @@
           "exemples": [
             "Por de parlar en públic",
             "Por de fallar",
-            "Por de l'examen"
+            "Por de la reunió"
           ],
           "error_comu": "No diguis 'por parlar', diguis 'por de parlar'. Sempre va 'de'.",
           "errors_frequents": [
@@ -4592,7 +4592,7 @@
         "topic": "L'Amabilitat",
         "topic_cat": "l'amabilitat",
         "level": "A2",
-        "lectura": "L'amabilitat és petita i poderosa. Un somriure. Un gràcies. Obrir una porta. Ajudar un company a portar els llibres. Deixar el seient a l'autobús. No necessites diners per ser amable. Necessites atenció. Has de mirar la gent. Has de veure que necessita ajuda. Quan ets amable amb els altres, tu també et sents bé. Et sents útil. Et sents content. Un acte amable pot canviar tot el dia d'algú. Potser aquella persona tenia un mal dia. I el teu somriure li ha canviat el dia. Sigues amable cada dia, fins i tot en les coses petites. Sobretot en les coses petites. Perquè les coses petites són les que més importen.",
+        "lectura": "L'amabilitat és petita i poderosa. Un somriure. Un gràcies. Obrir una porta. Ajudar un veí a portar les bosses. Deixar el seient a l'autobús. No necessites diners per ser amable. Necessites atenció. Has de mirar la gent. Has de veure que necessita ajuda. Quan ets amable amb els altres, tu també et sents bé. Et sents útil. Et sents content. Un acte amable pot canviar tot el dia d'algú. Potser aquella persona tenia un mal dia. I el teu somriure li ha canviat el dia. Sigues amable cada dia, fins i tot en les coses petites. Sobretot en les coses petites. Perquè les coses petites són les que més importen.",
         "vocab": [
           "amabilitat",
           "somriure",
@@ -4607,8 +4607,8 @@
             "somriure",
             "gràcies",
             "porta",
-            "company",
-            "llibres",
+            "veí",
+            "bosses",
             "seient",
             "autobús",
             "diners",
@@ -5021,7 +5021,7 @@
         "topic": "La Tecnologia",
         "topic_cat": "la tecnologia",
         "level": "A2",
-        "lectura": "La tecnologia et pot ajudar a aprendre. Pots veure vídeos, fer servir apps i parlar amb gent d'altres països. Pots aprendre català amb el mòbil. Pots escoltar música. Pots llegir notícies. Però la tecnologia també et pot distreure. Si mires el mòbil cada minut, no et pots concentrar. Si mires vídeos tota la tarda, no fas els deures. Fes servir la tecnologia amb equilibri. Posa't un horari. Una hora de mòbil. Després, una hora sense mòbil. Comprova abans de compartir. Pregunta't: Això és veritat? Qui ho diu? No comparteixis tot el que veus. Fes servir el mòbil com una eina, no com un cap. Tu manes. No el mòbil.",
+        "lectura": "La tecnologia et pot ajudar a aprendre. Pots veure vídeos, fer servir apps i parlar amb gent d'altres països. Pots aprendre català amb el mòbil. Pots escoltar música. Pots llegir notícies. Però la tecnologia també et pot distreure. Si mires el mòbil cada minut, no et pots concentrar. Si mires vídeos tota la tarda, no fas la feina que tens pendent. Fes servir la tecnologia amb equilibri. Posa't un horari. Una hora de mòbil. Després, una hora sense mòbil. Comprova abans de compartir. Pregunta't: Això és veritat? Qui ho diu? No comparteixis tot el que veus. Fes servir el mòbil com una eina, no com un cap. Tu manes. No el mòbil.",
         "vocab": [
           "tecnologia",
           "app",
@@ -5042,7 +5042,7 @@
             "notícies",
             "minut",
             "tarda",
-            "deures",
+            "feina",
             "equilibri",
             "horari",
             "hora",
@@ -5898,7 +5898,7 @@
         "topic": "La Intel·ligència Artificial",
         "topic_cat": "la intel·ligència artificial",
         "level": "B1",
-        "lectura": "La intel·ligència artificial ja és aquí. La fas servir cada dia, potser sense adonar-te'n. Quan el mòbil et corregeix una paraula, és intel·ligència artificial. Quan veus un vídeo recomanat, és intel·ligència artificial. Quan demanes a un assistent que et digui el temps, és intel·ligència artificial. La intel·ligència artificial pot ajudar molt. Pot ajudar els metges a trobar malalties. Pot ajudar els mestres a preparar classes. Pot traduir textos en segons. Però també té riscos. Pot crear informació falsa. Pot copiar la teva veu. Per això hem de fer-la servir amb seny. Hem de comprovar la informació. Hem de preguntar-nos qui ho diu. La intel·ligència artificial és una eina. No és un mestre. Tu ets el mestre. Tu decideixes. Fes-la servir per aprendre, no per copiar.",
+        "lectura": "La intel·ligència artificial ja és aquí. La fas servir cada dia, potser sense adonar-te'n. Quan el mòbil et corregeix una paraula, és intel·ligència artificial. Quan veus un vídeo recomanat, és intel·ligència artificial. Quan demanes a un assistent que et digui el temps, és intel·ligència artificial. La intel·ligència artificial pot ajudar molt. Pot ajudar els metges a trobar malalties. Pot ajudar els professors a preparar classes. Pot traduir textos en segons. Però també té riscos. Pot crear informació falsa. Pot copiar la teva veu. Per això hem de fer-la servir amb seny. Hem de comprovar la informació. Hem de preguntar-nos qui ho diu. La intel·ligència artificial és una eina. No és un mestre. Tu ets el mestre. Tu decideixes. Fes-la servir per aprendre, no per copiar.",
         "vocab": [
           "intel·ligència",
           "artificial",
@@ -5919,7 +5919,7 @@
             "temps",
             "metges",
             "malalties",
-            "mestres",
+            "professors",
             "classes",
             "textos",
             "segons",
