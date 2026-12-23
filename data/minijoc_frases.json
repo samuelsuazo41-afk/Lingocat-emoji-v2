@@ -18593,6 +18593,31 @@
         "m'agrada cuidar",
         "vull cuidar la família"
       ]
+    },
+    {
+      "tema": "direccions_hores",
+      "verb": "anar",
+      "objectes_compatibles": [
+        "a la dreta",
+        "a l'esquerra",
+        "a dalt",
+        "a baix",
+        "aquí",
+        "allà",
+        "a prop de casa",
+        "lluny de casa",
+        "tot recte",
+        "al mercat",
+        "a la plaça",
+        "a l'estació"
+      ],
+      "motius": [
+        "vull arribar bé",
+        "vull conèixer el barri",
+        "m'agrada caminar",
+        "vull ser puntual",
+        "vull trobar la botiga"
+      ]
     }
   ],
   "regla_marcs": "marc gramatical + categories compatibles; mai combinació lliure"
