@@ -334,7 +334,7 @@
       "lectura_relacionada": null,
       "mons": [
         "muntanya",
-        "mar",
+        "direccions_hores",
         "salut",
         "etica_ia",
         "gastronomia",
@@ -379,7 +379,7 @@
       "lectura_relacionada": null,
       "mons": [
         "educacio",
-        "planeta",
+        "direccions_hores",
         "tecnologia_ia",
         "cultura",
         "benestar",
@@ -431,7 +431,7 @@
       },
       "mons": [
         "societat",
-        "cinema",
+        "direccions_hores",
         "salut",
         "diners",
         "empresa",
@@ -477,7 +477,7 @@
       "lectura_relacionada": null,
       "mons": [
         "muntanya",
-        "gastronomia",
+        "direccions_hores",
         "cultura",
         "diners",
         "educacio",
@@ -525,7 +525,7 @@
       "lectura_relacionada": null,
       "mons": [
         "musica",
-        "empresa",
+        "direccions_hores",
         "societat",
         "tecnologia_ia",
         "gastronomia",
@@ -572,7 +572,7 @@
       "lectura_relacionada": null,
       "mons": [
         "diners",
-        "animals",
+        "direccions_hores",
         "ciencia",
         "viatge",
         "planeta",
@@ -624,7 +624,7 @@
       },
       "mons": [
         "esport",
-        "ciutat",
+        "direccions_hores",
         "benestar",
         "animals",
         "etica_ia",
@@ -669,7 +669,7 @@
       "lectura_relacionada": null,
       "mons": [
         "cinema",
-        "ciencia",
+        "direccions_hores",
         "ciutat",
         "planeta",
         "musica",
@@ -720,7 +720,7 @@
       },
       "mons": [
         "muntanya",
-        "societat",
+        "direccions_hores",
         "educacio",
         "benestar",
         "musica",
@@ -774,7 +774,7 @@
         "gastronomia",
         "mar",
         "planeta",
-        "diners",
+        "direccions_hores",
         "empresa",
         "cinema",
         "animals"
@@ -824,7 +824,7 @@
       "mons": [
         "viatge",
         "ciutat",
-        "tecnologia_ia",
+        "direccions_hores",
         "educacio",
         "cultura",
         "esport",
@@ -876,7 +876,7 @@
         "animals",
         "diners",
         "ciutat",
-        "benestar",
+        "direccions_hores",
         "viatge",
         "gastronomia",
         "mar",
@@ -922,7 +922,7 @@
       "mons": [
         "tecnologia_ia",
         "empresa",
-        "muntanya",
+        "direccions_hores",
         "planeta",
         "benestar",
         "etica_ia",
@@ -969,7 +969,7 @@
       "mons": [
         "esport",
         "diners",
-        "educacio",
+        "direccions_hores",
         "societat",
         "cultura",
         "musica",
@@ -1015,7 +1015,7 @@
       "mons": [
         "benestar",
         "educacio",
-        "etica_ia",
+        "direccions_hores",
         "salut",
         "ciencia",
         "muntanya",
@@ -1061,7 +1061,7 @@
       "mons": [
         "viatge",
         "ciutat",
-        "musica",
+        "direccions_hores",
         "mar",
         "societat",
         "diners",
@@ -1108,7 +1108,7 @@
         "planeta",
         "cinema",
         "gastronomia",
-        "cultura",
+        "direccions_hores",
         "ciencia",
         "animals",
         "salut",
@@ -1155,7 +1155,7 @@
         "mar",
         "etica_ia",
         "ciutat",
-        "esport",
+        "direccions_hores",
         "societat",
         "ciencia",
         "muntanya",
@@ -1205,7 +1205,7 @@
       },
       "mons": [
         "salut",
-        "diners",
+        "direccions_hores",
         "empresa",
         "esport",
         "musica",
@@ -1257,7 +1257,7 @@
       "mons": [
         "ciutat",
         "gastronomia",
-        "viatge",
+        "direccions_hores",
         "mar",
         "tecnologia_ia",
         "societat",
@@ -1303,7 +1303,7 @@
       "lectura_relacionada": null,
       "mons": [
         "animals",
-        "educacio",
+        "direccions_hores",
         "cultura",
         "empresa",
         "musica",
@@ -1350,7 +1350,7 @@
       "lectura_relacionada": null,
       "mons": [
         "musica",
-        "tecnologia_ia",
+        "direccions_hores",
         "diners",
         "planeta",
         "gastronomia",
@@ -1401,7 +1401,7 @@
         "planeta",
         "muntanya",
         "educacio",
-        "salut",
+        "direccions_hores",
         "mar",
         "esport"
       ],
@@ -1445,7 +1445,7 @@
       "mons": [
         "musica",
         "educacio",
-        "animals",
+        "direccions_hores",
         "cultura",
         "empresa",
         "etica_ia",
@@ -1491,7 +1491,7 @@
       "mons": [
         "muntanya",
         "tecnologia_ia",
-        "mar",
+        "direccions_hores",
         "ciencia",
         "diners",
         "cinema",
@@ -1538,7 +1538,7 @@
       "mons": [
         "animals",
         "tecnologia_ia",
-        "empresa",
+        "direccions_hores",
         "viatge",
         "esport",
         "educacio",
@@ -1588,7 +1588,7 @@
       },
       "mons": [
         "gastronomia",
-        "esport",
+        "direccions_hores",
         "benestar",
         "cinema",
         "etica_ia",
@@ -1635,7 +1635,7 @@
       "lectura_relacionada": null,
       "mons": [
         "educacio",
-        "salut",
+        "direccions_hores",
         "societat",
         "ciutat",
         "planeta",
@@ -1691,7 +1691,7 @@
       "lectura_relacionada": null,
       "mons": [
         "empresa",
-        "muntanya",
+        "direccions_hores",
         "gastronomia",
         "cinema",
         "esport",
@@ -1748,7 +1748,7 @@
       "mons": [
         "planeta",
         "tecnologia_ia",
-        "benestar",
+        "direccions_hores",
         "musica",
         "ciutat",
         "animals",
@@ -1803,7 +1803,7 @@
       "lectura_relacionada": null,
       "mons": [
         "gastronomia",
-        "societat",
+        "direccions_hores",
         "diners",
         "educacio",
         "cultura",
@@ -1949,7 +1949,7 @@
       "lectura_relacionada": null,
       "mons": [
         "empresa",
-        "cultura",
+        "direccions_hores",
         "salut",
         "planeta",
         "educacio",
@@ -2240,7 +2240,7 @@
         "salut",
         "mar",
         "cultura",
-        "musica",
+        "direccions_hores",
         "viatge"
       ],
       "evolucio": "passat/futur + si/però"
@@ -2526,7 +2526,7 @@
       },
       "mons": [
         "benestar",
-        "ciencia",
+        "direccions_hores",
         "diners",
         "viatge",
         "etica_ia",
@@ -2823,7 +2823,7 @@
         "societat",
         "benestar",
         "salut",
-        "planeta",
+        "direccions_hores",
         "animals"
       ],
       "evolucio": "passat/futur + si/però"
@@ -3100,7 +3100,7 @@
       "lectura_relacionada": null,
       "mons": [
         "ciutat",
-        "cinema",
+        "direccions_hores",
         "mar",
         "ciencia",
         "benestar",
@@ -3410,7 +3410,7 @@
       "lectura_relacionada": null,
       "mons": [
         "salut",
-        "esport",
+        "direccions_hores",
         "benestar",
         "empresa",
         "ciencia",
